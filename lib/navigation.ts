@@ -12,12 +12,11 @@ export type NavItem = {
 export const footerServices: NavItem[] = [
   { label: "Local Movers", href: "/local-movers-in-dubai" },
   { label: "House Movers", href: "/house-movers-in-dubai" },
-  { label: "Villa Movers", href: "#" },
-  { label: "Apartment Movers", href: "#" },
+  { label: "Villa Movers", href: "/villa-movers-in-dubai" },
+  { label: "Apartment Movers", href: "/apartment-movers-in-dubai" },
   { label: "Furniture Movers", href: "/furniture-movers-in-dubai" },
+  { label: "Furniture Storage", href: "/furniture-storage-in-dubai" },
   { label: "Office Movers", href: "/office-movers-in-dubai" },
-  { label: "Packing Services", href: "#" },
-  { label: "Affordable Movers", href: "#" },
 ];
 
 export const footerLocations: NavItem[] = [

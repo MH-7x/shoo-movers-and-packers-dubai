@@ -85,10 +85,7 @@ export default function OfficeMoversInDubaiPage() {
                   variant="dark"
                   className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal"
                 >
-                  <span>
-                    Call or WhatsApp:{" "}
-                    <span className="whitespace-nowrap">+971 54 188 9225</span>
-                  </span>
+                  <span>Call or WhatsApp</span>
                 </Button>
               </div>
             </div>
@@ -631,7 +628,7 @@ export default function OfficeMoversInDubaiPage() {
             <h2 id="office-types-heading" className={h2Styles}>
               Types of offices we relocate
             </h2>
-            <div className="mt-6 space-y-4 text-base leading-relaxed sm:text-lg">
+            <div className="mt-6 space-y-4 leading-relaxed">
               <p>
                 Office moves vary significantly depending on the type of
                 business. A law firm with file rooms and confidential documents

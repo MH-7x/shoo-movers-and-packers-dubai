@@ -85,7 +85,7 @@ export default function FurnitureMoversInDubaiPage() {
                 in Dubai
               </span>
             </h1>
-            <div className="mt-6 space-y-4 text-base leading-relaxed sm:text-lg">
+            <div className="mt-6 space-y-4 leading-relaxed">
               <p>
                 Moving a single sofa, a bedroom set or several rooms of
                 furniture? SHOO Movers and Packers handles packing, dismantling,

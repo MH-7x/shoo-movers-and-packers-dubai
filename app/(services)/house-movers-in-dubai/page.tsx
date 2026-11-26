@@ -64,7 +64,7 @@ export default function HouseMoversInDubaiPage() {
               Professional House Movers{" "}
               <span className="text-primary">in Dubai</span>
             </h1>
-            <div className="mt-6 space-y-4 text-base leading-relaxed sm:text-lg">
+            <div className="mt-6 space-y-4 leading-relaxed">
               <p>
                 Move your entire household with SHOO Movers and Packers. Our
                 house movers in Dubai handle packing, furniture dismantling,
