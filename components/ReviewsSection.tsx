@@ -1,4 +1,5 @@
 import { Star } from "lucide-react";
+import type { ReactNode } from "react";
 import GoogleReviewCard from "./GoogleReviewCard";
 
 const googleReviews = [
@@ -84,7 +85,26 @@ const googleReviews = [
   },
 ];
 
-export default function ReviewSection() {
+type ReviewSectionProps = {
+  /** Section title, rendered as an <h2>. */
+  heading?: string;
+  /** Intro under the heading. Any React content. */
+  description?: ReactNode;
+  /** The star rating line under the intro. */
+  showRating?: boolean;
+};
+
+export default function ReviewSection({
+  heading = "Customer Reviews and Track Record",
+  description = (
+    <>
+      Customer feedback is one of the most useful ways to judge a moving company
+      before booking. SHOO Movers and Packers holds a 4.9★ rating based on 500+
+      reviews and has completed 1,500+ successful moves since 2020.
+    </>
+  ),
+  showRating = true,
+}: ReviewSectionProps) {
   return (
     <section
       id="reviews"
@@ -96,29 +116,26 @@ export default function ReviewSection() {
           id="reviews-heading"
           className="font-bold whitespace-normal md:text-4xl text-3xl wrap-break-word"
         >
-          Customer Reviews and Track Record
+          {heading}
         </h2>
-        <p className=" max-w-3xl mx-auto mt-5">
-          Customer feedback is one of the most useful ways to judge a moving
-          company before booking. SHOO Movers and Packers holds a 4.9★ rating
-          based on 500+ reviews and has completed 1,500+ successful moves since
-          2020.
-        </p>
-        <div className="flex items-center justify-center gap-2 mt-4">
-          <div className="flex gap-x-1 ">
-            {Array(5)
-              .fill(0)
-              .map((_, i) => (
-                <Star
-                  key={i}
-                  size={18}
-                  className="text-yellow-500 fill-yellow-500"
-                />
-              ))}
+        <p className=" max-w-3xl mx-auto mt-5">{description}</p>
+        {showRating && (
+          <div className="flex items-center justify-center gap-2 mt-4">
+            <div className="flex gap-x-1 ">
+              {Array(5)
+                .fill(0)
+                .map((_, i) => (
+                  <Star
+                    key={i}
+                    size={18}
+                    className="text-yellow-500 fill-yellow-500"
+                  />
+                ))}
+            </div>
+            <span className="font-bold text-secondary">4.9/5</span>
+            <span className="text-sm">based on 500+ reviews</span>
           </div>
-          <span className="font-bold text-secondary">4.9/5</span>
-          <span className="text-sm">based on 500+ reviews</span>
-        </div>
+        )}
       </div>
 
       {/* Pure-CSS autoplay slider: styles live in app/globals.css (.reviews-*).

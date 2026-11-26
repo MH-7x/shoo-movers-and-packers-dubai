@@ -17,9 +17,11 @@ export function QuoteForm({
   className,
   buttonVariant = "dark",
   underline = false,
+  buttonLabel = "Get A Quote",
 }: {
   className?: string;
   buttonVariant?: ButtonVariant;
+  buttonLabel?: string;
   /** Minimal underlined fields instead of boxed ones. */
   underline?: boolean;
 }) {
@@ -129,7 +131,7 @@ export function QuoteForm({
         size="lg"
         className="sm:col-span-full"
       >
-        Get A Quote
+        {buttonLabel}
       </Button>
 
       <p className="sm:col-span-full text-center">

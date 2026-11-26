@@ -11,7 +11,7 @@ export interface Review {
 
 const GoogleReviewCard = ({ review }: { review: Review }) => {
   return (
-    <div className="bg-white rounded-3xl p-6 max-w-96 shadow-sm font-sans">
+    <div className="relative bg-white rounded-3xl p-6 max-w-96 shadow-sm font-sans">
       <div className="flex justify-between items-start mb-3">
         <div className="flex gap-3">
           <div className="w-12 h-12 rounded-full bg-gray-300 overflow-hidden flex-shrink-0 border overflow-hidden border-gray-100 relative">

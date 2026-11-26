@@ -65,7 +65,11 @@ export function ContactSection({
               {phone}
             </a>
           </p>
-          <Button action="whatsapp" size="lg" className="mt-4">
+          <Button
+            action="whatsapp"
+            size="lg"
+            className="mt-4 max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal"
+          >
             {buttonLabel}
           </Button>
         </div>
