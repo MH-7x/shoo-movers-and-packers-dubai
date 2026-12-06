@@ -123,7 +123,7 @@ export default function MoversInSharjahPage() {
           </div>
         }
         media={
-          <ImagePlaceholder ratio="4/3" tone="white" slot="Hero image" alt={"SHOO Movers and Packers crew loading a covered moving truck for a move in Sharjah"} />
+          <ImagePlaceholder image={{ src: "/movers-in-sharjah-shoo-movers-and-packers.webp" }} eager ratio="4/3" alt="Movers in Sharjah: SHOO Movers and Packers crew and truck outside an apartment tower" />
         }
       >
         <p>SHOO Movers and Packers handles house, apartment, villa, furniture and office
@@ -149,7 +149,7 @@ export default function MoversInSharjahPage() {
           </>
         }
         media={
-          <ImagePlaceholder ratio="1/1" slot="Team image" alt={"SHOO Movers and Packers team preparing a move in Sharjah"} />
+          <ImagePlaceholder image={{ src: "/shoo-team-preparing-a-move-shoo-movers-and-packers.webp" }} ratio="1/1" alt="The SHOO Movers and Packers team preparing a move beside a covered truck" />
         }
       />
       <ServicesSection
@@ -167,7 +167,7 @@ export default function MoversInSharjahPage() {
               heading: "House Movers and House Shifting Services",
               icon: <House />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: House Movers and House Shifting Services" alt={"House Movers and House Shifting Services – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/house-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers house movers carrying furniture and labelled boxes out of a family home in Dubai" />
               ),
               description: (
                 <>
@@ -186,7 +186,7 @@ export default function MoversInSharjahPage() {
               heading: "Apartment Movers in Sharjah",
               icon: <Building />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Apartment Movers in Sharjah" alt={"Apartment Movers in Sharjah – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/apartment-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers apartment movers taking furniture through a Dubai tower lobby to the service lift" />
               ),
               description: (
                 <>
@@ -206,7 +206,7 @@ export default function MoversInSharjahPage() {
               heading: "Villa Moving Services in Sharjah",
               icon: <Castle />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Villa Moving Services in Sharjah" alt={"Villa Moving Services in Sharjah – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/villa-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers villa movers carrying wrapped furniture along a villa driveway in Dubai" />
               ),
               description: (
                 <>
@@ -226,7 +226,7 @@ export default function MoversInSharjahPage() {
               heading: "Furniture Movers in Sharjah",
               icon: <Sofa />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Furniture Movers in Sharjah" alt={"Furniture Movers in Sharjah – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/furniture-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers furniture movers dismantling and wrapping a bed frame for a move in Dubai" />
               ),
               description: (
                 <>
@@ -245,7 +245,7 @@ export default function MoversInSharjahPage() {
               heading: "Office Movers in Sharjah",
               icon: <Building2 />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Office Movers in Sharjah" alt={"Office Movers in Sharjah – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/office-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers office movers moving labelled crates and desks out of a Dubai office building" />
               ),
               description: (
                 <>
@@ -264,7 +264,7 @@ export default function MoversInSharjahPage() {
               heading: "Local Moving Services",
               icon: <Truck />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Local Moving Services" alt={"Local Moving Services – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/local-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="Local movers from SHOO Movers and Packers unloading a small move from a covered truck in Dubai" />
               ),
               description: (
                 <>
@@ -283,7 +283,7 @@ export default function MoversInSharjahPage() {
               heading: "Moving and Storage Solutions",
               icon: <Warehouse />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Moving and Storage Solutions" alt={"Moving and Storage Solutions – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/furniture-storage-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers crew delivering wrapped furniture to a storage facility loading bay in Dubai" />
               ),
               description: (
                 <>
@@ -433,7 +433,7 @@ export default function MoversInSharjahPage() {
         id="planning-your-move-around-sharjah-s-buildings-tr"
         heading="Planning Your Move Around Sharjah's Buildings, Traffic and Climate"
         media={
-          <ImagePlaceholder ratio="4/3" tone="neutral" slot="Operations image" alt={"SHOO Movers and Packers crew protecting furniture and planning access for a move in Sharjah"} />
+          <ImagePlaceholder image={{ src: "/furniture-in-building-service-lift-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers crew loading wrapped furniture into a padded building service lift" />
         }
         items={[
             {

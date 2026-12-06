@@ -44,15 +44,15 @@ import { homeGuides } from "@/lib/blog";
 import { siteConfig, toTelHref } from "@/lib/site";
 import heroimage from "@/public/movers-and-packers-background.svg";
 
-/* SEO copy: keep the text exactly as supplied. Images are placeholders. */
+/* SEO copy: keep the text exactly as supplied. */
 const services = [
   {
     id: "local-movers",
     icon: <Truck />,
     heading: "Local Movers in Dubai",
     image: {
-      src: "/hero/hero-1.jpg",
-      alt: "Local movers in Dubai loading a truck",
+      src: "/local-movers-in-dubai-shoo-movers-and-packers.webp",
+      alt: "Local movers from SHOO Movers and Packers unloading a small move from a covered truck in Dubai",
     },
     description: (
       <>
@@ -73,8 +73,8 @@ const services = [
     icon: <House />,
     heading: "House Movers in Dubai",
     image: {
-      src: "/hero/hero-2.jpg",
-      alt: "House movers in Dubai carrying boxes",
+      src: "/house-movers-in-dubai-shoo-movers-and-packers.webp",
+      alt: "SHOO Movers and Packers house movers carrying furniture and labelled boxes out of a family home in Dubai",
     },
     description: (
       <>
@@ -94,7 +94,10 @@ const services = [
     id: "apartment-movers",
     icon: <Building />,
     heading: "Apartment Movers in Dubai",
-    image: { src: "/hero/hero-3.jpg", alt: "Apartment movers in Dubai" },
+    image: {
+      src: "/apartment-movers-in-dubai-shoo-movers-and-packers.webp",
+      alt: "SHOO Movers and Packers apartment movers taking furniture through a Dubai tower lobby to the service lift",
+    },
     description: (
       <>
         <p>
@@ -117,7 +120,10 @@ const services = [
     id: "villa-movers",
     icon: <Castle />,
     heading: "Villa Movers in Dubai",
-    image: { src: "/hero/hero-4.jpg", alt: "Villa movers in Dubai" },
+    image: {
+      src: "/villa-movers-in-dubai-shoo-movers-and-packers.webp",
+      alt: "SHOO Movers and Packers villa movers carrying wrapped furniture along a villa driveway in Dubai",
+    },
     description: (
       <>
         <p>
@@ -137,8 +143,8 @@ const services = [
     icon: <Building2 />,
     heading: "Office Movers in Dubai",
     image: {
-      src: "/hero/hero-1.jpg",
-      alt: "Office movers in Dubai packing equipment",
+      src: "/office-movers-in-dubai-shoo-movers-and-packers.webp",
+      alt: "SHOO Movers and Packers office movers moving labelled crates and desks out of a Dubai office building",
     },
     description: (
       <>
@@ -159,8 +165,8 @@ const services = [
     icon: <Sofa />,
     heading: "Furniture Movers in Dubai",
     image: {
-      src: "/hero/hero-2.jpg",
-      alt: "Furniture movers in Dubai wrapping a sofa",
+      src: "/furniture-movers-in-dubai-shoo-movers-and-packers.webp",
+      alt: "SHOO Movers and Packers furniture movers dismantling and wrapping a bed frame for a move in Dubai",
     },
     description: (
       <p>
@@ -176,8 +182,8 @@ const services = [
     icon: <Warehouse />,
     heading: "Furniture Storage in Dubai",
     image: {
-      src: "/hero/hero-3.jpg",
-      alt: "Secure furniture storage in Dubai",
+      src: "/furniture-storage-in-dubai-shoo-movers-and-packers.webp",
+      alt: "SHOO Movers and Packers crew delivering wrapped furniture to a storage facility loading bay in Dubai",
     },
     description: (
       <>
@@ -378,7 +384,7 @@ const stepsWithIcons = movingProcess.steps.map((step, i) => ({
   icon: processIcons[i],
 }));
 
-/* How to choose copy: keep the text exactly as supplied. Image is a placeholder. */
+/* How to choose copy: keep the text exactly as supplied. */
 const chooseMovers: ContentSectionProps = {
   heading: "How to Choose the Best Movers and Packers in Dubai",
   description: (
@@ -508,7 +514,7 @@ const pricing: PricingProps = {
   ),
 };
 
-/* Service areas copy: keep the text exactly as supplied. Image is a placeholder. */
+/* Service areas copy: keep the text exactly as supplied. */
 const serviceAreas: ContentSectionProps = {
   heading: "Movers and Packers Across Dubai",
   description: (
@@ -575,7 +581,7 @@ const serviceAreas: ContentSectionProps = {
   ),
 };
 
-/* UAE-wide moves copy: keep the text exactly as supplied. Image is a placeholder. */
+/* UAE-wide moves copy: keep the text exactly as supplied. */
 const acrossUae: ImageTextProps = {
   heading: "Moving Across the UAE",
   description: (

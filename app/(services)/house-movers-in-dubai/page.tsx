@@ -141,8 +141,8 @@ export default function HouseMoversInDubaiPage() {
               className="absolute -bottom-3 -left-3 h-full w-full rounded-2xl bg-primary sm:-bottom-4 sm:-left-4"
             />
             <Image
-              src="/movers-in-dubai-shoo-movers-and-packers.jpg"
-              alt="SHOO Movers and Packers' house movers in Dubai loading household boxes into a truck outside a villa"
+              src="/house-movers-in-dubai-shoo-movers-and-packers.webp"
+              alt="SHOO Movers and Packers house movers carrying furniture and labelled boxes out of a family home in Dubai"
               width={800}
               height={597}
               sizes="(min-width: 1024px) 580px, 100vw"
@@ -267,10 +267,8 @@ export default function HouseMoversInDubaiPage() {
             heading="Apartment and Flat Relocation"
             className="bg-neutral"
             media={
-              <MediaBox
+              <MediaBox image={{ src: "/furniture-in-building-service-lift-shoo-movers-and-packers.webp", alt: "SHOO Movers and Packers crew loading wrapped furniture into a padded building service lift" }}
                 ratio="3/2"
-                label="Apartment move in a service lift"
-                tone="white"
               />
             }
           >
@@ -285,7 +283,7 @@ export default function HouseMoversInDubaiPage() {
             heading="Villa Relocation"
             className="bg-neutral"
             media={
-              <MediaBox ratio="3/2" label="Villa move with crew" tone="white" />
+              <MediaBox image={{ src: "/villa-crew-packing-oversized-furniture-shoo-movers-and-packers.webp", alt: "SHOO Movers and Packers crew packing oversized furniture and garden items for a villa move" }} ratio="3/2" />
             }
           >
             <p>
@@ -299,10 +297,8 @@ export default function HouseMoversInDubaiPage() {
             heading="Townhouses and Family Homes"
             className="bg-neutral"
             media={
-              <MediaBox
+              <MediaBox image={{ src: "/furniture-carried-down-townhouse-stairs-shoo-movers-and-packers.webp", alt: "SHOO Movers and Packers crew carrying a padded wardrobe down a townhouse staircase" }}
                 ratio="3/2"
-                label="Furniture carried down townhouse stairs"
-                tone="white"
               />
             }
           >
@@ -548,7 +544,7 @@ export default function HouseMoversInDubaiPage() {
           </p>
         }
         aside={
-          <MediaBox ratio="4/3" label="SHOO Movers and Packers team with truck" tone="white" />
+          <MediaBox image={{ src: "/shoo-crew-with-covered-truck-shoo-movers-and-packers.webp", alt: "The SHOO Movers and Packers crew standing beside a covered moving truck in Dubai" }} ratio="4/3" />
         }
       >
         <ul className="space-y-4 [&>li]:rounded-card [&>li]:bg-white [&>li]:p-6 sm:[&>li]:p-8">
@@ -676,10 +672,8 @@ export default function HouseMoversInDubaiPage() {
       >
         <ul className="mt-10 grid gap-4 lg:grid-cols-3 lg:gap-6">
           <li>
-            <MediaBox
+            <MediaBox image={{ src: "/climate-controlled-furniture-storage-shoo-movers-and-packers.webp", alt: "Furniture wrapped and racked in a clean climate-controlled storage facility run by SHOO Movers and Packers" }}
               ratio="4/3"
-              label="Household items in storage"
-              tone="yellow"
               className="h-full"
             />
           </li>
@@ -776,7 +770,7 @@ export default function HouseMoversInDubaiPage() {
       <SplitRow
         id="prepare"
         heading="How to Prepare for Your House Move"
-        aside={<MediaBox ratio="3/2" label="Labelled boxes ready to move" />}
+        aside={<MediaBox image={{ src: "/packed-and-labelled-cartons-shoo-movers-and-packers.webp", alt: "Furniture wrapped and cartons labelled by room by SHOO Movers and Packers before a move in the UAE" }} ratio="3/2" />}
       >
         <ul className="space-y-4 rounded-card bg-neutral p-6 sm:p-8">
           <CheckItem>

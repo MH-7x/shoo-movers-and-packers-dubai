@@ -55,10 +55,10 @@ export function Footer() {
             </Button>
           </div>
           <Image
-            src="/shoo-movers-truck.webp"
+            src="/shoo-movers-and-packers-truck-cutout.webp"
             alt="SHOO Movers and Packers moving truck"
-            width={600}
-            height={440}
+            width={800}
+            height={600}
             sizes="(min-width: 1024px) 320px, (min-width: 768px) 260px, 240px"
             className="h-auto w-60 shrink-0 md:-my-6 md:w-64 lg:w-80"
           />

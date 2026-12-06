@@ -97,8 +97,8 @@ export default function OfficeMoversInDubaiPage() {
                 className="absolute inset-y-0 right-0 w-3/5 rounded-card bg-primary"
               />
               <Image
-                src="/movers-in-dubai-shoo-movers-and-packers.jpg"
-                alt="SHOO Movers and Packers' office movers loading packed boxes and equipment into a moving truck in Dubai"
+                src="/office-movers-in-dubai-shoo-movers-and-packers.webp"
+                alt="SHOO Movers and Packers office movers moving labelled crates and desks out of a Dubai office building"
                 width={600}
                 height={448}
                 loading="eager"
@@ -208,9 +208,8 @@ export default function OfficeMoversInDubaiPage() {
         id="process"
         heading="How we manage your office move — step by step"
         aside={
-          <MediaBox
+          <MediaBox image={{ src: "/packing-office-workstations-and-it-boxes-shoo-movers-and-packers.webp", alt: "SHOO Movers and Packers crew packing office workstations and IT equipment into labelled crates" }}
             ratio="4/3"
-            label="SHOO Movers and Packers crew packing office workstations and labeled IT boxes"
           />
         }
       >
@@ -652,9 +651,8 @@ export default function OfficeMoversInDubaiPage() {
             </div>
           </div>
 
-          <MediaBox
+          <MediaBox image={{ src: "/reassembled-office-workstations-shoo-movers-and-packers.webp", alt: "Reassembled office workstations set up after a move" }}
             ratio="4/3"
-            label="Completed corporate office setup with reassembled workstations"
           />
         </div>
       </section>

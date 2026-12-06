@@ -123,7 +123,7 @@ export default function MoversAndPackersInAbuDhabiPage() {
           </div>
         }
         media={
-          <ImagePlaceholder ratio="4/3" tone="white" slot="Hero image" alt={"SHOO Movers and Packers crew loading a covered moving truck for a move in Abu Dhabi"} />
+          <ImagePlaceholder image={{ src: "/movers-and-packers-in-abu-dhabi-shoo-movers-and-packers.webp" }} eager ratio="4/3" alt="Movers and packers in Abu Dhabi: SHOO Movers and Packers crew and truck outside a modern residential tower" />
         }
       >
         <p>SHOO Movers and Packers helps you relocate your home, office or furniture
@@ -154,7 +154,7 @@ export default function MoversAndPackersInAbuDhabiPage() {
           </>
         }
         media={
-          <ImagePlaceholder ratio="1/1" slot="Team image" alt={"SHOO Movers and Packers team preparing a move in Abu Dhabi"} />
+          <ImagePlaceholder image={{ src: "/shoo-team-preparing-a-move-shoo-movers-and-packers.webp" }} ratio="1/1" alt="The SHOO Movers and Packers team preparing a move beside a covered truck" />
         }
       />
       <ServicesSection
@@ -172,7 +172,7 @@ export default function MoversAndPackersInAbuDhabiPage() {
               heading: "House Movers in Abu Dhabi",
               icon: <House />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: House Movers in Abu Dhabi" alt={"House Movers in Abu Dhabi – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/house-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers house movers carrying furniture and labelled boxes out of a family home in Dubai" />
               ),
               description: (
                 <>
@@ -189,7 +189,7 @@ export default function MoversAndPackersInAbuDhabiPage() {
               heading: "Furniture Movers in Abu Dhabi",
               icon: <Sofa />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Furniture Movers in Abu Dhabi" alt={"Furniture Movers in Abu Dhabi – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/furniture-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers furniture movers dismantling and wrapping a bed frame for a move in Dubai" />
               ),
               description: (
                 <>
@@ -206,7 +206,7 @@ export default function MoversAndPackersInAbuDhabiPage() {
               heading: "Villa Movers in Abu Dhabi",
               icon: <Castle />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Villa Movers in Abu Dhabi" alt={"Villa Movers in Abu Dhabi – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/villa-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers villa movers carrying wrapped furniture along a villa driveway in Dubai" />
               ),
               description: (
                 <>
@@ -223,7 +223,7 @@ export default function MoversAndPackersInAbuDhabiPage() {
               heading: "Apartment Movers in Abu Dhabi",
               icon: <Building />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Apartment Movers in Abu Dhabi" alt={"Apartment Movers in Abu Dhabi – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/apartment-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers apartment movers taking furniture through a Dubai tower lobby to the service lift" />
               ),
               description: (
                 <>
@@ -240,7 +240,7 @@ export default function MoversAndPackersInAbuDhabiPage() {
               heading: "Office Movers in Abu Dhabi",
               icon: <Building2 />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Office Movers in Abu Dhabi" alt={"Office Movers in Abu Dhabi – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/office-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers office movers moving labelled crates and desks out of a Dubai office building" />
               ),
               description: (
                 <>
@@ -258,7 +258,7 @@ export default function MoversAndPackersInAbuDhabiPage() {
               heading: "Local Movers in Abu Dhabi",
               icon: <Truck />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Local Movers in Abu Dhabi" alt={"Local Movers in Abu Dhabi – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/local-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="Local movers from SHOO Movers and Packers unloading a small move from a covered truck in Dubai" />
               ),
               description: (
                 <>
@@ -275,7 +275,7 @@ export default function MoversAndPackersInAbuDhabiPage() {
               heading: "Professional Packing and Unpacking Services",
               icon: <Package />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Professional Packing and Unpacking Services" alt={"Professional Packing and Unpacking Services – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/packed-and-labelled-cartons-shoo-movers-and-packers.webp" }} ratio="4/3" alt="Furniture wrapped and cartons labelled by room by SHOO Movers and Packers before a move in the UAE" />
               ),
               description: (
                 <>
@@ -293,7 +293,7 @@ export default function MoversAndPackersInAbuDhabiPage() {
               heading: "Moving and Storage Solutions",
               icon: <Warehouse />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Moving and Storage Solutions" alt={"Moving and Storage Solutions – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/furniture-storage-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers crew delivering wrapped furniture to a storage facility loading bay in Dubai" />
               ),
               description: (
                 <>
@@ -490,7 +490,7 @@ export default function MoversAndPackersInAbuDhabiPage() {
           </>
         }
         media={
-          <ImagePlaceholder ratio="4/3" tone="white" slot="Operations image" alt={"SHOO Movers and Packers crew protecting furniture and planning access for a move in Abu Dhabi"} />
+          <ImagePlaceholder image={{ src: "/furniture-in-building-service-lift-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers crew loading wrapped furniture into a padded building service lift" />
         }
         items={[
             {

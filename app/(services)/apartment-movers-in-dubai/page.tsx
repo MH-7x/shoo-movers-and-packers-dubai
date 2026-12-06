@@ -107,8 +107,8 @@ export default function ApartmentMoversInDubaiPage() {
                 className="absolute inset-y-0 right-0 w-3/5 rounded-card bg-primary"
               />
               <Image
-                src="/movers-in-dubai-shoo-movers-and-packers.jpg"
-                alt="SHOO Movers and Packers crew loading boxes into a moving truck outside a villa in Dubai"
+                src="/apartment-movers-in-dubai-shoo-movers-and-packers.webp"
+                alt="SHOO Movers and Packers apartment movers taking furniture through a Dubai tower lobby to the service lift"
                 width={600}
                 height={448}
                 loading="eager"
@@ -244,10 +244,8 @@ export default function ApartmentMoversInDubaiPage() {
         tone="neutral"
         heading="What apartment movers and packers include in every move"
         aside={
-          <MediaBox
+          <MediaBox image={{ src: "/packed-and-labelled-cartons-shoo-movers-and-packers.webp", alt: "Furniture wrapped and cartons labelled by room by SHOO Movers and Packers before a move in the UAE" }}
             ratio="4/3"
-            label="Wrapped apartment furniture and labelled cartons ready for loading"
-            tone="white"
           />
         }
       >
@@ -461,9 +459,8 @@ export default function ApartmentMoversInDubaiPage() {
             </p>
           </div>
 
-          <MediaBox
+          <MediaBox image={{ src: "/early-morning-apartment-loading-shoo-movers-and-packers.webp", alt: "SHOO Movers and Packers loading a covered truck early in the morning outside a Dubai apartment tower" }}
             ratio="4/3"
-            label="Early-morning apartment loading into covered truck"
           />
         </div>
       </section>
@@ -777,9 +774,8 @@ export default function ApartmentMoversInDubaiPage() {
           </div>
 
           <div className="space-y-6">
-            <MediaBox
+            <MediaBox image={{ src: "/shoo-crew-with-covered-truck-shoo-movers-and-packers.webp", alt: "The SHOO Movers and Packers crew standing beside a covered moving truck in Dubai" }}
               ratio="4/3"
-              label="SHOO Movers and Packers apartment moving crew with covered truck"
             />
             <div className="rounded-card bg-neutral p-6">
               <div className="flex items-center gap-3">

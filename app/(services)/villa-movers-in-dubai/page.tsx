@@ -103,8 +103,8 @@ export default function VillaMoversInDubaiPage() {
                 className="absolute inset-y-0 right-0 w-3/5 rounded-card bg-primary"
               />
               <Image
-                src="/movers-in-dubai-shoo-movers-and-packers.jpg"
-                alt="SHOO Movers and Packers' villa movers loading household furniture and boxes into a moving truck outside a Dubai villa"
+                src="/villa-movers-in-dubai-shoo-movers-and-packers.webp"
+                alt="SHOO Movers and Packers villa movers carrying wrapped furniture along a villa driveway in Dubai"
                 width={600}
                 height={448}
                 loading="eager"
@@ -139,10 +139,8 @@ export default function VillaMoversInDubaiPage() {
           </p>
         }
         aside={
-          <MediaBox
+          <MediaBox image={{ src: "/villa-crew-packing-oversized-furniture-shoo-movers-and-packers.webp", alt: "SHOO Movers and Packers crew packing oversized furniture and garden items for a villa move" }}
             ratio="4/3"
-            label="Villa moving crew packing oversized furniture and garden items"
-            tone="white"
           />
         }
       >
@@ -194,10 +192,8 @@ export default function VillaMoversInDubaiPage() {
             heading="Professional packing and labelling"
             icon={Package}
             media={
-              <MediaBox
+              <MediaBox image={{ src: "/packed-and-labelled-cartons-shoo-movers-and-packers.webp", alt: "Furniture wrapped and cartons labelled by room by SHOO Movers and Packers before a move in the UAE" }}
                 ratio="3/2"
-                label="Labelled cartons and wrapped villa furniture"
-                tone="white"
               />
             }
             className="bg-neutral sm:p-8"
@@ -215,10 +211,8 @@ export default function VillaMoversInDubaiPage() {
             heading="Furniture dismantling and reassembly"
             icon={Wrench}
             media={
-              <MediaBox
+              <MediaBox image={{ src: "/dismantling-wardrobe-and-bagging-hardware-shoo-movers-and-packers.webp", alt: "SHOO Movers and Packers crew dismantling a wardrobe and bagging the hardware in a villa" }}
                 ratio="3/2"
-                label="Crew dismantling a wardrobe and bagging hardware"
-                tone="white"
               />
             }
             className="bg-neutral sm:p-8"
@@ -240,10 +234,8 @@ export default function VillaMoversInDubaiPage() {
             heading="Luxury and high-value item handling"
             icon={Gem}
             media={
-              <MediaBox
+              <MediaBox image={{ src: "/custom-crating-for-chandelier-and-marble-table-shoo-movers-and-packers.webp", alt: "SHOO Movers and Packers crew building a protective crate around a chandelier and marble table" }}
                 ratio="3/2"
-                label="Custom crating for chandelier and marble-top table"
-                tone="white"
               />
             }
             className="bg-neutral sm:p-8"
@@ -263,10 +255,8 @@ export default function VillaMoversInDubaiPage() {
             heading="Outdoor and garden items"
             icon={Trees}
             media={
-              <MediaBox
+              <MediaBox image={{ src: "/wrapped-garden-furniture-and-patio-sets-shoo-movers-and-packers.webp", alt: "Wrapped garden furniture, BBQ station and planters ready for a villa move" }}
                 ratio="3/2"
-                label="Wrapped garden furniture and patio sets"
-                tone="white"
               />
             }
             className="bg-neutral sm:p-8"
@@ -284,10 +274,8 @@ export default function VillaMoversInDubaiPage() {
             heading="Maid's room and storeroom contents"
             icon={Home}
             media={
-              <MediaBox
+              <MediaBox image={{ src: "/inventoried-storeroom-boxes-shoo-movers-and-packers.webp", alt: "SHOO Movers and Packers crew inventorying boxes from a villa storeroom before loading" }}
                 ratio="3/2"
-                label="Inventoried storeroom boxes ready for loading"
-                tone="white"
               />
             }
             className="bg-neutral sm:p-8"
@@ -303,10 +291,8 @@ export default function VillaMoversInDubaiPage() {
             heading="Storage between moves"
             icon={Warehouse}
             media={
-              <MediaBox
+              <MediaBox image={{ src: "/climate-controlled-furniture-storage-shoo-movers-and-packers.webp", alt: "Furniture wrapped and racked in a clean climate-controlled storage facility run by SHOO Movers and Packers" }}
                 ratio="3/2"
-                label="Climate-controlled villa storage facility"
-                tone="white"
               />
             }
             className="bg-neutral sm:p-8"
@@ -436,9 +422,8 @@ export default function VillaMoversInDubaiPage() {
         id="communities"
         heading="Villa communities we serve across Dubai"
         aside={
-          <MediaBox
+          <MediaBox image={{ src: "/truck-arriving-at-gated-villa-community-shoo-movers-and-packers.webp", alt: "SHOO Movers and Packers moving truck arriving at a gated villa community entrance in the UAE" }}
             ratio="4/3"
-            label="SHOO Movers and Packers moving truck arriving at a gated villa community in Dubai"
           />
         }
       >

@@ -63,8 +63,7 @@ export const metadata: Metadata = {
   },
 };
 
-/* The copy is the approved, published wording: do not reword it.
-   Pass `image={{ src, alt }}` to a <MediaBox> to add its photo. */
+/* The copy is the approved, published wording: do not reword it. */
 
 export default function FurnitureMoversInDubaiPage() {
   return (
@@ -115,8 +114,8 @@ export default function FurnitureMoversInDubaiPage() {
               className="absolute -right-3 -bottom-3 h-full w-full rounded-2xl bg-primary sm:-right-4 sm:-bottom-4"
             />
             <Image
-              src="/movers-in-dubai-shoo-movers-and-packers.jpg"
-              alt="SHOO Movers and Packers' furniture movers loading wrapped furniture and boxes into a truck outside a villa"
+              src="/furniture-movers-in-dubai-shoo-movers-and-packers.webp"
+              alt="SHOO Movers and Packers furniture movers dismantling and wrapping a bed frame for a move in Dubai"
               width={800}
               height={597}
               loading="eager"
@@ -240,10 +239,8 @@ export default function FurnitureMoversInDubaiPage() {
           </p>
         }
         aside={
-          <MediaBox
+          <MediaBox image={{ src: "/crew-carrying-wrapped-furniture-shoo-movers-and-packers.webp", alt: "SHOO Movers and Packers crew carrying a wrapped sofa into a covered moving truck" }}
             ratio="4/3"
-            label="Movers carrying a wrapped sofa"
-            tone="white"
           />
         }
       >
@@ -344,10 +341,9 @@ export default function FurnitureMoversInDubaiPage() {
         heading="Furniture Moving Challenges in Dubai and How We Handle Them"
       >
         <div className="mt-10 grid gap-6 lg:grid-cols-[2fr_3fr] lg:gap-10">
-          <MediaBox
+          <MediaBox image={{ src: "/furniture-in-building-service-lift-shoo-movers-and-packers.webp", alt: "SHOO Movers and Packers crew loading wrapped furniture into a padded building service lift" }}
             ratio="3/2"
             lgRatio="4/5"
-            label="Furniture in a building service lift"
             className="lg:sticky lg:top-28 lg:self-start"
           />
           <ul className="divide-y divide-secondary/15">
@@ -462,10 +458,8 @@ export default function FurnitureMoversInDubaiPage() {
           </div>
 
           <div className="space-y-8">
-            <MediaBox
+            <MediaBox image={{ src: "/padded-furniture-secured-in-truck-shoo-movers-and-packers.webp", alt: "Padded furniture secured with straps inside a SHOO Movers and Packers covered truck" }}
               ratio="16/9"
-              label="Furniture wrapped in protective padding"
-              tone="white"
             />
             <AccentBlock heading="Furniture Protection Based on Material and Construction">
               <p>
@@ -799,10 +793,8 @@ export default function FurnitureMoversInDubaiPage() {
               Moving furniture out of Dubai? We also serve Sharjah, <Link href="/movers-in-ajman" className="link">Ajman</Link>, Abu
               Dhabi, Ras Al Khaimah, Fujairah and Al Ain.
             </p>
-            <MediaBox
+            <MediaBox image={{ src: "/truck-on-uae-highway-shoo-movers-and-packers.webp", alt: "SHOO Movers and Packers moving truck travelling on a UAE highway" }}
               ratio="4/3"
-              label="Truck on a UAE highway"
-              tone="yellow"
             />
           </div>
         </div>

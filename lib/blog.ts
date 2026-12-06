@@ -2,7 +2,7 @@ import type { BlogPost } from "@/components/blog/types";
 
 /**
  * Static guides shown on the home page. Copy is exactly as supplied; the category,
- * date, author and image are placeholders until the real posts exist.
+ * date, author are placeholders until the real posts exist.
  */
 export const homeGuides: BlogPost[] = [
   {
@@ -41,7 +41,7 @@ export const homeGuides: BlogPost[] = [
     excerpt:
       "Apartment moves can involve lift reservations, building access and tighter loading arrangements. Read our apartment moving checklist for Dubai to prepare the property and belongings before the moving team arrives.",
     image: {
-      src: "/shoo-movers-truck.webp",
+      src: "/shoo-movers-and-packers-truck-cutout.webp",
       alt: "SHOO Movers and Packers truck",
     },
     category: "Moving Guides",

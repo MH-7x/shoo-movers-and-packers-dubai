@@ -100,8 +100,8 @@ export default function FurnitureStorageInDubaiPage() {
                 className="absolute inset-y-0 right-0 w-3/5 rounded-card bg-primary"
               />
               <Image
-                src="/movers-in-dubai-shoo-movers-and-packers.jpg"
-                alt="SHOO Movers and Packers crew loading wrapped furniture for climate-controlled storage in Dubai"
+                src="/furniture-storage-in-dubai-shoo-movers-and-packers.webp"
+                alt="SHOO Movers and Packers crew delivering wrapped furniture to a storage facility loading bay in Dubai"
                 width={600}
                 height={448}
                 loading="eager"
@@ -145,10 +145,8 @@ export default function FurnitureStorageInDubaiPage() {
             </div>
           </div>
 
-          <MediaBox
+          <MediaBox image={{ src: "/climate-controlled-furniture-storage-shoo-movers-and-packers.webp", alt: "Furniture wrapped and racked in a clean climate-controlled storage facility run by SHOO Movers and Packers" }}
             ratio="4/3"
-            label="Climate-controlled furniture storage facility in Dubai"
-            tone="white"
           />
         </div>
       </section>
@@ -173,10 +171,8 @@ export default function FurnitureStorageInDubaiPage() {
             heading="Walk-in self-storage units in Dubai"
             icon={KeyRound}
             media={
-              <MediaBox
+              <MediaBox image={{ src: "/private-lockable-storage-unit-shoo-movers-and-packers.webp", alt: "Private lockable self-storage unit with wrapped furniture inside" }}
                 ratio="3/2"
-                label="Private lockable self-storage unit with 24/7 access"
-                tone="white"
               />
             }
             className="bg-neutral sm:p-8"
@@ -196,10 +192,8 @@ export default function FurnitureStorageInDubaiPage() {
             heading="Door-to-door moving and storage Dubai services"
             icon={Truck}
             media={
-              <MediaBox
+              <MediaBox image={{ src: "/crew-carrying-wrapped-furniture-shoo-movers-and-packers.webp", alt: "SHOO Movers and Packers crew carrying a wrapped sofa into a covered moving truck" }}
                 ratio="3/2"
-                label="SHOO Movers and Packers crew wrapping and loading furniture into covered truck"
-                tone="white"
               />
             }
             className="bg-neutral sm:p-8"
@@ -395,10 +389,8 @@ export default function FurnitureStorageInDubaiPage() {
             heading="Household storage Dubai"
             icon={Home}
             media={
-              <MediaBox
+              <MediaBox image={{ src: "/household-furniture-wrapped-in-breathable-covers-shoo-movers-and-packers.webp", alt: "Household furniture wrapped in breathable covers in a storage unit" }}
                 ratio="3/2"
-                label="Household furniture wrapped in breathable covers"
-                tone="white"
               />
             }
             className="bg-neutral sm:p-8"
@@ -426,10 +418,8 @@ export default function FurnitureStorageInDubaiPage() {
             heading="Office storage Dubai"
             icon={Building2}
             media={
-              <MediaBox
+              <MediaBox image={{ src: "/office-furniture-and-archive-boxes-in-storage-shoo-movers-and-packers.webp", alt: "Office desks, chairs and archive boxes stored in an orderly storage room" }}
                 ratio="3/2"
-                label="Office desks, chairs, and archive boxes in storage"
-                tone="white"
               />
             }
             className="bg-neutral sm:p-8"
@@ -453,10 +443,8 @@ export default function FurnitureStorageInDubaiPage() {
             heading="Short-term storage Dubai and long-term storage plans"
             icon={CalendarClock}
             media={
-              <MediaBox
+              <MediaBox image={{ src: "/flexible-short-and-long-term-storage-unit-shoo-movers-and-packers.webp", alt: "Short-term and long-term storage units at different sizes" }}
                 ratio="3/2"
-                label="Flexible short-term and long-term storage unit"
-                tone="white"
               />
             }
             className="bg-neutral sm:p-8"
@@ -629,9 +617,8 @@ export default function FurnitureStorageInDubaiPage() {
           </p>
         }
         aside={
-          <MediaBox
+          <MediaBox image={{ src: "/secure-storage-corridor-with-cctv-shoo-movers-and-packers.webp", alt: "Secure storage corridor with individually lockable units and CCTV cameras" }}
             ratio="4/3"
-            label="24/7 CCTV and individually lockable storage corridors"
           />
         }
       >
@@ -768,10 +755,8 @@ export default function FurnitureStorageInDubaiPage() {
           </ul>
 
           <div className="space-y-6">
-            <MediaBox
+            <MediaBox image={{ src: "/breathable-covers-and-labelled-hardware-bags-shoo-movers-and-packers.webp", alt: "Breathable cotton covers and labelled hardware bags prepared for furniture storage" }}
               ratio="4/3"
-              label="Breathable cotton covers and labeled hardware bags"
-              tone="white"
             />
             <div className="rounded-card border-l-4 border-primary bg-white p-6 leading-relaxed">
               <div className="mb-2 flex items-center gap-2 font-bold text-secondary">
@@ -821,9 +806,8 @@ export default function FurnitureStorageInDubaiPage() {
             </div>
           </div>
 
-          <MediaBox
+          <MediaBox image={{ src: "/shoo-crew-with-covered-truck-shoo-movers-and-packers.webp", alt: "The SHOO Movers and Packers crew standing beside a covered moving truck in Dubai" }}
             ratio="4/3"
-            label="SHOO Movers and Packers moving and storage crew with covered truck"
           />
         </div>
       </section>

@@ -79,7 +79,7 @@ export default function AboutPageRoute() {
           </div>
           <div className="relative mx-auto w-full max-w-md py-6 lg:max-w-none">
             <div aria-hidden="true" className="absolute inset-y-0 left-0 w-3/5 rounded-card bg-primary" />
-            <ImagePlaceholder ratio="4/5" tone="neutral" slot="Team image" alt={"The SHOO Movers and Packers team beside a covered moving truck in Dubai"} className="relative ml-auto w-[92%]" />
+            <ImagePlaceholder image={{ src: "/about-shoo-movers-and-packers-team.webp" }} eager ratio="4/5" alt="The SHOO Movers and Packers team in front of a company moving truck in Dubai" className="relative ml-auto w-[92%]" />
           </div>
         </div>
       </section>
@@ -98,7 +98,7 @@ export default function AboutPageRoute() {
                 the initial survey to the final furniture assembly.</p>
             </div>
           </div>
-          <ImagePlaceholder ratio="16/9" slot="Company image" alt={"SHOO Movers and Packers crew carrying furniture from a Dubai apartment tower to a covered truck"} className="mt-12 lg:mt-16" />
+          <ImagePlaceholder image={{ src: "/shoo-movers-and-packers-crew-carrying-furniture-from-apartment-tower.webp" }} ratio="16/9" alt="SHOO Movers and Packers crew carrying furniture from a Dubai apartment tower to a covered truck" className="mt-12 lg:mt-16" />
         </div>
       </section>
       <section id="numbers" aria-labelledby="numbers-heading" className="bg-primary text-secondary px-4 py-14 sm:px-6 lg:py-24">
@@ -172,7 +172,7 @@ export default function AboutPageRoute() {
       </section>
       <section id="people" aria-labelledby="people-heading" className="px-4 py-14 sm:px-6 lg:py-24">
         <div className="mx-auto max-w-7xl md:px-10 grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
-          <ImagePlaceholder ratio="4/3" slot="Crew image" alt={"SHOO Movers and Packers' packers, furniture handlers and drivers working together on a move"} />
+          <ImagePlaceholder image={{ src: "/packers-furniture-handlers-and-drivers-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers packers, furniture handlers and drivers working together on a move" />
           <div>
             <h2 id="people-heading" className="text-2xl leading-tight font-bold sm:text-3xl lg:text-4xl">The People Behind Every Move</h2>
             <div className="mt-6 space-y-4 text-base sm:text-lg">

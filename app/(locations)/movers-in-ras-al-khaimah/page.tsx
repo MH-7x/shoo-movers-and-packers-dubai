@@ -123,7 +123,7 @@ export default function MoversInRasAlKhaimahPage() {
           </div>
         }
         media={
-          <ImagePlaceholder ratio="4/3" tone="white" slot="Hero image" alt={"SHOO Movers and Packers crew loading a covered moving truck for a move in Ras Al Khaimah"} />
+          <ImagePlaceholder image={{ src: "/movers-in-ras-al-khaimah-shoo-movers-and-packers.webp" }} eager ratio="4/3" alt="Movers in Ras Al Khaimah: SHOO Movers and Packers crew and truck in a residential community" />
         }
       >
         <p>Moving to a new home or office? SHOO Movers and Packers handles packing,
@@ -149,7 +149,7 @@ export default function MoversInRasAlKhaimahPage() {
           </>
         }
         media={
-          <ImagePlaceholder ratio="1/1" slot="Team image" alt={"SHOO Movers and Packers team preparing a move in Ras Al Khaimah"} />
+          <ImagePlaceholder image={{ src: "/shoo-team-preparing-a-move-shoo-movers-and-packers.webp" }} ratio="1/1" alt="The SHOO Movers and Packers team preparing a move beside a covered truck" />
         }
       />
       <ServicesSection
@@ -167,7 +167,7 @@ export default function MoversInRasAlKhaimahPage() {
               heading: "House and Home Movers in Ras Al Khaimah",
               icon: <House />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: House and Home Movers in Ras Al Khaimah" alt={"House and Home Movers in Ras Al Khaimah – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/house-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers house movers carrying furniture and labelled boxes out of a family home in Dubai" />
               ),
               description: (
                 <>
@@ -185,7 +185,7 @@ export default function MoversInRasAlKhaimahPage() {
               heading: "Villa Movers in Ras Al Khaimah",
               icon: <Castle />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Villa Movers in Ras Al Khaimah" alt={"Villa Movers in Ras Al Khaimah – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/villa-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers villa movers carrying wrapped furniture along a villa driveway in Dubai" />
               ),
               description: (
                 <>
@@ -202,7 +202,7 @@ export default function MoversInRasAlKhaimahPage() {
               heading: "Apartment Movers in Ras Al Khaimah",
               icon: <Building />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Apartment Movers in Ras Al Khaimah" alt={"Apartment Movers in Ras Al Khaimah – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/apartment-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers apartment movers taking furniture through a Dubai tower lobby to the service lift" />
               ),
               description: (
                 <>
@@ -219,7 +219,7 @@ export default function MoversInRasAlKhaimahPage() {
               heading: "Office Movers in Ras Al Khaimah",
               icon: <Building2 />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Office Movers in Ras Al Khaimah" alt={"Office Movers in Ras Al Khaimah – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/office-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers office movers moving labelled crates and desks out of a Dubai office building" />
               ),
               description: (
                 <>
@@ -236,7 +236,7 @@ export default function MoversInRasAlKhaimahPage() {
               heading: "Furniture Movers in Ras Al Khaimah",
               icon: <Sofa />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Furniture Movers in Ras Al Khaimah" alt={"Furniture Movers in Ras Al Khaimah – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/furniture-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers furniture movers dismantling and wrapping a bed frame for a move in Dubai" />
               ),
               description: (
                 <>
@@ -254,7 +254,7 @@ export default function MoversInRasAlKhaimahPage() {
               heading: "Local and Inter-Emirate Moving Services",
               icon: <Truck />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Local and Inter-Emirate Moving Services" alt={"Local and Inter-Emirate Moving Services – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/local-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="Local movers from SHOO Movers and Packers unloading a small move from a covered truck in Dubai" />
               ),
               description: (
                 <>
@@ -271,7 +271,7 @@ export default function MoversInRasAlKhaimahPage() {
               heading: "Moving and Storage Solutions",
               icon: <Warehouse />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Moving and Storage Solutions" alt={"Moving and Storage Solutions – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/furniture-storage-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers crew delivering wrapped furniture to a storage facility loading bay in Dubai" />
               ),
               description: (
                 <>
@@ -429,7 +429,7 @@ export default function MoversInRasAlKhaimahPage() {
         id="moving-in-ras-al-khaimah-what-we-plan-for-before"
         heading="Moving in Ras Al Khaimah: What We Plan for Before Moving Day"
         media={
-          <ImagePlaceholder ratio="4/3" tone="neutral" slot="Operations image" alt={"SHOO Movers and Packers crew protecting furniture and planning access for a move in Ras Al Khaimah"} />
+          <ImagePlaceholder image={{ src: "/truck-arriving-at-gated-villa-community-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers moving truck arriving at a gated villa community entrance in the UAE" />
         }
         items={[
             {

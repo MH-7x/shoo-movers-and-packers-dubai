@@ -381,8 +381,8 @@ function HeroTruck() {
               className="absolute inset-y-0 right-0 w-3/5 rounded-card bg-primary"
             />
             <Image
-              src="/movers-in-dubai-shoo-movers-and-packers.jpg"
-              alt="SHOO Movers and Packers crew loading boxes into a moving truck outside a villa in Dubai"
+              src="/local-movers-in-dubai-shoo-movers-and-packers.webp"
+              alt="Local movers from SHOO Movers and Packers unloading a small move from a covered truck in Dubai"
               width={600}
               height={448}
               loading="eager"
@@ -431,7 +431,7 @@ export default function LocalMoversInDubaiPage() {
             movers and packing support.
           </p>
         }
-        media={<MediaBox ratio="4/3" label="Small move: furniture and boxes" />}
+        media={<MediaBox image={{ src: "/small-move-furniture-and-boxes-shoo-movers-and-packers.webp", alt: "A small furniture and box move being loaded by SHOO Movers and Packers" }} ratio="4/3" />}
       >
         <ul className="divide-y divide-secondary/15">
           <NumberedItem
@@ -509,7 +509,7 @@ export default function LocalMoversInDubaiPage() {
           <Card
             heading="Pickup Trucks and Moving Vehicles for Local Moves"
             className="bg-white"
-            media={<MediaBox ratio="3/2" label="Pickup truck being loaded" />}
+            media={<MediaBox image={{ src: "/pickup-truck-being-loaded-shoo-movers-and-packers.webp", alt: "A pickup truck being loaded for a local move by SHOO Movers and Packers" }} ratio="3/2" />}
           >
             <p>
               For a smaller load, a pickup truck may be appropriate. Larger
@@ -523,7 +523,7 @@ export default function LocalMoversInDubaiPage() {
           <Card
             heading="Moving Trucks With Professional Labour"
             className="bg-white"
-            media={<MediaBox ratio="3/2" label="Movers carrying furniture" />}
+            media={<MediaBox image={{ src: "/crew-carrying-wrapped-furniture-shoo-movers-and-packers.webp", alt: "SHOO Movers and Packers crew carrying a wrapped sofa into a covered moving truck" }} ratio="3/2" />}
           >
             <p>
               Looking for a pickup truck with labour in Dubai? Our movers help
@@ -537,7 +537,7 @@ export default function LocalMoversInDubaiPage() {
             heading="Packing and Furniture Protection During Transport"
             className="bg-white"
             media={
-              <MediaBox ratio="3/2" label="Padded furniture in the truck" />
+              <MediaBox image={{ src: "/padded-furniture-secured-in-truck-shoo-movers-and-packers.webp", alt: "Padded furniture secured with straps inside a SHOO Movers and Packers covered truck" }} ratio="3/2" />
             }
           >
             <p>
@@ -564,11 +564,9 @@ export default function LocalMoversInDubaiPage() {
         }
       >
         <div className="mt-10 grid gap-4 lg:grid-cols-[2fr_3fr] lg:gap-6">
-          <MediaBox
+          <MediaBox image={{ src: "/urgent-same-day-move-shoo-movers-and-packers.webp", alt: "SHOO Movers and Packers crew completing a same-day local move in Dubai" }}
             ratio="3/2"
             lgRatio="1/1"
-            label="Urgent same-day move"
-            tone="dark"
           />
           <ul className="grid gap-4 lg:gap-6">
             <Card
@@ -758,10 +756,9 @@ export default function LocalMoversInDubaiPage() {
         }
       >
         <div className="mt-10 grid gap-4 lg:grid-cols-[2fr_3fr] lg:gap-6">
-          <MediaBox
+          <MediaBox image={{ src: "/high-rise-and-gated-community-access-shoo-movers-and-packers.webp", alt: "SHOO Movers and Packers truck at the loading bay of a Dubai high-rise building" }}
             ratio="3/2"
             lgRatio="4/5"
-            label="High-rise building or gated community"
             className="lg:sticky lg:top-28 lg:self-start"
           />
           <ul className="grid gap-4 lg:gap-6">
@@ -1037,7 +1034,7 @@ export default function LocalMoversInDubaiPage() {
             </table>
           </div>
           <div className="rounded-card bg-primary p-4 text-secondary sm:p-5">
-            <MediaBox ratio="4/3" label="Dubai skyline" tone="yellow" />
+            <MediaBox image={{ src: "/dubai-skyline-with-moving-truck-shoo-movers-and-packers.webp", alt: "SHOO Movers and Packers moving truck driving through Dubai with the city skyline behind" }} ratio="4/3" />
             <p className="p-2 pt-5 leading-relaxed sm:p-3 sm:pt-5">
               The route is only one part of local moving. A high-rise apartment
               may involve service-lift reservations, while a gated community may
@@ -1059,10 +1056,8 @@ export default function LocalMoversInDubaiPage() {
           </p>
         }
         media={
-          <MediaBox
+          <MediaBox image={{ src: "/packed-and-labelled-cartons-shoo-movers-and-packers.webp", alt: "Furniture wrapped and cartons labelled by room by SHOO Movers and Packers before a move in the UAE" }}
             ratio="3/2"
-            label="Boxes ready for moving day"
-            tone="white"
           />
         }
       >

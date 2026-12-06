@@ -122,7 +122,7 @@ export default function MoversInFujairahPage() {
           </div>
         }
         media={
-          <ImagePlaceholder ratio="4/3" tone="white" slot="Hero image" alt={"SHOO Movers and Packers crew loading a covered moving truck for a move in Fujairah"} />
+          <ImagePlaceholder image={{ src: "/movers-in-fujairah-shoo-movers-and-packers.webp" }} eager ratio="4/3" alt="Movers in Fujairah: SHOO Movers and Packers crew and truck on a street with the mountains behind" />
         }
       >
         <p>Moving to a new apartment on the Corniche, shifting your family home or
@@ -149,7 +149,7 @@ export default function MoversInFujairahPage() {
           </>
         }
         media={
-          <ImagePlaceholder ratio="1/1" slot="Team image" alt={"SHOO Movers and Packers team preparing a move in Fujairah"} />
+          <ImagePlaceholder image={{ src: "/shoo-team-preparing-a-move-shoo-movers-and-packers.webp" }} ratio="1/1" alt="The SHOO Movers and Packers team preparing a move beside a covered truck" />
         }
       />
       <ServicesSection
@@ -164,7 +164,7 @@ export default function MoversInFujairahPage() {
               heading: "House Shifting and Home Relocation in Fujairah",
               icon: <House />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: House Shifting and Home Relocation in Fujairah" alt={"House Shifting and Home Relocation in Fujairah – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/house-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers house movers carrying furniture and labelled boxes out of a family home in Dubai" />
               ),
               description: (
                 <>
@@ -180,7 +180,7 @@ export default function MoversInFujairahPage() {
               heading: "Apartment Movers in Fujairah",
               icon: <Building />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Apartment Movers in Fujairah" alt={"Apartment Movers in Fujairah – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/apartment-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers apartment movers taking furniture through a Dubai tower lobby to the service lift" />
               ),
               description: (
                 <>
@@ -196,7 +196,7 @@ export default function MoversInFujairahPage() {
               heading: "Villa Movers in Fujairah",
               icon: <Castle />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Villa Movers in Fujairah" alt={"Villa Movers in Fujairah – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/villa-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers villa movers carrying wrapped furniture along a villa driveway in Dubai" />
               ),
               description: (
                 <>
@@ -212,7 +212,7 @@ export default function MoversInFujairahPage() {
               heading: "Office Movers in Fujairah",
               icon: <Building2 />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Office Movers in Fujairah" alt={"Office Movers in Fujairah – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/office-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers office movers moving labelled crates and desks out of a Dubai office building" />
               ),
               description: (
                 <>
@@ -228,7 +228,7 @@ export default function MoversInFujairahPage() {
               heading: "Furniture Movers in Fujairah",
               icon: <Sofa />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Furniture Movers in Fujairah" alt={"Furniture Movers in Fujairah – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/furniture-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers furniture movers dismantling and wrapping a bed frame for a move in Dubai" />
               ),
               description: (
                 <>
@@ -244,7 +244,7 @@ export default function MoversInFujairahPage() {
               heading: "Local Moving Services in Fujairah",
               icon: <Truck />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Local Moving Services in Fujairah" alt={"Local Moving Services in Fujairah – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/local-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="Local movers from SHOO Movers and Packers unloading a small move from a covered truck in Dubai" />
               ),
               description: (
                 <>
@@ -260,7 +260,7 @@ export default function MoversInFujairahPage() {
               heading: "Moving and Storage Solutions",
               icon: <Warehouse />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Moving and Storage Solutions" alt={"Moving and Storage Solutions – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/furniture-storage-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers crew delivering wrapped furniture to a storage facility loading bay in Dubai" />
               ),
               description: (
                 <>
@@ -407,7 +407,7 @@ export default function MoversInFujairahPage() {
         id="moving-within-fujairah-or-across-the-uae"
         heading="Moving Within Fujairah or Across the UAE?"
         media={
-          <ImagePlaceholder ratio="4/3" tone="neutral" slot="Operations image" alt={"SHOO Movers and Packers crew protecting furniture and planning access for a move in Fujairah"} />
+          <ImagePlaceholder image={{ src: "/padded-furniture-secured-in-truck-shoo-movers-and-packers.webp" }} ratio="4/3" alt="Padded furniture secured with straps inside a SHOO Movers and Packers covered truck" />
         }
         items={[
             {

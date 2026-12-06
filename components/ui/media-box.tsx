@@ -37,7 +37,7 @@ type MediaBoxProps = {
   /** Different ratio from the `lg` breakpoint up. */
   lgRatio?: keyof typeof lgRatios;
   /** What the final photo should show. Only displayed on the placeholder. */
-  label: string;
+  label?: string;
   tone?: keyof typeof tones;
   /** Set this to swap the placeholder for the real photo. The box keeps its ratio. */
   image?: { src: string; alt: string };

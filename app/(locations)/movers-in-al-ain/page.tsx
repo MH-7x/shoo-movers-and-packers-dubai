@@ -131,7 +131,7 @@ export default function MoversInAlAinPage() {
           </div>
         }
         media={
-          <ImagePlaceholder ratio="4/3" tone="white" slot="Hero image" alt={"SHOO Movers and Packers crew loading a covered moving truck for a move in Al Ain"} />
+          <ImagePlaceholder image={{ src: "/movers-in-al-ain-shoo-movers-and-packers.webp" }} eager ratio="4/3" alt="Movers in Al Ain: SHOO Movers and Packers crew and truck at a villa compound entrance" />
         }
       >
         <p>Moving to a new home in Al Ain or relocating your office? SHOO Movers and Packers handles the packing, furniture dismantling, loading, transport and
@@ -155,7 +155,7 @@ export default function MoversInAlAinPage() {
           </>
         }
         media={
-          <ImagePlaceholder ratio="1/1" slot="Team image" alt={"SHOO Movers and Packers team preparing a move in Al Ain"} />
+          <ImagePlaceholder image={{ src: "/shoo-team-preparing-a-move-shoo-movers-and-packers.webp" }} ratio="1/1" alt="The SHOO Movers and Packers team preparing a move beside a covered truck" />
         }
       />
       <ServicesSection
@@ -172,7 +172,7 @@ export default function MoversInAlAinPage() {
               heading: "House Movers and Packers in Al Ain",
               icon: <House />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: House Movers and Packers in Al Ain" alt={"House Movers and Packers in Al Ain – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/house-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers house movers carrying furniture and labelled boxes out of a family home in Dubai" />
               ),
               description: (
                 <>
@@ -188,7 +188,7 @@ export default function MoversInAlAinPage() {
               heading: "Furniture Movers in Al Ain",
               icon: <Sofa />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Furniture Movers in Al Ain" alt={"Furniture Movers in Al Ain – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/furniture-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers furniture movers dismantling and wrapping a bed frame for a move in Dubai" />
               ),
               description: (
                 <>
@@ -205,7 +205,7 @@ export default function MoversInAlAinPage() {
               heading: "Villa Movers in Al Ain",
               icon: <Castle />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Villa Movers in Al Ain" alt={"Villa Movers in Al Ain – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/villa-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers villa movers carrying wrapped furniture along a villa driveway in Dubai" />
               ),
               description: (
                 <>
@@ -222,7 +222,7 @@ export default function MoversInAlAinPage() {
               heading: "Office Movers in Al Ain",
               icon: <Building2 />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Office Movers in Al Ain" alt={"Office Movers in Al Ain – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/office-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers office movers moving labelled crates and desks out of a Dubai office building" />
               ),
               description: (
                 <>
@@ -238,7 +238,7 @@ export default function MoversInAlAinPage() {
               heading: "Apartment Movers in Al Ain",
               icon: <Building />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Apartment Movers in Al Ain" alt={"Apartment Movers in Al Ain – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/apartment-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers apartment movers taking furniture through a Dubai tower lobby to the service lift" />
               ),
               description: (
                 <>
@@ -255,7 +255,7 @@ export default function MoversInAlAinPage() {
               heading: "Local Moving Services in Al Ain",
               icon: <Truck />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Local Moving Services in Al Ain" alt={"Local Moving Services in Al Ain – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/local-movers-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="Local movers from SHOO Movers and Packers unloading a small move from a covered truck in Dubai" />
               ),
               description: (
                 <>
@@ -271,7 +271,7 @@ export default function MoversInAlAinPage() {
               heading: "Moving and Storage Solutions in Al Ain",
               icon: <Warehouse />,
               media: (
-                <ImagePlaceholder ratio="4/3" tone="neutral" slot="Service image: Moving and Storage Solutions in Al Ain" alt={"Moving and Storage Solutions in Al Ain – SHOO Movers and Packers crew at work"} />
+                <ImagePlaceholder image={{ src: "/furniture-storage-in-dubai-shoo-movers-and-packers.webp" }} ratio="4/3" alt="SHOO Movers and Packers crew delivering wrapped furniture to a storage facility loading bay in Dubai" />
               ),
               description: (
                 <>
