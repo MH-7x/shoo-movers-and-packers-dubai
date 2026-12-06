@@ -20,6 +20,7 @@ export function ContentGrid({
   headerColor = "primary",
   items,
   footer,
+  media,
 }: ContentSectionProps) {
   const headingId = useId();
 
@@ -33,12 +34,12 @@ export function ContentGrid({
           className={cn(
             "grid gap-6 rounded-card p-6 sm:p-10 lg:items-center lg:gap-12 lg:p-14",
             headerColor === "white" ? "bg-white" : "bg-primary",
-            !image && "lg:grid-cols-[4fr_5fr]",
-            image && imagePosition === "right" && "lg:grid-cols-[3fr_2fr]",
-            image && imagePosition === "left" && "lg:grid-cols-[2fr_3fr]",
+            !image && !media && "lg:grid-cols-[4fr_5fr]",
+            !!(image || media) && imagePosition === "right" && "lg:grid-cols-[3fr_2fr]",
+            !!(image || media) && imagePosition === "left" && "lg:grid-cols-[2fr_3fr]",
           )}
         >
-          <div className={image ? "space-y-4" : "contents"}>
+          <div className={image || media ? "space-y-4" : "contents"}>
             <h2
               id={headingId}
               className="text-2xl leading-tight font-bold sm:text-3xl"
@@ -54,6 +55,16 @@ export function ContentGrid({
               {description}
             </div>
           </div>
+
+          {media && (
+            <div
+              className={cn(
+                imagePosition === "left" && "lg:order-first",
+              )}
+            >
+              {media}
+            </div>
+          )}
 
           {image && (
             <div
@@ -90,7 +101,7 @@ export function ContentGrid({
                 )}
                 <h3 className="text-lg font-bold sm:text-xl">{title}</h3>
               </div>
-              <p className="mt-3 leading-relaxed">{description}</p>
+              <div className="mt-3 space-y-3 leading-relaxed">{description}</div>
             </li>
           ))}
         </ul>

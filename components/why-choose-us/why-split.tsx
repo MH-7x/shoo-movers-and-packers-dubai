@@ -49,9 +49,9 @@ export function WhySplit({ heading, description, items }: WhyChooseUsProps) {
                 <h3 className="text-lg font-bold text-white sm:text-xl">
                   {title}
                 </h3>
-                <p className="mt-1.5 text-[0.9375rem] leading-relaxed sm:text-base">
+                <div className="mt-1.5 space-y-3 text-[0.9375rem] leading-relaxed sm:text-base">
                   {description}
-                </p>
+                </div>
               </div>
             </li>
           ))}

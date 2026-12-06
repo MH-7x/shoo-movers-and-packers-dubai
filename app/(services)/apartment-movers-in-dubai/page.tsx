@@ -39,7 +39,7 @@ import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Apartment Movers in Dubai | From AED 600 | SHOO Movers",
+    absolute: "Apartment Movers in Dubai | From AED 600 | SHOO Movers and Packers",
   },
   description:
     "Apartment movers and packers in Dubai. Studio to 3BR moves from AED 600. Packing, furniture handling, NOC coordination & insurance. 4.9★ rated. Free quote.",
@@ -108,7 +108,7 @@ export default function ApartmentMoversInDubaiPage() {
               />
               <Image
                 src="/movers-in-dubai-shoo-movers-and-packers.jpg"
-                alt="SHOO movers loading boxes into a moving truck outside a villa in Dubai"
+                alt="SHOO Movers and Packers crew loading boxes into a moving truck outside a villa in Dubai"
                 width={600}
                 height={448}
                 loading="eager"
@@ -316,7 +316,7 @@ export default function ApartmentMoversInDubaiPage() {
               while you decide what to do with it.
             </p>
             <p>
-              We offer short-term storage in climate-controlled units. This is
+              We offer <Link href="/furniture-storage-in-dubai" className="link">short-term storage</Link> in climate-controlled units. This is
               particularly important during Dubai&apos;s summer months, when
               heat can warp wooden furniture, damage leather upholstery, and
               overheat electronics left in a standard warehouse.
@@ -354,7 +354,7 @@ export default function ApartmentMoversInDubaiPage() {
               to request it.
             </p>
             <p>
-              SHOO coordinates with your building management on your behalf. We
+              SHOO Movers and Packers coordinates with your building management on your behalf. We
               confirm the NOC status before the move date so there are no
               last-minute blocks.
             </p>
@@ -433,7 +433,7 @@ export default function ApartmentMoversInDubaiPage() {
                 parked in direct sun.
               </p>
               <p className="font-semibold text-secondary">
-                SHOO Movers runs summer heat protocols during these months:
+                SHOO Movers and Packers runs summer heat protocols during these months:
               </p>
             </div>
 
@@ -562,7 +562,7 @@ export default function ApartmentMoversInDubaiPage() {
 
         <div className="mt-8 rounded-card bg-primary p-6 text-secondary sm:p-8">
           <p className="text-base leading-relaxed font-semibold sm:text-lg">
-            We also handle inter-emirate apartment moves from Dubai to Sharjah,
+            We also handle inter-emirate apartment moves from Dubai to <Link href="/movers-in-sharjah" className="link">Sharjah</Link>,
             Ajman, Abu Dhabi, Ras Al Khaimah, Al Ain, and Fujairah.
           </p>
         </div>
@@ -695,7 +695,7 @@ export default function ApartmentMoversInDubaiPage() {
               </CheckItem>
             </ul>
             <p className="mt-5 leading-relaxed">
-              SHOO&apos;s pricing is transparent and all-inclusive. The number
+              SHOO Movers and Packers&apos; pricing is transparent and all-inclusive. The number
               on your quote is the number you pay. No fuel surcharges, no
               staircase fees added afterward.
             </p>
@@ -733,11 +733,11 @@ export default function ApartmentMoversInDubaiPage() {
         <div className="mx-auto grid max-w-7xl items-center gap-10 md:px-10 lg:grid-cols-[3fr_2fr] lg:gap-16">
           <div>
             <h2 id="why-shoo-heading" className={h2Styles}>
-              Why SHOO is a trusted apartment moving company in Dubai
+              Why SHOO Movers and Packers is a trusted apartment moving company in Dubai
             </h2>
             <div className="mt-6 space-y-4 leading-relaxed">
               <p>
-                SHOO Movers and Packers has been operating in Dubai since 2020,
+                SHOO Movers has been operating in Dubai since 2020,
                 led by Muhammad Suliman. In that time, we&apos;ve completed over
                 1,500 moves across every major residential community in the
                 city. Studios, 1-bedrooms, 2-bedrooms, 3-bedrooms — across Dubai
@@ -779,7 +779,7 @@ export default function ApartmentMoversInDubaiPage() {
           <div className="space-y-6">
             <MediaBox
               ratio="4/3"
-              label="SHOO apartment moving crew with covered truck"
+              label="SHOO Movers and Packers apartment moving crew with covered truck"
             />
             <div className="rounded-card bg-neutral p-6">
               <div className="flex items-center gap-3">
@@ -825,7 +825,7 @@ export default function ApartmentMoversInDubaiPage() {
                 before you can move out. The NOC confirms you&apos;ve cleared
                 all dues and returned building access cards. Your landlord or
                 property management handles the application, but you need to
-                request it at least a few days before your move. SHOO
+                request it at least a few days before your move. SHOO Movers and Packers
                 coordinates with building management on your behalf.
               </p>
             ),
@@ -838,7 +838,7 @@ export default function ApartmentMoversInDubaiPage() {
                 Contact your building management or concierge to reserve the
                 service elevator. Most Dubai towers require 48 to 72 hours&apos;
                 advance booking, and moves are usually restricted to weekday
-                business hours. When you book with SHOO, we handle the elevator
+                business hours. When you book with SHOO Movers and Packers, we handle the elevator
                 reservation as part of our move planning.
               </p>
             ),
@@ -861,7 +861,7 @@ export default function ApartmentMoversInDubaiPage() {
             question: "Is my furniture insured during the move?",
             answer: (
               <p>
-                Yes. SHOO Movers carries full cargo and transit insurance on
+                Yes. SHOO Movers and Packers carries full cargo and transit insurance on
                 every move. Your belongings are covered from the moment we load
                 them until they&apos;re placed in your new apartment. If
                 anything is damaged, report it during the final walkthrough and
@@ -926,7 +926,7 @@ export default function ApartmentMoversInDubaiPage() {
             question: "Do apartment movers dismantle and reassemble furniture?",
             answer: (
               <p>
-                Yes. SHOO&apos;s crew dismantles beds, wardrobes, shelving
+                Yes. SHOO Movers and Packers&apos; crew dismantles beds, wardrobes, shelving
                 units, dining tables, and desk setups before loading. Everything
                 is reassembled at the new apartment. We bring the right tools
                 and hardware so nothing gets forced or stripped.

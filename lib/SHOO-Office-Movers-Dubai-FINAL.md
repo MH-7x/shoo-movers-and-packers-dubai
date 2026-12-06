@@ -58,7 +58,7 @@ Every office move starts with a free on-site survey. We walk your space, documen
 ## H2: Our office moving services
 <!-- 
   SECTION: Services Breakdown
-  Purpose: Show scope of services — what's included, what SHOO handles
+  Purpose: Show scope of services — what's included, what SHOO Movers and Packers handles
   Component: Grid or card layout works well for subsections
   Keywords hit: office relocation dubai, office furniture movers dubai, commercial movers dubai
 -->
@@ -125,7 +125,7 @@ A final walkthrough with your move coordinator confirms everything is in place. 
   Purpose: Commercial decision support — help customers budget and compare
   Component: Responsive table with note/disclaimer below
   Keywords hit: office relocation cost dubai (LSI)
-  NOTE: These are MARKET ESTIMATES from competitor research, not SHOO's pricing
+  NOTE: These are MARKET ESTIMATES from competitor research, not SHOO Movers and Packers' pricing
 -->
 
 Office relocation costs in Dubai depend on the size of your office, the amount of furniture and IT equipment, the floor level, building access restrictions, and whether you need weekend or after-hours service.
@@ -142,7 +142,7 @@ Based on current market rates from licensed movers in Dubai, here are typical pr
 
 <!-- NOTE FOR DEVELOPER: Render as a styled table with alternating row colors -->
 
-**Important:** These are market estimates compiled from published rates of licensed Dubai movers. Your actual cost depends on your specific inventory, access conditions, and schedule. SHOO provides a fixed quote after the free on-site survey — that quote is what you pay, with no hidden charges added on moving day.
+**Important:** These are market estimates compiled from published rates of licensed Dubai movers. Your actual cost depends on your specific inventory, access conditions, and schedule. SHOO Movers and Packers provides a fixed quote after the free on-site survey — that quote is what you pay, with no hidden charges added on moving day.
 
 ### H3: What affects your office moving cost
 
@@ -160,7 +160,7 @@ Several factors push costs up or down:
 
 ---
 
-## H2: Why businesses choose SHOO for office moves
+## H2: Why businesses choose SHOO Movers and Packers for office moves
 <!-- 
   SECTION: Trust & Differentiators
   Purpose: Build confidence, overcome objections
@@ -170,7 +170,7 @@ Several factors push costs up or down:
 
 ### H3: Licensed, insured, and established
 
-SHOO Movers and Packers holds a Dubai Municipality license and carries full cargo and transit insurance on every move. Founded in 2020 and led by Muhammad Suliman, the company has completed more than 1,500 moves across Dubai and the UAE. Our 4.9-star rating across 500+ reviews reflects consistent service, not a handful of cherry-picked testimonials.
+SHOO Movers holds a Dubai Municipality license and carries full cargo and transit insurance on every move. Founded in 2020 and led by Muhammad Suliman, the company has completed more than 1,500 moves across Dubai and the UAE. Our 4.9-star rating across 500+ reviews reflects consistent service, not a handful of cherry-picked testimonials.
 
 ### H3: Minimal business downtime
 
@@ -284,7 +284,7 @@ We disconnect, label, transport, and reconnect standard office IT including comp
 
 ### H3: Is our office furniture insured during the move?
 
-Yes. Full cargo and transit insurance is included in every SHOO office move quote. Coverage applies during packing, loading, transport, unloading, and setup. If anything is damaged, we handle the claim process directly.
+Yes. Full cargo and transit insurance is included in every SHOO Movers and Packers office move quote. Coverage applies during packing, loading, transport, unloading, and setup. If anything is damaged, we handle the claim process directly.
 
 ### H3: How much does it cost to move an office in Dubai?
 
@@ -315,7 +315,7 @@ Have your staff back up their computers and clear personal items from desks. Pro
   Component: CTA section with contact details, possibly a form embed
 -->
 
-Every SHOO office relocation starts with a free, no-obligation site survey. We visit your office, document your inventory, check building access at both locations, and deliver a fixed, all-inclusive quote — usually within 24 hours of the survey.
+Every SHOO Movers and Packers office relocation starts with a free, no-obligation site survey. We visit your office, document your inventory, check building access at both locations, and deliver a fixed, all-inclusive quote — usually within 24 hours of the survey.
 
 **Call:** +971 54 188 9225
 **Email:** shoomoversandpackers@gmail.com
@@ -327,7 +327,7 @@ Whether you're moving a small team across JLT or relocating an entire corporate 
 
 <!-- 
   MISSING BUSINESS INFORMATION
-  Items that would strengthen this page if provided by SHOO:
+  Items that would strengthen this page if provided by SHOO Movers and Packers:
   
   1. Specific office move case study — "We moved X company from Y to Z" 
      with real details (staff count, timeline, challenges solved)
@@ -340,8 +340,8 @@ Whether you're moving a small team across JLT or relocating an entire corporate 
   
   4. Office move crew size range — typical crew for small vs. large offices
   
-  5. SHOO's own pricing tiers — to replace the competitor-based estimates 
-     with actual SHOO rates
+  5. SHOO Movers and Packers' own pricing tiers — to replace the competitor-based estimates 
+     with actual SHOO Movers and Packers rates
 -->
 
 ---

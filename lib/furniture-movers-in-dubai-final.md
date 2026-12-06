@@ -140,7 +140,7 @@ Our crew considers load stability and separates protected items to reduce direct
 
 ### H3: Cargo and Transit Insurance for Furniture Moves
 
-For added peace of mind, all SHOO moves include cargo and transit insurance, subject to policy terms. Ask our team about the applicable coverage, exclusions and claims process before booking, especially if you are moving valuable furniture.
+For added peace of mind, all SHOO Movers and Packers moves include cargo and transit insurance, subject to policy terms. Ask our team about the applicable coverage, exclusions and claims process before booking, especially if you are moving valuable furniture.
 
 ## H2: How Much Does Furniture Moving Cost in Dubai?
 
@@ -157,7 +157,7 @@ For customers moving furniture as part of a larger property relocation, these in
 | 3-bedroom villa     | AED 2,350–3,250         |
 | 5-bedroom villa     | AED 3,150–4,350         |
 
-\*Indicative estimates for property relocations, not SHOO's fixed furniture-only rates. Actual costs vary with move volume, packing, dismantling and reassembly, travel distance, building or lift access, special handling and storage requirements.
+\*Indicative estimates for property relocations, not SHOO Movers and Packers' fixed furniture-only rates. Actual costs vary with move volume, packing, dismantling and reassembly, travel distance, building or lift access, special handling and storage requirements.
 
 ### H3: Factors That Affect Furniture Moving Costs
 
@@ -175,7 +175,7 @@ We assess your furniture and provide a fixed price for the agreed service, inclu
 
 ## H2: Why We Are Among the Best Furniture Movers in Dubai
 
-When comparing furniture moving companies in Dubai, look for clear service inclusions, appropriate protection and reliable communication. Here's what SHOO offers.
+When comparing furniture moving companies in Dubai, look for clear service inclusions, appropriate protection and reliable communication. Here's what SHOO Movers and Packers offers.
 
 ### H3: Licensed and Insured Furniture Movers
 
@@ -241,7 +241,7 @@ Tell our crew where each piece belongs so we can complete the agreed setup.
 
 ## H2: What Our Customers Say About Our Furniture Moving Services
 
-Read what customers say about their moving experience with SHOO, from the care our crews take with belongings to communication and delivery. Our company-wide rating is 4.9 stars from over 500 reviews.
+Read what customers say about their moving experience with SHOO Movers and Packers, from the care our crews take with belongings to communication and delivery. Our company-wide rating is 4.9 stars from over 500 reviews.
 
 ## H2: Furniture Movers Across Dubai and the UAE
 
@@ -350,7 +350,7 @@ export const metadata: Metadata = {
 - Render one H1 and 13 H2 sections. Use H3 for substantial subsections; compact card titles may be bold labels. Strip all literal heading-level prefixes.
 - Quote form: collect name, contact number, furniture list, pickup/delivery areas, preferred date, access information and optional photographs. Use actual form handling, validation and consent/privacy notice. Keep a visible quote CTA near the hero, pricing and footer.
 - Add crawlable internal links to actual live service and location routes; do not invent URLs. Link to this page from homepage and related service pages. Add it to the sitemap. Redirect any previous published route permanently to the canonical URL if applicable.
-- Use real SHOO photographs with descriptive alt text and responsive sizing. Add an actual social sharing image if available. Keep mobile pricing table readable and FAQ controls keyboard accessible.
+- Use real SHOO Movers and Packers photographs with descriptive alt text and responsive sizing. Add an actual social sharing image if available. Keep mobile pricing table readable and FAQ controls keyboard accessible.
 - If using structured data, use accurate Service and BreadcrumbList markup and reference the site's existing business entity. Do not invent address, review data, or prices. Do not expect FAQ or self-serving business review rich results.
 - Before launch: confirm actual packing material inventory, insurance wording, specialist furniture limits, current review counts and source/date of the supplied indicative market estimates. The packing table is general material guidance, not a claim that every material is stocked. The title uses approved promotional 'best'; body uses 'among the best' rather than an unverifiable number-one ranking. No exact furniture-only rates were supplied.
 - Verify production HTTP 200, canonical, indexability, rendered headings, functional forms, links, mobile performance and accessibility. No live implementation was tested.

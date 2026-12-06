@@ -21,6 +21,8 @@ export type ContentSectionProps = {
   imagePosition?: "left" | "right";
   /** Background of the intro panel. Defaults to "primary" (yellow). */
   headerColor?: "primary" | "white";
+  /** Any node (e.g. an image placeholder) shown like `image`, at 4:3 width. */
+  media?: ReactNode;
   items: ContentSectionItem[];
   /** Optional extra content shown under the cards (paragraphs, links...). */
   footer?: ReactNode;

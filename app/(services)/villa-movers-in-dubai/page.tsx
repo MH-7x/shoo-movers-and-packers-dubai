@@ -104,7 +104,7 @@ export default function VillaMoversInDubaiPage() {
               />
               <Image
                 src="/movers-in-dubai-shoo-movers-and-packers.jpg"
-                alt="SHOO villa movers loading household furniture and boxes into a moving truck outside a Dubai villa"
+                alt="SHOO Movers and Packers' villa movers loading household furniture and boxes into a moving truck outside a Dubai villa"
                 width={600}
                 height={448}
                 loading="eager"
@@ -175,8 +175,7 @@ export default function VillaMoversInDubaiPage() {
           <div className="rounded-card border-l-4 border-primary bg-white p-6 leading-relaxed sm:p-8">
             <p>
               That is why villa relocation in Dubai requires a villa moving
-              company in Dubai that has done this before. SHOO Movers and
-              Packers has completed 1,500+ moves across Dubai, including villas
+              company in Dubai that has done this before. SHOO Movers and Packers has completed 1,500+ moves across Dubai, including villas
               in Arabian Ranches, Dubai Hills Estate, Palm Jumeirah, Emirates
               Hills, and DAMAC Hills. We know what each community requires
               because we have moved families in and out of them.
@@ -295,7 +294,7 @@ export default function VillaMoversInDubaiPage() {
           >
             <p>
               These spaces are easy to forget when planning a move, but they add
-              significant volume. SHOO inventories and packs them separately, so
+              significant volume. SHOO Movers and Packers inventories and packs them separately, so
               nothing gets left behind or mixed into the wrong room.
             </p>
           </Card>
@@ -314,7 +313,7 @@ export default function VillaMoversInDubaiPage() {
           >
             <p>
               If your new villa is not ready when your current lease ends,
-              short-term and long-term climate-controlled storage is available.
+              short-term and long-term <Link href="/furniture-storage-in-dubai" className="link">climate-controlled storage</Link> is available.
               Your belongings stay protected during the gap, and we deliver them
               when the new place is ready.
             </p>
@@ -347,7 +346,7 @@ export default function VillaMoversInDubaiPage() {
                   Typical layout and access considerations
                 </th>
                 <th scope="col" className="px-4 py-3.5 font-semibold">
-                  How SHOO plans the move
+                  How SHOO Movers and Packers plans the move
                 </th>
               </tr>
             </thead>
@@ -410,8 +409,8 @@ export default function VillaMoversInDubaiPage() {
 
         <p className="mt-6 max-w-4xl leading-relaxed">
           Moving a villa outside Dubai? Our team also handles inter-emirate
-          villa relocations to Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Al
-          Ain, and Fujairah.
+          villa relocations to Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, <Link href="/movers-in-al-ain" className="link">Al
+          Ain</Link>, and Fujairah.
         </p>
 
         <div className="mt-8">
@@ -439,7 +438,7 @@ export default function VillaMoversInDubaiPage() {
         aside={
           <MediaBox
             ratio="4/3"
-            label="SHOO moving truck arriving at a gated villa community in Dubai"
+            label="SHOO Movers and Packers moving truck arriving at a gated villa community in Dubai"
           />
         }
       >
@@ -516,7 +515,7 @@ export default function VillaMoversInDubaiPage() {
             </p>
             <p>
               The resident or tenant applies for the NOC. This is not something
-              the moving company can do on your behalf. What SHOO does handle is
+              the moving company can do on your behalf. What SHOO Movers and Packers does handle is
               the logistics around it: scheduling the move around the approval
               timeline, booking lifts in multi-story villas, clearing the
               community gate for the truck, and reserving loading bays where
@@ -695,7 +694,7 @@ export default function VillaMoversInDubaiPage() {
       <Band
         id="why-shoo"
         tone="neutral"
-        heading="Why choose SHOO as your villa movers in Dubai"
+        heading="Why choose SHOO Movers and Packers as your villa movers in Dubai"
       >
         <ul className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           <Card
@@ -704,7 +703,7 @@ export default function VillaMoversInDubaiPage() {
             className="bg-white sm:p-8"
           >
             <p>
-              Since 2020, SHOO Movers and Packers has completed over 1,500
+              Since 2020, SHOO Movers has completed over 1,500
               residential and commercial moves across Dubai and the UAE. That
               includes villas of every size, from 2-bedroom townhouses to
               7-bedroom properties in Emirates Hills.
@@ -729,7 +728,7 @@ export default function VillaMoversInDubaiPage() {
             className="bg-white sm:p-8"
           >
             <p>
-              SHOO is a fully licensed moving company under Dubai Municipality
+              SHOO Movers and Packers is a fully licensed moving company under Dubai Municipality
               regulations. We are compliant with all operational and safety
               requirements for residential and commercial moves.
             </p>
@@ -883,7 +882,7 @@ export default function VillaMoversInDubaiPage() {
                 3,250. A 5-bedroom villa ranges from AED 3,150 to AED 4,350.
                 These are indicative ranges — your actual price depends on item
                 volume, packing requirements, distance, and community access.
-                SHOO provides a fixed quote after a free on-site survey with no
+                SHOO Movers and Packers provides a fixed quote after a free on-site survey with no
                 hidden fees.
               </p>
             ),
@@ -939,7 +938,7 @@ export default function VillaMoversInDubaiPage() {
             question: "What happens if something is damaged during the move?",
             answer: (
               <p>
-                SHOO carries full cargo and transit insurance. Any damage is
+                SHOO Movers and Packers carries full cargo and transit insurance. Any damage is
                 documented on-site and a claim process is initiated. Coverage
                 details are discussed during the initial survey.
               </p>
@@ -963,7 +962,7 @@ export default function VillaMoversInDubaiPage() {
             question: "Do you help with community permits and NOCs?",
             answer: (
               <p>
-                The resident applies for the NOC. SHOO handles the logistics
+                The resident applies for the NOC. SHOO Movers and Packers handles the logistics
                 around it: scheduling around approval timelines, coordinating
                 gate clearances, booking lifts, and reserving loading bays.
               </p>
@@ -985,7 +984,7 @@ export default function VillaMoversInDubaiPage() {
             question: "Do you move villas to other emirates?",
             answer: (
               <p>
-                Yes. SHOO covers moves from Dubai to Sharjah, Ajman, Abu Dhabi,
+                Yes. SHOO Movers and Packers covers moves from Dubai to Sharjah, Ajman, Abu Dhabi,
                 Ras Al Khaimah, Al Ain, and Fujairah. Villa shifting between
                 emirates follows the same process, with distance factored into
                 the quote.
@@ -1015,7 +1014,7 @@ export default function VillaMoversInDubaiPage() {
               <p>
                 Have these ready when you reach out: your move date, the
                 addresses of both villas, and an approximate room count. We will
-                schedule a free on-site survey and give you a fixed,
+                schedule a <Link href="/contact-us" className="font-semibold text-primary underline decoration-2 underline-offset-4 hover:text-white">free on-site survey</Link> and give you a fixed,
                 all-inclusive price.
               </p>
               <p>

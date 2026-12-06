@@ -12,7 +12,7 @@ export const homeGuides: BlogPost[] = [
       "From booking movers and packing belongings to preparing the new property, our Dubai moving checklist covers the key tasks to organize before, during and after your move.",
     image: {
       src: "/movers-in-dubai-shoo-movers-and-packers.jpg",
-      alt: "SHOO movers loading boxes into a truck outside a Dubai villa",
+      alt: "SHOO Movers and Packers crew loading boxes into a truck outside a Dubai villa",
     },
     category: "Moving Guides",
     date: "2026-11-14",
@@ -27,7 +27,7 @@ export const homeGuides: BlogPost[] = [
       "Some Dubai buildings require advance approval before movers can enter or use service lifts. Our Dubai moving NOC and permit guide explains what to check with building management and when to arrange access.",
     image: {
       src: "/shoo-movers-and-packers-in-dubai-truck.jpg",
-      alt: "SHOO moving truck parked at sunset in Dubai",
+      alt: "SHOO Movers and Packers moving truck parked at sunset in Dubai",
     },
     category: "Moving Guides",
     date: "2026-11-10",

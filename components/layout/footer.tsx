@@ -48,7 +48,7 @@ export function Footer() {
               id="footer-cta-heading"
               className="max-w-xl text-2xl leading-tight font-bold text-secondary uppercase sm:text-3xl lg:text-4xl"
             >
-              Moving made easy with Shoo Movers and Packers.
+              Moving made easy with SHOO Movers and Packers.
             </h2>
             <Button action="whatsapp" variant="dark" size="lg">
               Get a Quote
@@ -56,7 +56,7 @@ export function Footer() {
           </div>
           <Image
             src="/shoo-movers-truck.webp"
-            alt="Shoo Movers and Packers moving truck"
+            alt="SHOO Movers and Packers moving truck"
             width={600}
             height={440}
             sizes="(min-width: 1024px) 320px, (min-width: 768px) 260px, 240px"

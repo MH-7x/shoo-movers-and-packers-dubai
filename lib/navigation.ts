@@ -21,29 +21,29 @@ export const footerServices: NavItem[] = [
 
 export const footerLocations: NavItem[] = [
   { label: "Movers in Dubai", href: "#" },
-  { label: "Movers in Sharjah", href: "#" },
-  { label: "Movers in Ajman", href: "#" },
-  { label: "Movers in Abu Dhabi", href: "#" },
-  { label: "Movers in Ras Al Khaimah", href: "#" },
-  { label: "Movers in Al Ain", href: "#" },
-  { label: "Movers in Fujairah", href: "#" },
+  { label: "Movers in Sharjah", href: "/movers-in-sharjah" },
+  { label: "Movers in Ajman", href: "/movers-in-ajman" },
+  { label: "Movers in Abu Dhabi", href: "/movers-and-packers-in-abu-dhabi" },
+  { label: "Movers in Ras Al Khaimah", href: "/movers-in-ras-al-khaimah" },
+  { label: "Movers in Al Ain", href: "/movers-in-al-ain" },
+  { label: "Movers in Fujairah", href: "/movers-in-fujairah" },
   { label: "Movers in Umm Al Quwain", href: "#" },
 ];
 
 export const footerResources: NavItem[] = [
-  { label: "About Us", href: "#" },
-  { label: "Contact Us", href: "#" },
+  { label: "About Us", href: "/about-us" },
+  { label: "Contact Us", href: "/contact-us" },
   { label: "Blogs", href: "#" },
   { label: "FAQs", href: "#" },
-  { label: "Privacy Policy", href: "#" },
+  { label: "Privacy Policy", href: "/privacy-policy" },
   { label: "Terms & Conditions", href: "#" },
 ];
 
 /** Header navigation. Services and Locations reuse the footer lists. */
 export const mainNav: NavItem[] = [
-  { label: "About Us", href: "#" },
+  { label: "About Us", href: "/about-us" },
   { label: "Services", href: "#", children: footerServices },
   { label: "Locations", href: "#", children: footerLocations },
   { label: "Blogs", href: "#" },
-  { label: "Contact Us", href: "#" },
+  { label: "Contact Us", href: "/contact-us" },
 ];

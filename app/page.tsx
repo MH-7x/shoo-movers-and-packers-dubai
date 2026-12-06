@@ -61,7 +61,7 @@ const services = [
           access or building rules are involved.
         </p>
         <p>
-          Our <Link href="/services/local-movers">local movers in Dubai</Link>{" "}
+          Our <Link href="/local-movers-in-dubai">local movers in Dubai</Link>{" "}
           handle small and local relocations with packing, loading,
           transportation and unloading arranged around the move.
         </p>
@@ -83,7 +83,7 @@ const services = [
           wardrobes and other large furniture.
         </p>
         <p>
-          Our <Link href="/services/house-movers">house movers in Dubai</Link>{" "}
+          Our <Link href="/house-movers-in-dubai">house movers in Dubai</Link>{" "}
           provide packing, secure loading, transportation, unloading and
           furniture setup at your new home.
         </p>
@@ -103,7 +103,7 @@ const services = [
         </p>
         <p>
           Our{" "}
-          <Link href="/services/apartment-movers">
+          <Link href="/apartment-movers-in-dubai">
             apartment movers in Dubai
           </Link>{" "}
           handle studio and apartment moves while coordinating practical
@@ -125,7 +125,7 @@ const services = [
           coordination in gated communities.
         </p>
         <p>
-          Our <Link href="/services/villa-movers">villa movers in Dubai</Link>{" "}
+          Our <Link href="/villa-movers-in-dubai">villa movers in Dubai</Link>{" "}
           plan the packing, furniture handling, loading, transport and
           reassembly required for multi-room villa relocations.
         </p>
@@ -147,7 +147,7 @@ const services = [
           the business under control.
         </p>
         <p>
-          Our <Link href="/services/office-movers">office movers in Dubai</Link>{" "}
+          Our <Link href="/office-movers-in-dubai">office movers in Dubai</Link>{" "}
           relocate office furniture, files and IT equipment, with moving plans
           that can be arranged around your working schedule.
         </p>
@@ -165,7 +165,7 @@ const services = [
     description: (
       <p>
         Not every job involves an entire property. Our{" "}
-        <Link href="/services/furniture-movers">furniture movers in Dubai</Link>{" "}
+        <Link href="/furniture-movers-in-dubai">furniture movers in Dubai</Link>{" "}
         can dismantle, pad, transport and reassemble beds, wardrobes, sofas and
         other furniture that needs careful handling between locations.
       </p>
@@ -183,10 +183,10 @@ const services = [
       <>
         <p>
           If the new property is not ready or you need extra space between
-          moving dates, SHOO provides secure short- and long-term storage.
+          moving dates, SHOO Movers and Packers provides secure short- and long-term storage.
         </p>
         <p>
-          Our <Link href="/services/storage">furniture storage in Dubai</Link>{" "}
+          Our <Link href="/furniture-storage-in-dubai">furniture storage in Dubai</Link>{" "}
           includes climate-controlled options for belongings that need
           additional protection from Dubai&apos;s heat.
         </p>
@@ -203,7 +203,7 @@ const whyChooseUs: WhyChooseUsProps = {
       Choosing between moving companies in Dubai usually comes down to more than
       price. You need to know who will handle your belongings, what the quote
       includes, what protection applies during transport and whether the team
-      understands Dubai&apos;s building and access requirements. SHOO backs its
+      understands Dubai&apos;s building and access requirements. SHOO Movers and Packers backs its
       moving service with documented experience, clear pricing and practical
       support before and during the move.
     </p>
@@ -223,7 +223,7 @@ const whyChooseUs: WhyChooseUsProps = {
       featured: true,
       title: "4.9★ Rating From 500+ Reviews",
       description:
-        'SHOO holds a 4.9-star rating based on more than 500 reviews. For customers comparing the best movers in Dubai, that track record provides something more useful than broad claims such as "best" or "most trusted."',
+        'SHOO Movers and Packers holds a 4.9-star rating based on more than 500 reviews. For customers comparing the best movers in Dubai, that track record provides something more useful than broad claims such as "best" or "most trusted."',
     },
     {
       id: "licensed",
@@ -237,14 +237,14 @@ const whyChooseUs: WhyChooseUsProps = {
       icon: <ShieldCheck />,
       title: "Full Cargo and Transit Insurance",
       description:
-        "All SHOO moves include cargo and transit insurance while belongings are being transported. Insurance does not remove every possible moving risk, but it adds an important layer of protection during the relocation process.",
+        "All SHOO Movers and Packers moves include cargo and transit insurance while belongings are being transported. Insurance does not remove every possible moving risk, but it adds an important layer of protection during the relocation process.",
     },
     {
       id: "pricing",
       icon: <Receipt />,
       title: "Fixed, All-Inclusive Pricing",
       description:
-        "After the move is assessed, SHOO provides a fixed, all-inclusive quote based on the agreed scope of work. You know the price before moving day without hidden fees or surprise access surcharges being added later.",
+        "After the move is assessed, SHOO Movers and Packers provides a fixed, all-inclusive quote based on the agreed scope of work. You know the price before moving day without hidden fees or surprise access surcharges being added later.",
     },
     {
       id: "movers",
@@ -258,7 +258,7 @@ const whyChooseUs: WhyChooseUsProps = {
       icon: <Headset />,
       title: "24/7 Customer Support",
       description:
-        "Moving questions do not always come up during office hours. SHOO provides 24/7 customer support and real-time move updates so you can stay informed before and during the relocation.",
+        "Moving questions do not always come up during office hours. SHOO Movers and Packers provides 24/7 customer support and real-time move updates so you can stay informed before and during the relocation.",
     },
     {
       id: "planning",
@@ -277,7 +277,7 @@ const dubaiMoving: ContentSectionProps = {
     <p>
       A move in Dubai can involve more than packing and transport. Building
       approvals, service-lift access, community entry requirements and summer
-      heat can all affect how moving day should be planned. SHOO accounts for
+      heat can all affect how moving day should be planned. SHOO Movers and Packers accounts for
       these details in advance so fewer problems are left to solve when the crew
       arrives.
     </p>
@@ -287,7 +287,7 @@ const dubaiMoving: ContentSectionProps = {
       id: "building-nocs",
       title: "Building NOCs and Moving Approvals",
       description:
-        "Some residential and commercial properties require a moving NOC or prior approval from building management. Where required, SHOO coordinates the relevant access requirements before moving day so the crew can arrive with the necessary arrangements already addressed.",
+        "Some residential and commercial properties require a moving NOC or prior approval from building management. Where required, SHOO Movers and Packers coordinates the relevant access requirements before moving day so the crew can arrive with the necessary arrangements already addressed.",
     },
     {
       id: "service-lifts",
@@ -299,13 +299,13 @@ const dubaiMoving: ContentSectionProps = {
       id: "gated-communities",
       title: "Gated Community Clearances",
       description:
-        "Villa moves in gated communities can involve additional entry arrangements. SHOO plans for community access when moving in areas such as Arabian Ranches, Dubai Hills, DAMAC Hills, The Springs and Emirates Hills, with gate or community clearances coordinated where required.",
+        "Villa moves in gated communities can involve additional entry arrangements. SHOO Movers and Packers plans for community access when moving in areas such as Arabian Ranches, Dubai Hills, DAMAC Hills, The Springs and Emirates Hills, with gate or community clearances coordinated where required.",
     },
     {
       id: "summer",
       title: "Moving During Dubai's Summer",
       description:
-        "From May to October, Dubai's heat can affect how certain belongings are handled and how long vehicles should remain exposed to direct sun. Where practical, SHOO schedules earlier starts, keeps vehicle standing time in direct sunlight to a minimum and moves heat-sensitive belongings promptly into climate-controlled storage when needed.",
+        "From May to October, Dubai's heat can affect how certain belongings are handled and how long vehicles should remain exposed to direct sun. Where practical, SHOO Movers and Packers schedules earlier starts, keeps vehicle standing time in direct sunlight to a minimum and moves heat-sensitive belongings promptly into climate-controlled storage when needed.",
     },
   ],
 };
@@ -315,7 +315,7 @@ const movingProcess: ProcessProps = {
   heading: "Our 6-Step Moving Process",
   description: (
     <p>
-      SHOO follows a clear six-step process so the move is planned around your
+      SHOO Movers and Packers follows a clear six-step process so the move is planned around your
       property, belongings and access requirements from the start.
     </p>
   ),
@@ -391,7 +391,7 @@ const chooseMovers: ContentSectionProps = {
   ),
   image: {
     src: "/movers-in-dubai-shoo-movers-and-packers.jpg",
-    alt: "Best Movers in Dubai - Shoo Movers and Packers truck outside the house ready for furniture transport",
+    alt: "Best Movers in Dubai - SHOO Movers and Packers truck outside the house ready for furniture transport",
   },
   items: [
     {
@@ -406,14 +406,14 @@ const chooseMovers: ContentSectionProps = {
       icon: <Check />,
       title: "Confirm Insurance Coverage",
       description:
-        "Ask what protection applies while your belongings are being transported. SHOO provides full cargo and transit insurance on all moves, adding protection during the transportation stage.",
+        "Ask what protection applies while your belongings are being transported. SHOO Movers and Packers provides full cargo and transit insurance on all moves, adding protection during the transportation stage.",
     },
     {
       id: "written-quote",
       icon: <Check />,
       title: "Ask for a Clear Written Quote",
       description:
-        "A moving quote should explain the agreed scope before the job begins. SHOO assesses the move requirements first and provides a fixed, all-inclusive quote rather than adding unexpected charges later.",
+        "A moving quote should explain the agreed scope before the job begins. SHOO Movers and Packers assesses the move requirements first and provides a fixed, all-inclusive quote rather than adding unexpected charges later.",
     },
     {
       id: "quote-includes",
@@ -434,7 +434,7 @@ const chooseMovers: ContentSectionProps = {
       icon: <Check />,
       title: "Choose Movers Familiar With Dubai Buildings and Communities",
       description:
-        "Local experience matters when a move involves NOCs, service lifts, loading access or gated-community entry. SHOO plans for these requirements where needed, including lift bookings, building coordination and community access clearances.",
+        "Local experience matters when a move involves NOCs, service lifts, loading access or gated-community entry. SHOO Movers and Packers plans for these requirements where needed, including lift bookings, building coordination and community access clearances.",
     },
   ],
 };
@@ -453,7 +453,7 @@ const pricing: PricingProps = {
       <p>
         As a <strong>general Dubai market guide</strong>, moving estimates may
         fall within the ranges below. These are indicative market ranges, not a
-        fixed SHOO tariff. Your final quote is based on the actual scope of your
+        fixed SHOO Movers and Packers tariff. Your final quote is based on the actual scope of your
         move.
       </p>
     </>
@@ -480,8 +480,7 @@ const pricing: PricingProps = {
   body: (
     <>
       <p>
-        Rather than pricing a move only by the number of bedrooms, SHOO Movers
-        and Packers assesses the work involved first. Once the scope is
+        Rather than pricing a move only by the number of bedrooms, SHOO Movers and Packers assesses the work involved first. Once the scope is
         confirmed, you receive a fixed, all-inclusive moving quote with no
         hidden fees or surprise access surcharges.
       </p>
@@ -523,7 +522,7 @@ const serviceAreas: ContentSectionProps = {
   ),
   image: {
     src: "/shoo-movers-and-packers-in-dubai-truck.jpg",
-    alt: "SHOO movers and packers truck serving areas across Dubai",
+    alt: "SHOO Movers and Packers truck serving areas across Dubai",
   },
   imagePosition: "left",
   items: [
@@ -561,7 +560,7 @@ const serviceAreas: ContentSectionProps = {
       </p>
       <p>
         Moving within the city? Explore our{" "}
-        <Link className="link" href="/services/local-movers">
+        <Link className="link" href="/local-movers-in-dubai">
           local movers in Dubai
         </Link>{" "}
         service or call/WhatsApp{" "}
@@ -604,12 +603,12 @@ const acrossUae: ImageTextProps = {
   ),
   image: {
     src: "/movers-in-dubai-shoo-movers-and-packers.jpg",
-    alt: "SHOO movers loading a truck outside a villa for a move across the UAE",
+    alt: "SHOO Movers and Packers crew loading a truck outside a villa for a move across the UAE",
   },
   links: [
     { label: "Movers in Sharjah", href: "/movers-in-sharjah" },
     { label: "Movers in Ajman", href: "/movers-in-ajman" },
-    { label: "Movers in Abu Dhabi", href: "/movers-in-abu-dhabi" },
+    { label: "Movers in Abu Dhabi", href: "/movers-and-packers-in-abu-dhabi" },
     { label: "Movers in Ras Al Khaimah", href: "/movers-in-ras-al-khaimah" },
     { label: "Movers in Al Ain", href: "/movers-in-al-ain" },
     { label: "Movers in Fujairah", href: "/movers-in-fujairah" },
@@ -623,8 +622,7 @@ const contact: ContactProps = {
     <p>
       If you need professional movers and packers in Dubai for a house,
       apartment, villa, office, furniture move or storage-supported relocation,
-      tell us what you are moving and where it needs to go. SHOO Movers and
-      Packers will assess the scope and provide a fixed, all-inclusive quote
+      tell us what you are moving and where it needs to go. SHOO Movers and Packers will assess the scope and provide a fixed, all-inclusive quote
       before moving day.
     </p>
   ),
@@ -668,7 +666,7 @@ const homeFaqs: FaqProps = {
       question: "Is SHOO Movers and Packers licensed and insured?",
       answer: (
         <p>
-          Yes. SHOO Movers and Packers is a fully licensed moving company and
+          Yes. SHOO Movers and Packers is a <Link href="/about-us" className="link">fully licensed moving company</Link> and
           provides full cargo and transit insurance on all moves.
         </p>
       ),
@@ -859,7 +857,7 @@ export default function Home() {
             />
             <Image
               src="/shoo-movers-and-packers-in-dubai-truck.jpg"
-              alt="shoo movers and packers in dubai truck"
+              alt="SHOO Movers and Packers in dubai truck"
               width={1200}
               height={675}
               sizes="(min-width: 1024px) 560px, 100vw"

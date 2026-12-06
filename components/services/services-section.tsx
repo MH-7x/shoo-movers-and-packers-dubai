@@ -10,12 +10,15 @@ type ServicesSectionProps = {
   /** Intro under the heading. Any React content. */
   description: ReactNode;
   services: (ServiceCardProps & { id: string })[];
+  /** Optional content under the cards, e.g. a call to action. */
+  footer?: ReactNode;
 };
 
 export function ServicesSection({
   heading,
   description,
   services,
+  footer,
 }: ServicesSectionProps) {
   return (
     <section
@@ -46,6 +49,8 @@ export function ServicesSection({
             </li>
           ))}
         </ul>
+
+        {footer && <div className="mt-10">{footer}</div>}
       </div>
     </section>
   );

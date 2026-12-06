@@ -116,7 +116,7 @@ export default function FurnitureMoversInDubaiPage() {
             />
             <Image
               src="/movers-in-dubai-shoo-movers-and-packers.jpg"
-              alt="SHOO furniture movers loading wrapped furniture and boxes into a truck outside a villa"
+              alt="SHOO Movers and Packers' furniture movers loading wrapped furniture and boxes into a truck outside a villa"
               width={800}
               height={597}
               loading="eager"
@@ -219,8 +219,8 @@ export default function FurnitureMoversInDubaiPage() {
             className="bg-neutral"
           >
             <p>
-              If delivery cannot take place immediately, we offer short- and
-              long-term storage. Climate-controlled options are available for
+              If delivery cannot take place immediately, we offer <Link href="/furniture-storage-in-dubai" className="link">short- and
+              long-term storage</Link>. Climate-controlled options are available for
               heat-sensitive furniture during renovations, delayed handovers or
               temporary relocations.
             </p>
@@ -486,7 +486,7 @@ export default function FurnitureMoversInDubaiPage() {
             </AccentBlock>
             <AccentBlock heading="Cargo and Transit Insurance for Furniture Moves">
               <p>
-                For added peace of mind, all SHOO moves include cargo and
+                For added peace of mind, all SHOO Movers and Packers moves include cargo and
                 transit insurance, subject to policy terms. Ask our team about
                 the applicable coverage, exclusions and claims process before
                 booking, especially if you are moving valuable furniture.
@@ -539,7 +539,7 @@ export default function FurnitureMoversInDubaiPage() {
               </tbody>
             </table>
             <p className="mt-4 border-t border-secondary/15 pt-4 text-sm leading-relaxed">
-              *Indicative estimates for property relocations, not SHOO&apos;s
+              *Indicative estimates for property relocations, not SHOO Movers and Packers&apos;
               fixed furniture-only rates. Actual costs vary with move volume,
               packing, dismantling and reassembly, travel distance, building or
               lift access, special handling and storage requirements.
@@ -604,7 +604,7 @@ export default function FurnitureMoversInDubaiPage() {
           <p>
             When comparing furniture moving companies in Dubai, look for clear
             service inclusions, appropriate protection and reliable
-            communication. Here&apos;s what SHOO offers.
+            communication. Here&apos;s what SHOO Movers and Packers offers.
           </p>
         }
       >
@@ -753,7 +753,7 @@ export default function FurnitureMoversInDubaiPage() {
 
       <ReviewSection
         heading="What Our Customers Say About Our Furniture Moving Services"
-        description="Read what customers say about their moving experience with SHOO, from the care our crews take with belongings to communication and delivery. Our company-wide rating is 4.9 stars from over 500 reviews."
+        description="Read what customers say about their moving experience with SHOO Movers and Packers, from the care our crews take with belongings to communication and delivery. Our company-wide rating is 4.9 stars from over 500 reviews."
       />
 
       {/* Areas */}
@@ -796,7 +796,7 @@ export default function FurnitureMoversInDubaiPage() {
           <div className="rounded-card bg-primary p-6 text-secondary sm:p-8">
             <h3 className={h3Styles}>Furniture Relocation Across the UAE</h3>
             <p className="mt-2 mb-6 leading-relaxed">
-              Moving furniture out of Dubai? We also serve Sharjah, Ajman, Abu
+              Moving furniture out of Dubai? We also serve Sharjah, <Link href="/movers-in-ajman" className="link">Ajman</Link>, Abu
               Dhabi, Ras Al Khaimah, Fujairah and Al Ain.
             </p>
             <MediaBox
@@ -837,18 +837,18 @@ export default function FurnitureMoversInDubaiPage() {
             — complete household moves.
           </li>
           <li>
-            <strong>Apartment Moving Services</strong> — studio and apartment
+            <strong><Link href="/apartment-movers-in-dubai" className="link">Apartment Moving Services</Link></strong> — studio and apartment
             relocations.
           </li>
           <li>
-            <strong>Villa Moving Services</strong> — multi-room and villa moves.
+            <strong><Link href="/villa-movers-in-dubai" className="link">Villa Moving Services</Link></strong> — multi-room and villa moves.
           </li>
           <li>
-            <strong>Office Moving Services</strong> — complete business
+            <strong><Link href="/office-movers-in-dubai" className="link">Office Moving Services</Link></strong> — complete business
             relocations.
           </li>
           <li>
-            <strong>Storage Solutions</strong> — short- and long-term storage.
+            <strong><Link href="/furniture-storage-in-dubai" className="link">Storage Solutions</Link></strong> — short- and long-term storage.
           </li>
         </ul>
       </Band>
@@ -1003,7 +1003,7 @@ export default function FurnitureMoversInDubaiPage() {
             <p className="mt-5 leading-relaxed">
               Tell us what you need to move, where it is going and when you need
               it delivered. We&apos;ll assess the requirements and provide a
-              fixed quote for the agreed furniture moving service.
+              <Link href="/contact-us" className="font-semibold text-primary underline decoration-2 underline-offset-4 hover:text-white">fixed quote</Link> for the agreed furniture moving service.
             </p>
             <p className="mt-8 text-lg font-bold text-white">
               Call or WhatsApp: <PhoneLink className="text-primary" />

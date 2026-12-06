@@ -18,4 +18,6 @@ export type ProcessProps = {
   steps: ProcessStep[];
   /** Closing call to action, e.g. a paragraph with a phone link. */
   cta?: ReactNode;
+  /** Hide the number badge when the step titles already carry their number. */
+  hideBadge?: boolean;
 };

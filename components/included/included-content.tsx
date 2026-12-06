@@ -3,7 +3,7 @@ export const includedHeading =
   "What Is Included in Our Moving and Packing Service?";
 
 export const includedIntro =
-  "A well-planned move starts before anything is loaded onto the truck. Depending on the service you book, SHOO can handle the main stages of your relocation from packing and furniture preparation through transportation, reassembly and final setup.";
+  "A well-planned move starts before anything is loaded onto the truck. Depending on the service you book, SHOO Movers and Packers can handle the main stages of your relocation from packing and furniture preparation through transportation, reassembly and final setup.";
 
 export const includedSteps = [
   {

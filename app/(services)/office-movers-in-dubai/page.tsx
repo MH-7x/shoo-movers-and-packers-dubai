@@ -1,3 +1,4 @@
+import Link from "next/link";
 import {
   Building2,
   Clock,
@@ -97,7 +98,7 @@ export default function OfficeMoversInDubaiPage() {
               />
               <Image
                 src="/movers-in-dubai-shoo-movers-and-packers.jpg"
-                alt="SHOO office movers loading packed boxes and equipment into a moving truck in Dubai"
+                alt="SHOO Movers and Packers' office movers loading packed boxes and equipment into a moving truck in Dubai"
                 width={600}
                 height={448}
                 loading="eager"
@@ -209,7 +210,7 @@ export default function OfficeMoversInDubaiPage() {
         aside={
           <MediaBox
             ratio="4/3"
-            label="SHOO crew packing office workstations and labeled IT boxes"
+            label="SHOO Movers and Packers crew packing office workstations and labeled IT boxes"
           />
         }
       >
@@ -431,8 +432,8 @@ export default function OfficeMoversInDubaiPage() {
           <strong className="text-secondary">Important:</strong> These are
           market estimates compiled from published rates of licensed Dubai
           movers. Your actual cost depends on your specific inventory, access
-          conditions, and schedule. SHOO provides a fixed quote after the free
-          on-site survey — that quote is what you pay, with no hidden charges
+          conditions, and schedule. SHOO Movers and Packers provides a fixed quote after the <Link href="/contact-us" className="link">free
+          on-site survey</Link> — that quote is what you pay, with no hidden charges
           added on moving day.
         </p>
 
@@ -484,12 +485,12 @@ export default function OfficeMoversInDubaiPage() {
       <Band
         id="why-shoo"
         tone="dark"
-        heading="Why businesses choose SHOO for office moves"
+        heading="Why businesses choose SHOO Movers and Packers for office moves"
       >
         <div className="mt-10 grid gap-10 md:grid-cols-2 lg:gap-x-16 lg:gap-y-12">
           <AccentBlock heading="Licensed, insured, and established" dark>
             <p>
-              SHOO Movers and Packers holds a Dubai Municipality license and
+              SHOO Movers holds a Dubai Municipality license and
               carries full cargo and transit insurance on every move. Founded in
               2020 and led by Muhammad Suliman, the company has completed more
               than 1,500 moves across Dubai and the UAE. Our 4.9-star rating
@@ -610,7 +611,7 @@ export default function OfficeMoversInDubaiPage() {
               We regularly move offices in Downtown Dubai, Dubai Marina, Sheikh
               Zayed Road, Al Quoz, Deira, Bur Dubai, Dubai Silicon Oasis, and
               Dubai Investment Park. For offices outside Dubai — in Sharjah,
-              Ajman, Abu Dhabi, or other emirates — we provide the same
+              Ajman, <Link href="/movers-and-packers-in-abu-dhabi" className="link">Abu Dhabi</Link>, or other emirates — we provide the same
               full-service office relocation.
             </p>
           </Card>
@@ -802,7 +803,7 @@ export default function OfficeMoversInDubaiPage() {
             question: "Is our office furniture insured during the move?",
             answer: (
               <p>
-                Yes. Full cargo and transit insurance is included in every SHOO
+                Yes. Full cargo and transit insurance is included in every SHOO Movers and Packers
                 office move quote. Coverage applies during packing, loading,
                 transport, unloading, and setup. If anything is damaged, we
                 handle the claim process directly.
@@ -893,7 +894,7 @@ export default function OfficeMoversInDubaiPage() {
               Get a free office moving survey
             </h2>
             <p className="mt-5 text-base leading-relaxed sm:text-lg">
-              Every SHOO office relocation starts with a free, no-obligation
+              Every SHOO Movers and Packers office relocation starts with a free, no-obligation
               site survey. We visit your office, document your inventory, check
               building access at both locations, and deliver a fixed,
               all-inclusive quote — usually within 24 hours of the survey.

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import {
   BadgeCheck,
   Building,
@@ -37,7 +38,7 @@ import { cn } from "@/lib/utils";
 export const metadata: Metadata = {
   title: { absolute: "Local Movers in Dubai | SHOO Movers and Packers" },
   description:
-    "Local movers in Dubai for small, partial and same-day moves. SHOO offers pickup trucks with labour, insured transport and free surveys. Get a fixed quote.",
+    "Local movers in Dubai for small, partial and same-day moves. SHOO Movers and Packers offers pickup trucks with labour, insured transport and free surveys. Get a fixed quote.",
   alternates: {
     canonical: "https://shoomoversandpackersdubai.com/local-movers-in-dubai",
   },
@@ -381,7 +382,7 @@ function HeroTruck() {
             />
             <Image
               src="/movers-in-dubai-shoo-movers-and-packers.jpg"
-              alt="SHOO movers loading boxes into a moving truck outside a villa in Dubai"
+              alt="SHOO Movers and Packers crew loading boxes into a moving truck outside a villa in Dubai"
               width={600}
               height={448}
               loading="eager"
@@ -461,7 +462,7 @@ export default function LocalMoversInDubaiPage() {
             </p>
             <p>
               For more detailed support with a complete residential relocation,
-              see our House Moving and Apartment Moving services.
+              see our <Link href="/house-movers-in-dubai" className="link">House Moving</Link> and <Link href="/apartment-movers-in-dubai" className="link">Apartment Moving</Link> services.
             </p>
           </NumberedItem>
           <NumberedItem
@@ -476,7 +477,7 @@ export default function LocalMoversInDubaiPage() {
               arrangements.
             </p>
             <p>
-              For furniture-only jobs, explore our Furniture Moving service.
+              For furniture-only jobs, explore our <Link href="/furniture-movers-in-dubai" className="link">Furniture Moving</Link> service.
             </p>
           </NumberedItem>
           <NumberedItem number={4} heading="Local Office and Business Moves">
@@ -485,7 +486,7 @@ export default function LocalMoversInDubaiPage() {
               selected desks and files to more involved relocations. Access
               restrictions, equipment handling and working hours are considered
               when planning the move. Larger projects are covered in more detail
-              on our Office Moving service page.
+              on our <Link href="/office-movers-in-dubai" className="link">Office Moving</Link> service page.
             </p>
           </NumberedItem>
         </ul>
@@ -556,7 +557,7 @@ export default function LocalMoversInDubaiPage() {
         intro={
           <p>
             An unexpected move-out date or a last-minute change of plans can
-            leave little time to organize transport. SHOO offers same-day local
+            leave little time to organize transport. SHOO Movers and Packers offers same-day local
             moving services in Dubai, subject to crew, vehicle and
             building-access availability.
           </p>
@@ -673,7 +674,7 @@ export default function LocalMoversInDubaiPage() {
             <p>
               Unpacking and final setup can be added on request. If you
               can&apos;t receive everything at the new address straight away,
-              SHOO also offers short- and long-term Storage Solutions, including
+              SHOO Movers and Packers also offers short- and long-term <Link href="/furniture-storage-in-dubai" className="link">Storage Solutions</Link>, including
               climate-controlled storage for suitable belongings. Confirm any
               optional services in your quote.
             </p>
@@ -703,7 +704,7 @@ export default function LocalMoversInDubaiPage() {
             icon: processIcons[1],
             title: "Step 2 — Get a Free Survey and Fixed Quote",
             description:
-              "SHOO offers a free moving survey for every type of Dubai move, including small jobs. We assess your inventory, packing needs, vehicle requirements and access conditions, then provide a fixed, all-inclusive quotation for the agreed scope.",
+              "SHOO Movers and Packers offers a free moving survey for every type of Dubai move, including small jobs. We assess your inventory, packing needs, vehicle requirements and access conditions, then provide a fixed, all-inclusive quotation for the agreed scope.",
           },
           {
             id: "step-3",
@@ -737,7 +738,7 @@ export default function LocalMoversInDubaiPage() {
         cta={
           <p>
             <strong>
-              Request your free moving survey and receive a quote based on your
+              Request your <Link href="/contact-us" className="link">free moving survey</Link> and receive a quote based on your
               actual move.
             </strong>
           </p>
@@ -772,7 +773,7 @@ export default function LocalMoversInDubaiPage() {
                 Some buildings and residential communities require a move-in or
                 move-out permit, often called a no-objection certificate (NOC).
                 Requirements depend on the property and its management, so check
-                what applies at both addresses. SHOO helps coordinate the
+                what applies at both addresses. SHOO Movers and Packers helps coordinate the
                 relevant access arrangements, but approvals must come from the
                 responsible management.
               </p>
@@ -822,7 +823,7 @@ export default function LocalMoversInDubaiPage() {
           <p>
             For a complete residential move within Dubai, the indicative market
             estimates below provide a starting point. These are not guaranteed
-            SHOO prices, and a small or partial move may need a different
+            SHOO Movers and Packers prices, and a small or partial move may need a different
             quotation based on its actual inventory.
           </p>
         }
@@ -877,7 +878,7 @@ export default function LocalMoversInDubaiPage() {
             </AccentBlock>
             <AccentBlock heading="Transparent Fixed Quotes With No Hidden Fees">
               <p>
-                SHOO provides fixed, all-inclusive quotations for the agreed
+                SHOO Movers and Packers provides fixed, all-inclusive quotations for the agreed
                 scope of work. Our free survey helps establish what&apos;s
                 required before we confirm the amount. Tell us about stairs,
                 lift bookings, bulky items or anything that could affect access
@@ -917,7 +918,7 @@ export default function LocalMoversInDubaiPage() {
             <p>
               When comparing the best movers in Dubai for a local job, look for
               clear service inclusions, appropriate transport, insurance and
-              dependable communication. SHOO focuses on those practical details,
+              dependable communication. SHOO Movers and Packers focuses on those practical details,
               whether you need a small move or a more involved relocation.
             </p>
           </Card>
@@ -927,7 +928,7 @@ export default function LocalMoversInDubaiPage() {
             className="bg-white"
           >
             <p>
-              Since 2020, SHOO has completed 1,500+ successful moves and earned
+              Since 2020, SHOO Movers and Packers has completed <Link href="/about-us" className="link">1,500+ successful moves</Link> and earned
               a reported 4.9★ rating based on 500+ customer reviews. That track
               record covers moving requirements of different sizes across Dubai.
             </p>
@@ -938,7 +939,7 @@ export default function LocalMoversInDubaiPage() {
             className="bg-white"
           >
             <p>
-              SHOO states that it is a fully licensed moving company with Dubai
+              SHOO Movers and Packers states that it is a fully licensed moving company with Dubai
               Municipality compliance and that all moves include cargo and
               transit insurance. For peace of mind, ask our team for the
               applicable insurance terms and documentation when arranging your
@@ -1100,7 +1101,7 @@ export default function LocalMoversInDubaiPage() {
 
       <ReviewSection
         heading="Customer Reviews and Track Record"
-        description="Since 2020, SHOO has completed 1,500+ successful moves and earned a reported 4.9★ rating based on 500+ customer reviews."
+        description="Since 2020, SHOO Movers and Packers has completed 1,500+ successful moves and earned a reported 4.9★ rating based on 500+ customer reviews."
       />
 
       <FaqAccordion
@@ -1120,7 +1121,7 @@ export default function LocalMoversInDubaiPage() {
           },
           {
             id: "small-move",
-            question: "Can SHOO handle a small or partial move?",
+            question: "Can SHOO Movers and Packers handle a small or partial move?",
             answer: (
               <p>
                 Yes. We accept small and partial moves, including a limited
@@ -1134,7 +1135,7 @@ export default function LocalMoversInDubaiPage() {
             question: "Do you offer a pickup truck with labour in Dubai?",
             answer: (
               <p>
-                Yes. SHOO offers pickup-truck and moving-vehicle services with
+                Yes. SHOO Movers and Packers offers pickup-truck and moving-vehicle services with
                 professional labour. The suitable vehicle depends on the size,
                 quantity and handling needs of your belongings.
               </p>
@@ -1159,7 +1160,7 @@ export default function LocalMoversInDubaiPage() {
               <p>
                 Indicative market estimates for complete residential moves
                 include AED 600–1,100 for a studio and AED 950–2,000 for a
-                one-bedroom apartment. These are not SHOO fixed rates; the
+                one-bedroom apartment. These are not SHOO Movers and Packers fixed rates; the
                 actual quote depends on your move. We offer a free survey to
                 establish the agreed price.
               </p>
@@ -1181,7 +1182,7 @@ export default function LocalMoversInDubaiPage() {
             answer: (
               <p>
                 Possibly. Requirements vary between buildings and communities.
-                Check with the relevant management and let SHOO know about any
+                Check with the relevant management and let SHOO Movers and Packers know about any
                 approvals or booking windows so we can coordinate access
                 arrangements.
               </p>
@@ -1192,7 +1193,7 @@ export default function LocalMoversInDubaiPage() {
             question: "Is my move insured?",
             answer: (
               <p>
-                SHOO states that all moves include cargo and transit insurance.
+                SHOO Movers and Packers states that all moves include cargo and transit insurance.
                 Ask for the applicable coverage terms and documentation before
                 booking if you need details about specific items.
               </p>
@@ -1218,7 +1219,7 @@ export default function LocalMoversInDubaiPage() {
         description={
           <p>
             Need help moving a few items, relocating an apartment or arranging a
-            local business move? Tell SHOO where you&apos;re moving, what needs
+            local business move? Tell SHOO Movers and Packers where you&apos;re moving, what needs
             transporting and when you&apos;d like to move. We&apos;ll help
             assess the requirements, arrange a free survey and provide a fixed
             quote for the agreed work.

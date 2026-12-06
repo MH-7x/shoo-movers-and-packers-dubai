@@ -3,7 +3,7 @@ import { useId } from "react";
 import type { ProcessProps } from "@/components/process/types";
 
 /** Variant A: icon route. Two-tone icons on a dashed route, 3 steps per row on desktop. */
-export function ProcessRoute({ heading, description, steps, cta }: ProcessProps) {
+export function ProcessRoute({ heading, description, steps, cta, hideBadge }: ProcessProps) {
   const headingId = useId();
 
   return (
@@ -32,16 +32,18 @@ export function ProcessRoute({ heading, description, steps, cta }: ProcessProps)
                 className="relative block size-[4.5rem] rounded-2xl bg-primary/25 p-3.5 text-secondary"
               >
                 {icon}
-                <b className="absolute -top-2 -right-2 grid size-7 place-items-center rounded-full bg-secondary text-sm text-primary">
-                  {i + 1}
-                </b>
+                {!hideBadge && (
+                  <b className="absolute -top-2 -right-2 grid size-7 place-items-center rounded-full bg-secondary text-sm text-primary">
+                    {i + 1}
+                  </b>
+                )}
               </span>
               <span
                 aria-hidden="true"
                 className="absolute top-9 left-24 -right-10 hidden border-t-2 border-dashed border-secondary/25 group-nth-[3n]:hidden lg:block"
               />
               <h3 className="mt-5 text-lg font-bold sm:text-xl">{title}</h3>
-              <p className="mt-2 leading-relaxed">{description}</p>
+              <div className="mt-2 space-y-3 leading-relaxed">{description}</div>
             </li>
           ))}
         </ol>

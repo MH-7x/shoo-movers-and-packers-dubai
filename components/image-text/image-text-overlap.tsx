@@ -9,6 +9,7 @@ export function ImageTextOverlap({
   heading,
   description,
   image,
+  media,
   links,
 }: ImageTextProps) {
   const headingId = useId();
@@ -21,13 +22,17 @@ export function ImageTextOverlap({
       <div className="mx-auto max-w-7xl md:px-18 lg:grid lg:grid-cols-12">
         <div className="relative mx-auto w-full max-w-lg lg:col-span-6 lg:col-start-7 lg:row-start-1 lg:max-w-none">
           <div className="relative aspect-square overflow-hidden rounded-card">
-            <Image
-              src={image.src}
-              alt={image.alt}
-              fill
-              sizes="(min-width: 1024px) 560px, 90vw"
-              className="object-cover"
-            />
+            {image ? (
+              <Image
+                src={image.src}
+                alt={image.alt}
+                fill
+                sizes="(min-width: 1024px) 560px, 90vw"
+                className="object-cover"
+              />
+            ) : (
+              media
+            )}
           </div>
         </div>
 

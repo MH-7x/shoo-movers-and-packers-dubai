@@ -12,7 +12,9 @@ export type ServiceCardProps = {
    */
   description: ReactNode;
   /** Shown at a fixed 4:3 aspect ratio. */
-  image: { src: string; alt?: string };
+  image?: { src: string; alt?: string };
+  /** Used instead of `image`, e.g. an image placeholder. It fills the 4:3 box. */
+  media?: ReactNode;
   /** Service icon shown in the badge on the image, e.g. <House />. Optional. */
   icon?: ReactNode;
   className?: string;
@@ -32,6 +34,7 @@ export function ServiceCard({
   heading,
   description,
   image,
+  media,
   icon,
   className,
 }: ServiceCardProps) {
@@ -46,13 +49,17 @@ export function ServiceCard({
     >
       <div className="relative">
         <div className="relative aspect-4/3 overflow-hidden rounded-[calc(var(--radius-card)-0.5rem)]">
-          <Image
-            src={image.src}
-            alt={image.alt ?? ""}
-            fill
-            sizes="(min-width: 1024px) 28vw, (min-width: 640px) 45vw, 92vw"
-            className="object-cover"
-          />
+          {image ? (
+            <Image
+              src={image.src}
+              alt={image.alt ?? ""}
+              fill
+              sizes="(min-width: 1024px) 28vw, (min-width: 640px) 45vw, 92vw"
+              className="object-cover"
+            />
+          ) : (
+            media
+          )}
         </div>
 
         {icon && (

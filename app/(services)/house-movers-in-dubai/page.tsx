@@ -1,3 +1,4 @@
+import Link from "next/link";
 import {
   BadgeCheck,
   Headset,
@@ -123,7 +124,7 @@ export default function HouseMoversInDubaiPage() {
                 moving plan.
               </p>
               <p>
-                SHOO helps tenants, homeowners and families relocate within
+                SHOO Movers and Packers helps tenants, homeowners and families relocate within
                 Dubai and across the UAE. Tell us what you need to move, when
                 your new home is available and which services you want us to
                 handle. We assess the household inventory and property access
@@ -141,7 +142,7 @@ export default function HouseMoversInDubaiPage() {
             />
             <Image
               src="/movers-in-dubai-shoo-movers-and-packers.jpg"
-              alt="SHOO house movers in Dubai loading household boxes into a truck outside a villa"
+              alt="SHOO Movers and Packers' house movers in Dubai loading household boxes into a truck outside a villa"
               width={800}
               height={597}
               sizes="(min-width: 1024px) 580px, 100vw"
@@ -223,7 +224,7 @@ export default function HouseMoversInDubaiPage() {
           >
             <p>
               Belongings are loaded under supervision into covered moving
-              trucks. Cargo and transit insurance is included on all SHOO moves,
+              trucks. Cargo and transit insurance is included on all SHOO Movers and Packers moves,
               subject to the applicable policy terms.
             </p>
           </Card>
@@ -274,7 +275,7 @@ export default function HouseMoversInDubaiPage() {
             }
           >
             <p>
-              From studios to larger flats, our apartment moving service
+              From studios to larger flats, our <Link href="/apartment-movers-in-dubai" className="link">apartment moving service</Link>
               accounts for shared entrances, service lifts and restricted
               loading areas. We coordinate the move around your building&apos;s
               access arrangements.
@@ -399,7 +400,7 @@ export default function HouseMoversInDubaiPage() {
               service lift or a specific moving time.
             </p>
             <p>
-              SHOO helps coordinate these requirements before moving day,
+              SHOO Movers and Packers helps coordinate these requirements before moving day,
               because early preparation is key to stress-free moves. Where the
               owner or tenant must obtain approval, we help identify the
               arrangements that need to be completed.
@@ -428,7 +429,7 @@ export default function HouseMoversInDubaiPage() {
             <p>
               If your tenancy ends before your next home is ready, you do not
               need to arrange an immediate delivery. We can incorporate
-              temporary household storage into your relocation plan until you
+              <Link href="/furniture-storage-in-dubai" className="font-semibold text-primary underline decoration-2 underline-offset-4 hover:text-white">temporary household storage</Link> into your relocation plan until you
               can move in.
             </p>
           </AccentBlock>
@@ -510,7 +511,7 @@ export default function HouseMoversInDubaiPage() {
             </div>
             <AccentBlock heading="Fixed, All-Inclusive Quotes with No Hidden Fees">
               <p>
-                Unlike an indicative price range, your SHOO quotation is based
+                Unlike an indicative price range, your SHOO Movers and Packers quotation is based
                 on a free home survey and your agreed service scope. You receive
                 a fixed, all-inclusive price with no hidden fees or surprise
                 access surcharges for the agreed move. Discuss any changes to
@@ -543,11 +544,11 @@ export default function HouseMoversInDubaiPage() {
             initial price. A professional moving company should tell you who
             will handle your belongings, what insurance applies and which
             services the quote covers. Here&apos;s what you can expect from
-            SHOO, a house moving company in Dubai operating since 2020.
+            SHOO Movers and Packers, a house moving company in Dubai operating since 2020.
           </p>
         }
         aside={
-          <MediaBox ratio="4/3" label="SHOO team with truck" tone="white" />
+          <MediaBox ratio="4/3" label="SHOO Movers and Packers team with truck" tone="white" />
         }
       >
         <ul className="space-y-4 [&>li]:rounded-card [&>li]:bg-white [&>li]:p-6 sm:[&>li]:p-8">
@@ -568,13 +569,13 @@ export default function HouseMoversInDubaiPage() {
           >
             <p>
               Our experience spans more than 1,500 successful moves across
-              SHOO&apos;s services, from smaller households to larger
+              SHOO Movers and Packers&apos; services, from smaller households to larger
               residential relocations.
             </p>
           </IconRow>
           <IconRow heading="Customer-Rated Moving Service" icon={Star}>
             <p>
-              With a 4.9-star rating from 500+ reviews, SHOO gives you a
+              With a 4.9-star rating from 500+ reviews, SHOO Movers and Packers gives you a
               customer reputation to consider when choosing your movers.
             </p>
           </IconRow>
@@ -686,7 +687,7 @@ export default function HouseMoversInDubaiPage() {
             <p>
               Temporary storage is useful if your new property is unavailable,
               renovation work is still underway or your moving dates do not
-              align. SHOO can coordinate storage between collection and
+              align. SHOO Movers and Packers can coordinate storage between collection and
               delivery.
             </p>
           </Card>
@@ -727,7 +728,7 @@ export default function HouseMoversInDubaiPage() {
         heading="Areas We Serve Across Dubai"
         intro={
           <p>
-            SHOO provides house shifting services across Dubai&apos;s apartment
+            SHOO Movers and Packers provides house shifting services across Dubai&apos;s apartment
             districts, family neighborhoods and gated communities, including:
           </p>
         }
@@ -764,7 +765,7 @@ export default function HouseMoversInDubaiPage() {
           <h3 className={h3Styles}>Moving from Dubai to Other UAE Locations</h3>
           <p className="mt-2 max-w-3xl leading-relaxed">
             Our household relocation services also cover moves from Dubai to
-            Sharjah, Ajman, Abu Dhabi, Ras Al Khaimah, Al Ain and Fujairah.
+            Sharjah, Ajman, Abu Dhabi, <Link href="/movers-in-ras-al-khaimah" className="link">Ras Al Khaimah</Link>, Al Ain and Fujairah.
             Share both addresses when requesting your quote so we can plan the
             journey and delivery arrangements.
           </p>
@@ -813,7 +814,7 @@ export default function HouseMoversInDubaiPage() {
               <p>
                 Indicative estimates start at AED 600–1,100 for a studio
                 apartment; a three-bedroom villa is estimated at AED
-                2,350–3,250. These are market estimates, not guaranteed SHOO
+                2,350–3,250. These are market estimates, not guaranteed SHOO Movers and Packers
                 prices. Request a free survey for a fixed quotation.
               </p>
             ),
@@ -848,7 +849,7 @@ export default function HouseMoversInDubaiPage() {
               "Do I need to pack my belongings before the movers arrive?",
             answer: (
               <p>
-                No. SHOO can provide professional packing and packing materials
+                No. SHOO Movers and Packers can provide professional packing and packing materials
                 as part of your agreed moving service. Keep documents, keys and
                 essentials accessible to you throughout moving day.
               </p>
@@ -872,7 +873,7 @@ export default function HouseMoversInDubaiPage() {
             question: "Are my belongings insured during the house move?",
             answer: (
               <p>
-                All SHOO moves include cargo and transit insurance. Ask our team
+                All SHOO Movers and Packers moves include cargo and transit insurance. Ask our team
                 to explain the applicable coverage, exclusions and claims
                 procedure before booking, particularly for valuable or
                 specialist items.
@@ -886,7 +887,7 @@ export default function HouseMoversInDubaiPage() {
               <p>
                 It depends on your building or community. Some properties
                 require moving approval, an NOC or advance lift reservations.
-                SHOO helps coordinate access, and we can identify arrangements
+                SHOO Movers and Packers helps coordinate access, and we can identify arrangements
                 that require action from the resident or owner.
               </p>
             ),
@@ -897,7 +898,7 @@ export default function HouseMoversInDubaiPage() {
               "What if my moving date changes or my new home is not ready?",
             answer: (
               <p>
-                Contact our team as soon as your plans change. We can discuss
+                <Link href="/contact-us" className="link">Contact our team</Link> as soon as your plans change. We can discuss
                 rescheduling or arranging short-term household storage until
                 your new property becomes available, subject to availability and
                 agreed pricing.

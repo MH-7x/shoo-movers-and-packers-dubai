@@ -80,7 +80,7 @@ Garden furniture, BBQ stations, large planters, pool equipment, and play structu
 
 ### [H3] Maid's room and storeroom contents
 
-These spaces are easy to forget when planning a move, but they add significant volume. SHOO inventories and packs them separately, so nothing gets left behind or mixed into the wrong room.
+These spaces are easy to forget when planning a move, but they add significant volume. SHOO Movers and Packers inventories and packs them separately, so nothing gets left behind or mixed into the wrong room.
 
 ### [H3] Storage between moves
 
@@ -92,7 +92,7 @@ If your new villa is not ready when your current lease ends, short-term and long
 
 Different villa layouts call for different crew sizes, packing schedules, and truck access plans. We organize your villa relocation in Dubai around your actual property rather than a generic checklist.
 
-| Property type                                | Typical layout and access considerations                                         | How SHOO plans the move                                                                   |
+| Property type                                | Typical layout and access considerations                                         | How SHOO Movers and Packers plans the move                                                                   |
 | -------------------------------------------- | -------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
 | 2 to 3-bedroom townhouses and cluster villas | Tighter internal roads, shared cluster parking bays, and narrow staircases       | Right-sized truck allocation, stairway protection, and room-order loading                 |
 | 4 to 5-bedroom family villas                 | Multi-floor volume, kids' rooms, maid's room, garage, and patio furniture        | Larger moving crew, full room-by-room labelling, and scheduled dismantling                |
@@ -148,7 +148,7 @@ We also move villas in JVC, JVT, Mirdif, Al Barsha, Motor City, Dubai Silicon Oa
 
 Most gated villa communities in Dubai require a move-out NOC (No Objection Certificate) from the developer or property management before a moving truck is allowed entry.
 
-The resident or tenant applies for the NOC. This is not something the moving company can do on your behalf. What SHOO does handle is the logistics around it: scheduling the move around the approval timeline, booking lifts in multi-story villas, clearing the community gate for the truck, and reserving loading bays where required.
+The resident or tenant applies for the NOC. This is not something the moving company can do on your behalf. What SHOO Movers and Packers does handle is the logistics around it: scheduling the move around the approval timeline, booking lifts in multi-story villas, clearing the community gate for the truck, and reserving loading bays where required.
 
 Developer timelines vary. Emaar communities typically process NOCs within a few working days. Nakheel and DAMAC may take longer during busy periods. We recommend starting the NOC process at least 7 to 14 days before your move date, especially during peak seasons (September through October, and December).
 
@@ -214,11 +214,11 @@ If you want it, we unpack boxes, set up your space, and clear all packing materi
 <!-- H2 — trust/credibility section. Each H3 is a trust point -->
 <!-- TIP: Use icon cards or a feature grid layout -->
 
-## [H2] Why choose SHOO as your villa movers in Dubai
+## [H2] Why choose SHOO Movers and Packers as your villa movers in Dubai
 
 ### [H3] 1,500+ moves completed
 
-Since 2020, SHOO Movers and Packers has completed over 1,500 residential and commercial moves across Dubai and the UAE. That includes villas of every size, from 2-bedroom townhouses to 7-bedroom properties in Emirates Hills.
+Since 2020, SHOO Movers has completed over 1,500 residential and commercial moves across Dubai and the UAE. That includes villas of every size, from 2-bedroom townhouses to 7-bedroom properties in Emirates Hills.
 
 ### [H3] 4.9-star rating from 500+ reviews
 
@@ -226,7 +226,7 @@ Our rating is based on 500+ verified customer reviews. We did not build that num
 
 ### [H3] Licensed by Dubai Municipality
 
-SHOO is a fully licensed moving company under Dubai Municipality regulations. We are compliant with all operational and safety requirements for residential and commercial moves.
+SHOO Movers and Packers is a fully licensed moving company under Dubai Municipality regulations. We are compliant with all operational and safety requirements for residential and commercial moves.
 
 ### [H3] Full cargo and transit insurance
 
@@ -291,7 +291,7 @@ One point of contact throughout your move. Real-time updates if you need them. A
 ## [H2] Frequently asked questions about villa movers and packers in Dubai
 
 **How much does it cost to move a villa in Dubai?**
-A 3-bedroom villa move typically costs between AED 2,350 and AED 3,250. A 5-bedroom villa ranges from AED 3,150 to AED 4,350. These are indicative ranges — your actual price depends on item volume, packing requirements, distance, and community access. SHOO provides a fixed quote after a free on-site survey with no hidden fees.
+A 3-bedroom villa move typically costs between AED 2,350 and AED 3,250. A 5-bedroom villa ranges from AED 3,150 to AED 4,350. These are indicative ranges — your actual price depends on item volume, packing requirements, distance, and community access. SHOO Movers and Packers provides a fixed quote after a free on-site survey with no hidden fees.
 
 **How long does it take to move a villa in Dubai?**
 Most 2 to 3 bedroom villas take a full day. Larger villas with 5 or more bedrooms, or villas with significant outdoor areas and storage, may take 1 to 2 days. The timeline is confirmed during the survey.
@@ -306,19 +306,19 @@ At least 2 weeks. During peak months like September, October, and December, book
 Yes — garden sets, BBQ units, large planters, pool equipment, and play structures. These items often account for a significant portion of villa move volume, which is why we assess them separately during the on-site survey.
 
 **What happens if something is damaged during the move?**
-SHOO carries full cargo and transit insurance. Any damage is documented on-site and a claim process is initiated. Coverage details are discussed during the initial survey.
+SHOO Movers and Packers carries full cargo and transit insurance. Any damage is documented on-site and a claim process is initiated. Coverage details are discussed during the initial survey.
 
 **Can you move a villa during summer in Dubai?**
 Yes. We apply summer heat protocols from May through October. These include early-morning scheduling, minimal truck standing time in direct sun, and priority transfer of heat-sensitive items. June through August are our busiest summer months, so book early.
 
 **Do you help with community permits and NOCs?**
-The resident applies for the NOC. SHOO handles the logistics around it: scheduling around approval timelines, coordinating gate clearances, booking lifts, and reserving loading bays.
+The resident applies for the NOC. SHOO Movers and Packers handles the logistics around it: scheduling around approval timelines, coordinating gate clearances, booking lifts, and reserving loading bays.
 
 **Is storage available between villa moves?**
 Yes. Short-term and long-term climate-controlled storage. This is useful when there is a gap between your lease ending and the new villa handover.
 
 **Do you move villas to other emirates?**
-Yes. SHOO covers moves from Dubai to [Sharjah](/locations/sharjah) <!-- internal link: add once page is live -->, Ajman, [Abu Dhabi](/locations/abu-dhabi) <!-- internal link: add once page is live -->, Ras Al Khaimah, Al Ain, and Fujairah. Villa shifting between emirates follows the same process, with distance factored into the quote.
+Yes. SHOO Movers and Packers covers moves from Dubai to [Sharjah](/locations/sharjah) <!-- internal link: add once page is live -->, Ajman, [Abu Dhabi](/locations/abu-dhabi) <!-- internal link: add once page is live -->, Ras Al Khaimah, Al Ain, and Fujairah. Villa shifting between emirates follows the same process, with distance factored into the quote.
 
 ---
 

@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     absolute: "Furniture Storage in Dubai | Climate-Controlled Units",
   },
   description:
-    "Need furniture storage in Dubai? SHOO Movers offers climate-controlled self storage and full-service moving and storage. 4.9★ rated, 24/7 CCTV, fixed quotes.",
+    "Need furniture storage in Dubai? SHOO Movers and Packers offers climate-controlled self storage and full-service moving and storage. 4.9★ rated, 24/7 CCTV, fixed quotes.",
   alternates: {
     canonical: "https://shoomoversandpackersdubai.com/furniture-storage-in-dubai",
   },
@@ -101,7 +101,7 @@ export default function FurnitureStorageInDubaiPage() {
               />
               <Image
                 src="/movers-in-dubai-shoo-movers-and-packers.jpg"
-                alt="SHOO movers loading wrapped furniture for climate-controlled storage in Dubai"
+                alt="SHOO Movers and Packers crew loading wrapped furniture for climate-controlled storage in Dubai"
                 width={600}
                 height={448}
                 loading="eager"
@@ -198,7 +198,7 @@ export default function FurnitureStorageInDubaiPage() {
             media={
               <MediaBox
                 ratio="3/2"
-                label="SHOO crew wrapping and loading furniture into covered truck"
+                label="SHOO Movers and Packers crew wrapping and loading furniture into covered truck"
                 tone="white"
               />
             }
@@ -823,7 +823,7 @@ export default function FurnitureStorageInDubaiPage() {
 
           <MediaBox
             ratio="4/3"
-            label="SHOO moving and storage crew with covered truck"
+            label="SHOO Movers and Packers moving and storage crew with covered truck"
           />
         </div>
       </section>
@@ -877,7 +877,7 @@ export default function FurnitureStorageInDubaiPage() {
           <p className="text-base leading-relaxed font-semibold sm:text-lg">
             If your move crosses emirate lines, we also coordinate pickup and
             redelivery across Sharjah, Ajman, Abu Dhabi, Ras Al Khaimah, Al Ain,
-            and Fujairah.
+            and <Link href="/movers-in-fujairah" className="link">Fujairah</Link>.
           </p>
         </div>
       </Band>
@@ -959,7 +959,7 @@ export default function FurnitureStorageInDubaiPage() {
           {
             id: "dismantle-pickup",
             question:
-              "Can SHOO Movers dismantle, pack, and pick up my furniture for storage?",
+              "Can SHOO Movers and Packers dismantle, pack, and pick up my furniture for storage?",
             answer: (
               <p>
                 Yes. Our crew dismantles beds, wardrobes, and dining tables,
@@ -999,8 +999,7 @@ export default function FurnitureStorageInDubaiPage() {
             </h2>
             <p className="mt-5 text-base leading-relaxed sm:text-lg">
               Ready to reserve a climate-controlled self-storage unit or book
-              door-to-door moving and storage in Dubai? Reach out to SHOO Movers
-              and Packers anytime for a free on-site survey and a clear,
+              door-to-door moving and storage in Dubai? Reach out to SHOO Movers and Packers anytime for a free on-site survey and a clear,
               all-inclusive quote.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
