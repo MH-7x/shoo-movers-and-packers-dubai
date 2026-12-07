@@ -2,9 +2,9 @@ import type { ReactNode } from "react";
 
 export type FaqItem = {
   id: string;
-  /** Plain text. Rendered as an <h3> and used as the question in the FAQ schema. */
+  /** Plain text. Rendered as an <h3>. */
   question: string;
-  /** Any React content (paragraphs, links, lists). Its text is used as the answer in the FAQ schema. */
+  /** Any React content (paragraphs, links, lists). */
   answer: ReactNode;
 };
 

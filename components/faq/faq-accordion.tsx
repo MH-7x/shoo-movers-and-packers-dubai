@@ -1,7 +1,6 @@
 import { Plus } from "lucide-react";
 import { useId } from "react";
 
-import { FaqSchema } from "@/components/faq/faq-schema";
 import type { FaqProps } from "@/components/faq/types";
 
 /** Centered header and white accordion cards on a neutral band. Native <details>, so no JavaScript. */
@@ -55,7 +54,6 @@ export function FaqAccordion({ heading, description, items }: FaqProps) {
           ))}
         </div>
       </div>
-      <FaqSchema items={items} />
     </section>
   );
 }

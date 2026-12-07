@@ -10,7 +10,7 @@ export const siteConfig = {
    * Set NEXT_PUBLIC_SITE_URL in .env / your host. Used for metadataBase,
    * canonical URLs and structured data.
    */
-  url: process.env.NEXT_PUBLIC_SITE_URL,
+  url: process.env.SITE_URL,
   /** Social profile URLs. "#" until the real ones exist. */
   social: {
     facebook: "#",

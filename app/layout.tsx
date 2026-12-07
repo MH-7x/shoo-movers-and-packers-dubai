@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 
+import { JsonLd } from "@/components/ui/json-ld";
+import { SITE_URL } from "@/lib/constants";
+import { rootSchema } from "@/lib/schema";
 import { siteConfig } from "@/lib/site";
 import "./globals.css";
 
@@ -34,7 +37,7 @@ const googleSansFlex = localFont({
 });
 
 export const metadata: Metadata = {
-  ...(siteConfig.url && { metadataBase: new URL(siteConfig.url) }),
+  metadataBase: new URL(SITE_URL),
   title: { default: siteConfig.name, template: "%s | " + siteConfig.name },
   description: "website under development.",
 };
@@ -46,6 +49,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${googleSansFlex.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col font-sans">
+        <JsonLd id="root-schema" data={rootSchema()} />
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:rounded-lg focus:bg-primary focus:px-4 focus:py-2 focus:font-semibold focus:text-secondary"

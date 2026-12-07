@@ -1,62 +1,33 @@
-import type { Metadata } from "next";
 import Link from "next/link";
+import { buildMetadata } from "@/lib/metadata";
 import { JsonLd } from "@/components/ui/json-ld";
+import { pageSchema } from "@/lib/schema";
 
-export const metadata: Metadata = {
-  title: { absolute: "Privacy Policy | SHOO Movers and Packers" },
-  description: "Read how SHOO Movers and Packers handles personal information when you contact us, request a moving quote or use our website and services.",
-  alternates: { canonical: "https://shoomoversandpackersdubai.com/privacy-policy" },
-  openGraph: {
-    title: "Privacy Policy | SHOO Movers and Packers",
-    description: "Read how SHOO Movers and Packers handles personal information when you contact us, request a moving quote or use our website and services.",
-    url: "https://shoomoversandpackersdubai.com/privacy-policy",
-    siteName: "SHOO Movers and Packers",
-    locale: "en_AE",
-    type: "website",
-  },
-  twitter: {
-    card: "summary",
-    title: "Privacy Policy | SHOO Movers and Packers",
-    description: "Read how SHOO Movers and Packers handles personal information when you contact us, request a moving quote or use our website and services.",
-  },
-};
+const page = {
+  title: "Privacy Policy | SHOO Movers and Packers",
+  description:
+    "Read how SHOO Movers and Packers handles personal information when you contact us, request a moving quote or use our website and services.",
+  path: "/privacy-policy",
+  image: "/shoo-movers-and-packers-in-dubai-truck.jpg",
+  imageAlt: "SHOO Movers and Packers moving truck parked in Dubai at sunset",
+} as const;
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebPage",
-      "@id": "https://shoomoversandpackersdubai.com/privacy-policy#webpage",
-      "url": "https://shoomoversandpackersdubai.com/privacy-policy",
-      "name": "Privacy Policy | SHOO Movers and Packers",
-      "description": "Read how SHOO Movers and Packers handles personal information when you contact us, request a moving quote or use our website and services.",
-      "inLanguage": "en-AE",
-      "isPartOf": {
-        "@type": "WebSite",
-        "url": "https://shoomoversandpackersdubai.com",
-        "name": "SHOO Movers and Packers"
-      },
-      "about": {
-        "@id": "https://shoomoversandpackersdubai.com/#business"
-      }
-    },
-    {
-      "@type": [
-        "MovingCompany",
-        "LocalBusiness"
-      ],
-      "@id": "https://shoomoversandpackersdubai.com/#business",
-      "name": "SHOO Movers and Packers",
-      "url": "https://shoomoversandpackersdubai.com",
-      "telephone": "+971 54 188 9225",
-      "email": "shoomoversandpackers@gmail.com"
-    }
-  ]
-};
+export const metadata = buildMetadata({
+  ...page,
+  title: { absolute: page.title },
+});
+
+const schema = pageSchema({
+  path: page.path,
+  title: page.title,
+  description: page.description,
+  crumbs: [["Privacy Policy", page.path]],
+});
 
 export default function PrivacyPolicyPage() {
   return (
     <>
+      <JsonLd data={schema} />
       <div className="px-4 py-12 sm:px-6 lg:py-20">
         <div className="mx-auto grid max-w-7xl gap-10 md:px-10 lg:grid-cols-[18rem_minmax(0,1fr)] lg:gap-16">
           <aside className="lg:sticky lg:top-28 lg:self-start">
@@ -337,7 +308,6 @@ export default function PrivacyPolicyPage() {
           </article>
         </div>
       </div>
-      <JsonLd data={jsonLd} />
     </>
   );
 }

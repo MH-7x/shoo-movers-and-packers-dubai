@@ -43,6 +43,10 @@ import { WhySplit } from "@/components/why-choose-us/why-split";
 import { homeGuides } from "@/lib/blog";
 import { siteConfig, toTelHref } from "@/lib/site";
 import heroimage from "@/public/movers-and-packers-background.svg";
+import { buildMetadata } from "@/lib/metadata";
+import { JsonLd } from "@/components/ui/json-ld";
+import { faqsForSchema } from "@/lib/faq-schema";
+import { pageSchema } from "@/lib/schema";
 
 /* SEO copy: keep the text exactly as supplied. */
 const services = [
@@ -189,10 +193,14 @@ const services = [
       <>
         <p>
           If the new property is not ready or you need extra space between
-          moving dates, SHOO Movers and Packers provides secure short- and long-term storage.
+          moving dates, SHOO Movers and Packers provides secure short- and
+          long-term storage.
         </p>
         <p>
-          Our <Link href="/furniture-storage-in-dubai">furniture storage in Dubai</Link>{" "}
+          Our{" "}
+          <Link href="/furniture-storage-in-dubai">
+            furniture storage in Dubai
+          </Link>{" "}
           includes climate-controlled options for belongings that need
           additional protection from Dubai&apos;s heat.
         </p>
@@ -209,9 +217,9 @@ const whyChooseUs: WhyChooseUsProps = {
       Choosing between moving companies in Dubai usually comes down to more than
       price. You need to know who will handle your belongings, what the quote
       includes, what protection applies during transport and whether the team
-      understands Dubai&apos;s building and access requirements. SHOO Movers and Packers backs its
-      moving service with documented experience, clear pricing and practical
-      support before and during the move.
+      understands Dubai&apos;s building and access requirements. SHOO Movers and
+      Packers backs its moving service with documented experience, clear pricing
+      and practical support before and during the move.
     </p>
   ),
   items: [
@@ -283,9 +291,9 @@ const dubaiMoving: ContentSectionProps = {
     <p>
       A move in Dubai can involve more than packing and transport. Building
       approvals, service-lift access, community entry requirements and summer
-      heat can all affect how moving day should be planned. SHOO Movers and Packers accounts for
-      these details in advance so fewer problems are left to solve when the crew
-      arrives.
+      heat can all affect how moving day should be planned. SHOO Movers and
+      Packers accounts for these details in advance so fewer problems are left
+      to solve when the crew arrives.
     </p>
   ),
   items: [
@@ -321,8 +329,9 @@ const movingProcess: ProcessProps = {
   heading: "Our 6-Step Moving Process",
   description: (
     <p>
-      SHOO Movers and Packers follows a clear six-step process so the move is planned around your
-      property, belongings and access requirements from the start.
+      SHOO Movers and Packers follows a clear six-step process so the move is
+      planned around your property, belongings and access requirements from the
+      start.
     </p>
   ),
   steps: [
@@ -459,8 +468,8 @@ const pricing: PricingProps = {
       <p>
         As a <strong>general Dubai market guide</strong>, moving estimates may
         fall within the ranges below. These are indicative market ranges, not a
-        fixed SHOO Movers and Packers tariff. Your final quote is based on the actual scope of your
-        move.
+        fixed SHOO Movers and Packers tariff. Your final quote is based on the
+        actual scope of your move.
       </p>
     </>
   ),
@@ -486,7 +495,8 @@ const pricing: PricingProps = {
   body: (
     <>
       <p>
-        Rather than pricing a move only by the number of bedrooms, SHOO Movers and Packers assesses the work involved first. Once the scope is
+        Rather than pricing a move only by the number of bedrooms, SHOO Movers
+        and Packers assesses the work involved first. Once the scope is
         confirmed, you receive a fixed, all-inclusive moving quote with no
         hidden fees or surprise access surcharges.
       </p>
@@ -628,7 +638,8 @@ const contact: ContactProps = {
     <p>
       If you need professional movers and packers in Dubai for a house,
       apartment, villa, office, furniture move or storage-supported relocation,
-      tell us what you are moving and where it needs to go. SHOO Movers and Packers will assess the scope and provide a fixed, all-inclusive quote
+      tell us what you are moving and where it needs to go. SHOO Movers and
+      Packers will assess the scope and provide a fixed, all-inclusive quote
       before moving day.
     </p>
   ),
@@ -672,8 +683,11 @@ const homeFaqs: FaqProps = {
       question: "Is SHOO Movers and Packers licensed and insured?",
       answer: (
         <p>
-          Yes. SHOO Movers and Packers is a <Link href="/about-us" className="link">fully licensed moving company</Link> and
-          provides full cargo and transit insurance on all moves.
+          Yes. SHOO Movers and Packers is a{" "}
+          <Link href="/about-us" className="link">
+            fully licensed moving company
+          </Link>{" "}
+          and provides full cargo and transit insurance on all moves.
         </p>
       ),
     },
@@ -810,9 +824,40 @@ const homeBlog: BlogGridProps = {
   posts: homeGuides,
 };
 
+const page = {
+  title: "SHOO Movers and Packers in Dubai | Professional Movers",
+  description:
+    "movers and packers in dubai for house, villa, apartment, office, furniture moves & storage. insured service, fixed quotes and 24/7 support. Call 0541889225.",
+  path: "/",
+  image: "/shoo-movers-and-packers-in-dubai-truck.jpg",
+  imageAlt: "SHOO Movers and Packers in Dubai",
+} as const;
+
+export const metadata = buildMetadata({
+  ...page,
+  title: { absolute: page.title },
+});
+
+const schema = pageSchema({
+  path: page.path,
+  title: page.title,
+  description: page.description,
+  image: page.image,
+  imageAlt: page.imageAlt,
+  imageWidth: 1200,
+  imageHeight: 675,
+  service: {
+    name: "Moving and Packing Services in Dubai",
+    serviceType: "Moving and Packing Services",
+    description: page.description,
+  },
+  faqs: faqsForSchema(homeFaqs.items),
+});
+
 export default function Home() {
   return (
     <>
+      <JsonLd data={schema} />
       <section
         aria-labelledby="hero-heading"
         className="relative overflow-hidden px-4 py-12 text-center sm:px-6 lg:min-h-[20rem] lg:py-24"
