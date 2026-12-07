@@ -916,7 +916,7 @@ return (
             </p>
             <p>
               We have been moving and storing for Dubai homes and offices
-              since 2020, with 1,11 completed moves and a 4.9-star rating
+              since 2020, with 1,500 completed moves and a 4.9-star rating
               across 500+ reviews. Our team is trained to dismantle and
               protect high-end villa and apartment furniture, holds Dubai
               Municipality licensing and high-rise access certifications, and

@@ -43,7 +43,7 @@ import { servicePageSchema } from "@/lib/schema";
 const page = {
   title: "Office Movers in Dubai | Insured | Free Survey",
   description:
-    "Licensed office movers in Dubai. 1,11 moves completed, 4.9★ rated. IT handling, NOC coordination, weekend moves. Get a free office relocation survey today.",
+    "Licensed office movers in Dubai. 1,500 moves completed, 4.9★ rated. IT handling, NOC coordination, weekend moves. Get a free office relocation survey today.",
   path: "/office-movers-in-dubai",
   image: "/office-movers-in-dubai-shoo-movers-and-packers.webp",
   imageAlt: "SHOO Movers and Packers office movers moving labelled crates and desks out of a Dubai office building",
@@ -226,7 +226,7 @@ return (
             <div className="space-y-4 text-base leading-relaxed sm:text-lg">
               <p>
                 SHOO Movers and Packers is a licensed office moving company in
-                Dubai with 1,11 completed moves and a 4.9-star rating from
+                Dubai with 1,500 completed moves and a 4.9-star rating from
                 over 500 reviews. We handle office relocations of every size —
                 from a 5-person startup in JLT to a 200-seat corporate floor
                 in DIFC — with packing, furniture disassembly, IT

@@ -48,7 +48,7 @@ import { servicePageSchema } from "@/lib/schema";
 const page = {
   title: "Villa Movers in Dubai | Licensed & Insured",
   description:
-    "Experienced villa movers and packers in Dubai. 1,11 moves, 4.9★ rated, fully insured. Fixed pricing from AED 2,350 for a 3-bedroom villa. Free quote today.",
+    "Experienced villa movers and packers in Dubai. 1,500 moves, 4.9★ rated, fully insured. Fixed pricing from AED 2,350 for a 3-bedroom villa. Free quote today.",
   path: "/villa-movers-in-dubai",
   image: "/villa-movers-in-dubai-shoo-movers-and-packers.webp",
   imageAlt: "SHOO Movers and Packers villa movers carrying wrapped furniture along a villa driveway in Dubai",
@@ -313,7 +313,7 @@ return (
         <div className="rounded-card border-l-4 border-primary bg-white p-6 leading-relaxed sm:p-8">
           <p>
             That is why villa relocation in Dubai requires a villa moving
-            company in Dubai that has done this before. SHOO Movers and Packers has completed 1,11 moves across Dubai, including villas
+            company in Dubai that has done this before. SHOO Movers and Packers has completed 1,500 moves across Dubai, including villas
             in Arabian Ranches, Dubai Hills Estate, Palm Jumeirah, Emirates
             Hills, and DAMAC Hills. We know what each community requires
             because we have moved families in and out of them.
@@ -823,7 +823,7 @@ return (
     >
       <ul className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         <Card
-          heading="1,11 moves completed"
+          heading="1,500 moves completed"
           icon={Award}
           className="bg-white sm:p-8"
         >
@@ -1025,7 +1025,7 @@ return (
             </p>
             <p>
               SHOO Movers and Packers — experienced villa packers and movers
-              in Dubai. 1,11 moves completed, 4.9-star rated, fully insured,
+              in Dubai. 1,500 moves completed, 4.9-star rated, fully insured,
               transparent pricing.
             </p>
           </div>

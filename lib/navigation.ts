@@ -23,7 +23,6 @@ export const footerServices: NavItem[] = [
 ];
 
 export const footerLocations: NavItem[] = [
-  { label: "Movers in Dubai", href: "/movers-in-dubai" },
   { label: "Movers in Sharjah", href: "/movers-in-sharjah" },
   { label: "Movers in Ajman", href: "/movers-in-ajman" },
   { label: "Movers in Abu Dhabi", href: "/movers-and-packers-in-abu-dhabi" },
@@ -46,7 +45,7 @@ export const footerResources: NavItem[] = [
 export const mainNav: NavItem[] = [
   { label: "About Us", href: "/about-us" },
   { label: "Services", href: "/local-movers-in-dubai", children: footerServices },
-  { label: "Locations", href: "/movers-in-dubai", children: footerLocations },
+  { label: "Locations", href: "/", children: footerLocations },
   { label: "Blogs", href: "/blog" },
   { label: "Contact Us", href: "/contact-us" },
 ];

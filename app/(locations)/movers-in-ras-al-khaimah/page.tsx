@@ -151,7 +151,7 @@ return (
             icon: <Truck />,
             text: (
               <>
-                1,11 successful moves across our service areas
+                1,500 successful moves across our service areas
               </>
             ),
           },

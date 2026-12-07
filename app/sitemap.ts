@@ -80,13 +80,6 @@ const PAGES: {
 
   // Locations
   {
-    path: "/movers-in-dubai",
-    image: "/movers-in-dubai-shoo-movers-and-packers.jpg",
-    lastMod: "2026-12-07",
-    changeFrequency: "monthly",
-    priority: 0.8,
-  },
-  {
     path: "/movers-and-packers-in-abu-dhabi",
     image: "/movers-and-packers-in-abu-dhabi-shoo-movers-and-packers.webp",
     lastMod: "2026-12-07",

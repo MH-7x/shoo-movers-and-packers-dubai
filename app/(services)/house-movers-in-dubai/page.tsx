@@ -201,7 +201,7 @@ return (
             </p>
           </div>
           <ul className="mt-8 grid gap-4 sm:grid-cols-2 [&_li]:text-white">
-            <CheckItem>1,11 successful moves</CheckItem>
+            <CheckItem>1,500 successful moves</CheckItem>
             <CheckItem>4.9/5 rating from 500+ reviews</CheckItem>
             <CheckItem>Since 2020 — professional moving experience</CheckItem>
             <CheckItem>24/7 customer support</CheckItem>

@@ -12,7 +12,7 @@ import { pageSchema, SCHEMA_IDS } from "@/lib/schema";
 const page = {
   title: "About SHOO Movers and Packers | Dubai, UAE",
   description:
-    "Meet SHOO Movers and Packers, a Dubai-based moving company operating since 2020. Learn about our team, 1,11 completed moves and UAE-wide services.",
+    "Meet SHOO Movers and Packers, a Dubai-based moving company operating since 2020. Learn about our team, 1,500 completed moves and UAE-wide services.",
   path: "/about-us",
   image: "/about-shoo-movers-and-packers-team.webp",
   imageAlt: "The SHOO Movers and Packers team in front of a company moving truck in Dubai",
@@ -173,7 +173,7 @@ return (
             <p className="mt-4 text-base leading-snug text-body">serving customers in the UAE</p>
           </li>
           <li className="rounded-card bg-white p-6 sm:p-8">
-            <p className="text-4xl leading-none font-bold text-secondary sm:text-5xl">1,11</p>
+            <p className="text-4xl leading-none font-bold text-secondary sm:text-5xl">1,500</p>
             <p className="mt-4 text-base leading-snug text-body">successful moves completed</p>
           </li>
           <li className="rounded-card bg-white p-6 sm:p-8">

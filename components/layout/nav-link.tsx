@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import type { ComponentPropsWithoutRef } from "react";
+import type { ComponentPropsWithoutRef, MouseEvent } from "react";
 
 import { cn } from "@/lib/utils";
 
@@ -38,6 +38,20 @@ export function NavLink({
     ...props,
     className: cn(className, current && activeClassName),
     ...(current ? { "aria-current": "page" as const } : {}),
+    // Navigating is a click on a link *inside* the mobile menu's popover, not
+    // outside it, so the Popover API's light-dismiss never fires and the
+    // popover (and the body-scroll lock tied to its `:popover-open` state)
+    // stays open underneath the page we just navigated to. Close it
+    // ourselves before the client-side navigation swaps the page out.
+    onClick: (event: MouseEvent<HTMLAnchorElement>) => {
+      props.onClick?.(event);
+      const popover = (event.currentTarget as HTMLElement).closest(
+        "[popover]",
+      );
+      if (popover instanceof HTMLElement && popover.matches(":popover-open")) {
+        popover.hidePopover();
+      }
+    },
   };
 
   return internal ? (

@@ -278,7 +278,7 @@ return (
       </div>
 
       <ul className="mx-auto mt-10 flex max-w-7xl flex-col gap-x-3 gap-y-2 border-t border-secondary/15 pt-6 font-semibold text-secondary sm:flex-row sm:flex-wrap sm:justify-center">
-        <li>1,11 successful moves</li>
+        <li>1,500 successful moves</li>
         <li className="sm:before:mr-3 sm:before:content-['·']">
           4.9 stars from 500+ reviews
         </li>

@@ -41,6 +41,18 @@ export const metadata: Metadata = {
   title: { default: siteConfig.name, template: "%s | " + siteConfig.name },
   description:
     "SHOO Movers and Packers is a licensed, insured moving company in Dubai, offering house, villa, apartment, office and furniture moves, packing and storage across the UAE.",
+  icons: {
+    icon: [
+      { url: "/icons/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+    ],
+    apple: [
+      {
+        url: "/icons/apple-touch-icon.png",
+        sizes: "180x180",
+        type: "image/png",
+      },
+    ],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

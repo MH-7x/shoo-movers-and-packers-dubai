@@ -227,7 +227,7 @@ const whyChooseUs: WhyChooseUsProps = {
       id: "moves",
       icon: <Truck />,
       featured: true,
-      title: "1,11 Successful Moves",
+      title: "1,500 Successful Moves",
       description:
         "Operating since 2020, SHOO Movers and Packers has completed more than 1,500 moves across homes, apartments, villas, offices and furniture relocations. That experience helps the team plan for different property types, inventories and access conditions across Dubai.",
     },
@@ -932,7 +932,7 @@ export default function Home() {
             <p className="mt-4 text-base">
               With full cargo and transit insurance and fixed, all-inclusive
               quotes, you know what is covered before moving day. We have
-              completed 1,11 successful moves and hold a 4.9★ rating based on
+              completed 1,500 successful moves and hold a 4.9★ rating based on
               500+ reviews.{" "}
               <Link className="link" href="/#reviews">
                 Read our reviews

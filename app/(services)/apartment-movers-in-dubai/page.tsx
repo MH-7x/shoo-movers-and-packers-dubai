@@ -224,7 +224,7 @@ return (
             <div className="space-y-4 text-base leading-relaxed">
               <p>
                 SHOO Movers and Packers is a Dubai Municipality licensed
-                apartment moving company with 1,11 completed moves and a
+                apartment moving company with 1,500 completed moves and a
                 4.9-star rating from over 500 reviews. We handle apartment
                 relocations across Dubai, from studios to 3-bedroom units,
                 with pricing starting from AED 600.
@@ -936,7 +936,7 @@ return (
               </p>
             </div>
             <p className="mt-2 text-sm leading-relaxed">
-              Dubai Municipality licensed · 1,11 completed moves · Full
+              Dubai Municipality licensed · 1,500 completed moves · Full
               cargo &amp; transit insurance · 24/7 support
             </p>
           </div>

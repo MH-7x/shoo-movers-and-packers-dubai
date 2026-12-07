@@ -541,7 +541,7 @@ return (
     <QuoteV2
       heading="Get a Free Local Moving Quote"
       description="
-            We've completed 1,11 moves and hold a 4.9★ rating based on
+            We've completed 1,500 moves and hold a 4.9★ rating based on
             500+ reviews. Get a free moving survey with a fixed, all-inclusive
             quote for your local moving in dubai.
           "
@@ -1049,12 +1049,12 @@ return (
           </p>
         </Card>
         <Card
-          heading="1,11 Moves and a 4.9★ Customer Rating"
+          heading="1,500 Moves and a 4.9★ Customer Rating"
           icon={Star}
           className="bg-white"
         >
           <p>
-            Since 2020, SHOO Movers and Packers has completed <Link href="/about-us" className="link">1,11 successful moves</Link> and earned
+            Since 2020, SHOO Movers and Packers has completed <Link href="/about-us" className="link">1,500 successful moves</Link> and earned
             a reported 4.9★ rating based on 500+ customer reviews. That track
             record covers moving requirements of different sizes across Dubai.
           </p>
@@ -1225,7 +1225,7 @@ return (
 
     <ReviewSection
       heading="Customer Reviews and Track Record"
-      description="Since 2020, SHOO Movers and Packers has completed 1,11 successful moves and earned a reported 4.9★ rating based on 500+ customer reviews."
+      description="Since 2020, SHOO Movers and Packers has completed 1,500 successful moves and earned a reported 4.9★ rating based on 500+ customer reviews."
     />
 
     <FaqAccordion

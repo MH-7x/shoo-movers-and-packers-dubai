@@ -159,7 +159,7 @@ export default function MoversInUmmAlQuwainPage() {
         heading="Movers in Umm Al Quwain for Homes, Villas and Offices"
         trustLabel="Why customers trust SHOO Movers and Packers"
         trust={[
-          { icon: <Truck />, text: <>1,11 moves completed since 2020</> },
+          { icon: <Truck />, text: <>1,500 moves completed since 2020</> },
           {
             icon: <ShieldCheck />,
             text: <>Cargo and transit insurance on every move</>,
@@ -411,7 +411,7 @@ export default function MoversInUmmAlQuwainPage() {
                   Dhabi, run as a single continuous day.
                 </p>
                 <p>
-                  <Link href="/movers-in-dubai">Movers in Dubai</Link> ·{" "}
+                  <Link href="/">Movers in Dubai</Link> ·{" "}
                   <Link href="/movers-in-sharjah">Movers in Sharjah</Link>
                 </p>
               </>
@@ -666,7 +666,7 @@ export default function MoversInUmmAlQuwainPage() {
             children: (
               <p>
                 Daily runs to{" "}
-                <Link href="/movers-in-dubai" className="link">
+                <Link href="/" className="link">
                   Dubai
                 </Link>
                 ,{" "}

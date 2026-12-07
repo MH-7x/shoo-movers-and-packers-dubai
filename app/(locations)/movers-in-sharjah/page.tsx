@@ -144,7 +144,7 @@ return (
             icon: <Truck />,
             text: (
               <>
-                1,11 completed moves
+                1,500 completed moves
               </>
             ),
           },

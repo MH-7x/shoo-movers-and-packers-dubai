@@ -288,7 +288,7 @@ const coverFaqs: FaqItem[] = [
           We are based in Dubai and move within and between Dubai, Sharjah,
           Ajman, Abu Dhabi, Al Ain, Ras Al Khaimah, Fujairah and Umm Al Quwain.
           See{" "}
-          <Link href="/movers-in-dubai" className="link">
+          <Link href="/" className="link">
             movers in Dubai
           </Link>{" "}
           for the local service, or the location pages for an inter-emirate

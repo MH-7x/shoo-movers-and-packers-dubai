@@ -135,12 +135,6 @@ export const SERVICE_LOCATIONS = [
     area: AL_AIN_AREA,
   },
   {
-    path: "/movers-in-dubai",
-    name: "Dubai",
-    label: "Movers in Dubai",
-    area: DUBAI_AREA,
-  },
-  {
     path: "/movers-in-fujairah",
     name: "Fujairah",
     label: "Movers in Fujairah",
