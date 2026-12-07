@@ -3,10 +3,21 @@ import Image from "next/image";
 
 export interface Review {
   name: string;
-  time: string;
-  star: number; // You could also use strict literal types like: 1 | 2 | 3 | 4 | 5
+  /** Already formatted for display, e.g. "31 May 2025". */
+  displayDate: string;
+  star: 1 | 2 | 3 | 4 | 5;
   review: string;
-  image: string;
+}
+
+/** First letters of up to the first two words of a name, e.g. "Myles Pereira" -> "MP". */
+function initials(name: string): string {
+  const letters = name
+    .split(/\s+/)
+    .filter(Boolean)
+    .slice(0, 2)
+    .map((word) => word[0]?.toUpperCase() ?? "")
+    .join("");
+  return letters || "?";
 }
 
 const GoogleReviewCard = ({ review }: { review: Review }) => {
@@ -14,14 +25,17 @@ const GoogleReviewCard = ({ review }: { review: Review }) => {
     <div className="relative bg-white rounded-3xl p-6 max-w-96 shadow-sm font-sans">
       <div className="flex justify-between items-start mb-3">
         <div className="flex gap-3">
-          <div className="w-12 h-12 rounded-full bg-gray-300 overflow-hidden flex-shrink-0 border overflow-hidden border-gray-100 relative">
-            <Image
-              src={review.image}
-              alt=""
-              fill
-              sizes="48px"
-              className="object-cover"
-            />
+          {/*
+            A plain initials avatar, not a stock photo. Attaching a stock photo
+            to a real, named reviewer's review would misrepresent what that
+            person looks like, which is worse than the generic-avatar problem
+            it would replace.
+          */}
+          <div
+            aria-hidden="true"
+            className="flex size-12 shrink-0 items-center justify-center rounded-full border border-gray-100 bg-secondary/10 text-sm font-bold text-secondary"
+          >
+            {initials(review.name)}
           </div>
 
           <div className="flex flex-col justify-center">
@@ -29,7 +43,7 @@ const GoogleReviewCard = ({ review }: { review: Review }) => {
               {review.name}
             </p>
             <span className="text-gray-500 text-[13px]! mt-0.5">
-              {review.time}
+              {review.displayDate}
             </span>
           </div>
         </div>
@@ -66,8 +80,14 @@ const GoogleReviewCard = ({ review }: { review: Review }) => {
           ))}
         </div>
 
-        {/* Verified Badge (Blue Check) */}
-        <BadgeCheck fill="#1a73e8" className="text-white" size={20} />
+        {/* Verified Google review badge. */}
+        <BadgeCheck
+          aria-hidden="true"
+          fill="#1a73e8"
+          className="text-white"
+          size={20}
+        />
+        <span className="sr-only">Verified Google review</span>
       </div>
 
       <div className="mb-2">

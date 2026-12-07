@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BUSINESS } from "@/lib/constants";
 import { Button } from "@/components/ui/button";
 import { FaqAccordion } from "@/components/faq/faq-accordion";
 import { QuoteForm } from "@/components/quote/quote-form";
@@ -28,7 +29,7 @@ const faqItems: FaqItem[] = [
     question: "What is the SHOO Movers and Packers contact number?",
     answer: (
       <>
-        <p>Call <a href="tel:+971541889225" className="link">+971 54 188 9225</a>. You can also reach us on <a href="https://wa.me/971541889225" target="_blank" rel="noopener noreferrer" className="link">WhatsApp<span className="sr-only"> (opens in a new tab)</span></a> using the same number.</p>
+        <p>Call <a href={BUSINESS.phoneHref} className="link">+971 54 188 9225</a>. You can also reach us on <a href={BUSINESS.whatsappHref} target="_blank" rel="noopener noreferrer" className="link">WhatsApp<span className="sr-only"> (opens in a new tab)</span></a> using the same number.</p>
       </>
     ),
   },
@@ -90,6 +91,8 @@ path: page.path,
 pageType: "ContactPage",
 title: page.title,
 description: page.description,
+image: page.image,
+imageAlt: page.imageAlt,
 crumbs: [["Contact Us", page.path]],
 webPageExtra: { mainEntity: { "@id": SCHEMA_IDS.contact } },
 faqs: faqsForSchema(faqItems),
@@ -108,8 +111,8 @@ return (
             customer support available 24/7.</p>
         </div>
         <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap mt-8">
-          <Button action="link" href="tel:+971541889225" size="lg" variant="dark" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Call +971 54 188 9225</Button>
-          <Button action="link" href="https://wa.me/971541889225" size="lg" variant="whatsapp" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Chat on WhatsApp</Button>
+          <Button action="link" href={BUSINESS.phoneHref} size="lg" variant="dark" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Call +971 54 188 9225</Button>
+          <Button action="link" href={BUSINESS.whatsappHref} size="lg" variant="whatsapp" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Chat on WhatsApp</Button>
         </div>
       </div>
     </section>
@@ -121,21 +124,21 @@ return (
             <h3 className="text-lg font-bold sm:text-xl">Phone</h3>
             <p className="mt-2 leading-relaxed">Speak to our team about quotations, moving dates or an existing booking.</p>
             <p className="mt-auto pt-6">
-              <a href="tel:+971541889225" className="inline-flex min-h-11 items-center rounded-button bg-primary px-4 text-base font-bold break-all text-secondary transition-colors duration-150 hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary">+971 54 188 9225</a>
+              <a href={BUSINESS.phoneHref} className="inline-flex min-h-11 items-center rounded-button bg-primary px-4 text-base font-bold break-all text-secondary transition-colors duration-150 hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary">+971 54 188 9225</a>
             </p>
           </li>
           <li className="flex flex-col rounded-card border border-secondary/20 bg-white p-6 sm:p-8">
             <h3 className="text-lg font-bold sm:text-xl">WhatsApp</h3>
             <p className="mt-2 leading-relaxed">Send your moving details or photographs of items that need special handling.</p>
             <p className="mt-auto pt-6">
-              <a href="https://wa.me/971541889225" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-button bg-primary px-4 text-base font-bold break-all text-secondary transition-colors duration-150 hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary">+971 54 188 9225<span className="sr-only"> (opens in a new tab)</span></a>
+              <a href={BUSINESS.whatsappHref} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-button bg-primary px-4 text-base font-bold break-all text-secondary transition-colors duration-150 hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary">+971 54 188 9225<span className="sr-only"> (opens in a new tab)</span></a>
             </p>
           </li>
           <li className="flex flex-col rounded-card border border-secondary/20 bg-white p-6 sm:p-8">
             <h3 className="text-lg font-bold sm:text-xl">Email</h3>
             <p className="mt-2 leading-relaxed">For detailed relocation enquiries and written correspondence, email us at:</p>
             <p className="mt-auto pt-6">
-              <a href="mailto:shoomoversandpackers@gmail.com" className="inline-flex min-h-11 items-center rounded-button bg-primary px-4 text-base font-bold break-all text-secondary transition-colors duration-150 hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary">shoomoversandpackers@gmail.com</a>
+              <a href={BUSINESS.emailHref} className="inline-flex min-h-11 items-center rounded-button bg-primary px-4 text-base font-bold break-all text-secondary transition-colors duration-150 hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary">shoomoversandpackers@gmail.com</a>
             </p>
           </li>
         </ul>
@@ -211,7 +214,7 @@ return (
         </div>
         <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap mt-8 justify-center">
           <Button action="link" href="#quote" size="lg" variant="secondary" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Request a Free Quote</Button>
-          <Button action="link" href="https://wa.me/971541889225" size="lg" variant="dark" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Chat on WhatsApp</Button>
+          <Button action="link" href={BUSINESS.whatsappHref} size="lg" variant="dark" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Chat on WhatsApp</Button>
         </div>
       </div>
     </section>

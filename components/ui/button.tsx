@@ -4,19 +4,25 @@ import type { ComponentPropsWithRef, ReactNode } from "react";
 import { cn } from "@/lib/utils";
 import { siteConfig, toTelHref, toWhatsAppHref } from "@/lib/site";
 
+/**
+ * Each variant carries its OWN border colour. Do not move a border-* class into
+ * baseStyles: cn() is a plain join with no Tailwind conflict resolution, so two
+ * competing border-colour utilities are resolved by stylesheet order, not by
+ * class order, and the variant silently loses.
+ */
 export const buttonVariants = {
   /** Yellow. The default. */
-  primary: "bg-primary text-secondary hover:bg-primary-hover",
+  primary: "border-transparent bg-primary text-secondary hover:bg-primary-hover",
   /** Black with yellow text. */
-  secondary: "bg-secondary text-primary hover:bg-secondary-hover",
+  secondary: "border-transparent bg-secondary text-primary hover:bg-secondary-hover",
   /** White with a yellow border. */
   outline: "border-primary bg-white text-secondary hover:bg-primary/25",
   /** Light grey ("white / neutral"). */
-  neutral: "bg-neutral text-secondary hover:bg-neutral-hover",
+  neutral: "border-transparent bg-neutral text-secondary hover:bg-neutral-hover",
   /** Charcoal with white text (header call button). */
-  dark: "bg-dark text-white hover:bg-dark-hover",
+  dark: "border-transparent bg-dark text-white hover:bg-dark-hover",
   /** WhatsApp green with white text (header WhatsApp button). */
-  whatsapp: "bg-whatsapp text-white hover:bg-whatsapp-hover",
+  whatsapp: "border-transparent bg-whatsapp text-white hover:bg-whatsapp-hover",
 } as const;
 
 export const buttonSizes = {
@@ -32,7 +38,7 @@ export type ButtonSize = keyof typeof buttonSizes;
 
 const baseStyles =
   "inline-flex shrink-0 cursor-pointer select-none items-center justify-center " +
-  "border-2 border-transparent text-center font-semibold whitespace-nowrap " +
+  "border-2 text-center font-semibold whitespace-nowrap " +
   "transition-[background-color,transform] duration-150 " +
   "motion-safe:active:scale-[0.98] " +
   "disabled:pointer-events-none disabled:opacity-50";

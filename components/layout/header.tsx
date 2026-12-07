@@ -20,7 +20,7 @@ export function Header() {
         {/* Logo (+ menu button on mobile) */}
         <div className="order-2 flex h-[60px] items-center justify-between lg:h-auto lg:justify-center">
           <div className="w-36 lg:w-[186px]">
-            <Logo priority />
+            <Logo eager />
           </div>
           <MobileMenu />
         </div>

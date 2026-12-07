@@ -1,25 +1,36 @@
 export const siteConfig = {
   name: "SHOO Movers and Packers",
-  /** Shown on the call button. */
-  phoneDisplay: "054 1889225",
+  /**
+   * The ONE display format for the number, used everywhere a human reads it
+   * (header, mobile menu, hero CTA, quote band). Must stay byte-identical to
+   * BUSINESS.phoneDisplay in lib/constants.ts: inconsistent NAP formatting
+   * costs local search visibility.
+   */
+  phoneDisplay: "+971541889225",
   email: "shoomoversandpackers@gmail.com",
   serviceArea: "Serve Dubai and Overall UAE",
   copyrightYear: 2026,
   /**
    * Public site URL, e.g. https://www.example.com (no trailing slash).
-   * Set NEXT_PUBLIC_SITE_URL in .env / your host. Used for metadataBase,
+   * Set SITE_URL in .env / your host. Used for metadataBase,
    * canonical URLs and structured data.
    */
   url: process.env.SITE_URL,
-  /** Social profile URLs. "#" until the real ones exist. */
+  /**
+   * Social profile URLs. Leave a profile as "#" and SocialLinks omits its icon
+   * rather than shipping a dead link; put the real URL here and it reappears.
+   * Keep these in step with BUSINESS.socialLinks in lib/constants.ts, which
+   * feeds schema.org `sameAs`.
+   */
   social: {
-    facebook: "#",
-    instagram: "#",
-    twitter: "#",
+    facebook: "https://www.facebook.com/shoomoversandpackers",
+    instagram: "https://www.instagram.com/shoo_movers_and_packers/",
+    twitter: "https://twitter.com/shoo_movers",
   },
-  phone: "+971 54 188 9225",
-  whatsapp: "+971 54 188 9225",
-  whatsappMessage: "I Come From Your Website and I Moving Service!",
+  phone: "+971541889225",
+  whatsapp: "+971541889225",
+  whatsappMessage:
+    "Hi SHOO Movers, I found you on your website and I would like a quote for my move.",
 } as const;
 
 export function toTelHref(phone: string): string {

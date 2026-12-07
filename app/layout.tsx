@@ -39,7 +39,8 @@ const googleSansFlex = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: siteConfig.name, template: "%s | " + siteConfig.name },
-  description: "website under development.",
+  description:
+    "SHOO Movers and Packers is a licensed, insured moving company in Dubai, offering house, villa, apartment, office and furniture moves, packing and storage across the UAE.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

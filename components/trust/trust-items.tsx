@@ -24,7 +24,7 @@ export const defaultTrustItems: TrustItem[] = [
     icon: <Truck />,
     text: (
       <>
-        <strong>1,500+</strong> Successful Moves Completed
+        <strong>1,11</strong> Successful Moves Completed
       </>
     ),
   },

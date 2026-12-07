@@ -38,7 +38,7 @@ import { servicePageSchema } from "@/lib/schema";
 const page = {
   title: "Furniture Storage in Dubai | Climate-Controlled Units",
   description:
-    "Need furniture storage in Dubai? SHOO Movers and Packers offers climate-controlled self storage and full-service moving and storage. 4.9★ rated, 24/7 CCTV, fixed quotes.",
+    "Climate-controlled furniture storage in Dubai, by the month. Inventoried at intake, 24/7 CCTV, with full-service moving and storage and fixed quotes.",
   path: "/furniture-storage-in-dubai",
   image: "/furniture-storage-in-dubai-shoo-movers-and-packers.webp",
   imageAlt: "SHOO Movers and Packers crew delivering wrapped furniture to a storage facility loading bay in Dubai",
@@ -58,8 +58,9 @@ const faqItems: FaqItem[] = [
         Approximate monthly rates in Dubai range from AED 225 to 700 for
         a small unit holding a few pieces, AED 795 to 1,500 for a studio
         or one-bedroom apartment, AED 1,295 to 2,000 for a two-bedroom
-        apartment, and AED 1,875 to 3,750+ for a three-bedroom home,
-        large villa, or full office (plus applicable 5% UAE VAT). Your
+        apartment, AED 1,875 to 3,500 for a three-bedroom home, and
+        AED 2,500 to 3,750+ for a large villa or full office (plus
+        applicable 5% UAE VAT). Your
         exact rate depends on unit size, storage duration, and optional
         packing or pickup. Book our free on-site survey for a fixed,
         all-inclusive quote.
@@ -223,7 +224,7 @@ return (
               src="/furniture-storage-in-dubai-shoo-movers-and-packers.webp"
               alt="SHOO Movers and Packers crew delivering wrapped furniture to a storage facility loading bay in Dubai"
               width={600}
-              height={448}
+              height={450}
               loading="eager"
               fetchPriority="high"
               sizes="(min-width: 1024px) 580px, 100vw"
@@ -780,42 +781,42 @@ return (
         {
           id: "contact",
           icon: processIcons[0],
-          title: "1. Reach out with your dates",
+          title: "Reach out with your dates",
           description:
             "Call or WhatsApp +971 54 188 9225 (or send an email) with your dates, whether you want walk-in self storage or door-to-door service, and a quick list or photos of your items.",
         },
         {
           id: "survey",
           icon: processIcons[1],
-          title: "2. Free on-site survey",
+          title: "Free on-site survey",
           description:
             "We complete a free on-site survey to measure your furniture volume, check dismantling needs and building access, and send a fixed, all-inclusive quote.",
         },
         {
           id: "noc",
           icon: processIcons[2],
-          title: "3. NOCs and access coordination",
+          title: "NOCs and access coordination",
           description:
             "Before pickup day, our coordinator handles building NOCs, service-elevator bookings, and gated-community clearances so the moving truck is never turned away at security.",
         },
         {
           id: "dismantle",
           icon: processIcons[3],
-          title: "4. Dismantling and wrapping",
+          title: "Dismantling and wrapping",
           description:
             "Our crew dismantles beds, wardrobes, and dining tables, keeps every screw and bolt in labeled bags, and wraps furniture in moving blankets, corner guards, and breathable covers.",
         },
         {
           id: "transport",
           icon: processIcons[4],
-          title: "5. Protected transport into storage",
+          title: "Protected transport into storage",
           description:
             "Everything is loaded into covered trucks under supervision, moved under our summer heat protocols between May and October, and placed inside your climate-controlled unit.",
         },
         {
           id: "redelivery",
           icon: processIcons[5],
-          title: "6. 24/7 access or redelivery",
+          title: "24/7 access or redelivery",
           description:
             "Visit your self-storage unit anytime with 24/7 access, or give us 24 to 72 hours' notice when you are ready for partial or full redelivery. We unload, reassemble your furniture, place each piece where you want it, and remove packing debris on request.",
         },
@@ -915,7 +916,7 @@ return (
             </p>
             <p>
               We have been moving and storing for Dubai homes and offices
-              since 2020, with 1,500+ completed moves and a 4.9-star rating
+              since 2020, with 1,11 completed moves and a 4.9-star rating
               across 500+ reviews. Our team is trained to dismantle and
               protect high-end villa and apartment furniture, holds Dubai
               Municipality licensing and high-rise access certifications, and

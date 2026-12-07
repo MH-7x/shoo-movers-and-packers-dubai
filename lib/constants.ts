@@ -15,7 +15,7 @@ export const BUSINESS = {
   founder: "Muhammad Suliman",
 
   telephone: "+971541889225",
-  phoneDisplay: "+971 54 188 9225",
+  phoneDisplay: "+971541889225",
   email: "shoomoversandpackers@gmail.com",
 
   whatsappHref: "https://wa.me/971541889225",
@@ -33,11 +33,14 @@ export const BUSINESS = {
     height: 700,
   },
 
-  socialLinks: [
-    "https://www.facebook.com/shoomoversandpackersdubai.com",
-    "https://www.instagram.com/shoomoversandpackersdubai.com",
-    "https://www.x.com/shoomoversdubai",
-  ],
+  /**
+   * schema.org `sameAs`: profiles that verifiably belong to this business.
+   *
+   * Empty until the real profile URLs are confirmed. A `sameAs` entry that
+   * 404s actively harms entity verification, so a guessed handle is worse than
+   * no handle. Add the real URLs here and to siteConfig.social in lib/site.ts.
+   */
+  socialLinks: [] as readonly string[],
 } as const;
 
 export const DAYS = [
@@ -132,6 +135,12 @@ export const SERVICE_LOCATIONS = [
     area: AL_AIN_AREA,
   },
   {
+    path: "/movers-in-dubai",
+    name: "Dubai",
+    label: "Movers in Dubai",
+    area: DUBAI_AREA,
+  },
+  {
     path: "/movers-in-fujairah",
     name: "Fujairah",
     label: "Movers in Fujairah",
@@ -148,5 +157,11 @@ export const SERVICE_LOCATIONS = [
     name: "Sharjah",
     label: "Movers in Sharjah",
     area: emirateArea("Sharjah"),
+  },
+  {
+    path: "/movers-in-umm-al-quwain",
+    name: "Umm Al Quwain",
+    label: "Movers in Umm Al Quwain",
+    area: emirateArea("Umm Al Quwain"),
   },
 ] as const;

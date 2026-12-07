@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BUSINESS } from "@/lib/constants";
 import {
   Building2,
   Clock,
@@ -40,9 +41,9 @@ import { faqsForSchema } from "@/lib/faq-schema";
 import { servicePageSchema } from "@/lib/schema";
 
 const page = {
-  title: "Office Movers in Dubai — 4.9★ Rated | Free Survey",
+  title: "Office Movers in Dubai | Insured | Free Survey",
   description:
-    "Licensed office movers in Dubai. 1,500+ moves completed, 4.9★ rated. IT handling, NOC coordination, weekend moves. Get a free office relocation survey today.",
+    "Licensed office movers in Dubai. 1,11 moves completed, 4.9★ rated. IT handling, NOC coordination, weekend moves. Get a free office relocation survey today.",
   path: "/office-movers-in-dubai",
   image: "/office-movers-in-dubai-shoo-movers-and-packers.webp",
   imageAlt: "SHOO Movers and Packers office movers moving labelled crates and desks out of a Dubai office building",
@@ -73,7 +74,7 @@ const faqItems: FaqItem[] = [
     question: "Can you move our office on a weekend or after hours?",
     answer: (
       <p>
-        Yes. Weekend moves (Friday-Saturday or Saturday-Sunday) and
+        Yes. Weekend moves (Saturday-Sunday, the UAE weekend) and
         after-hours moves are common for businesses that cannot shut
         down during the working week. After-hours moves start after 6 PM
         and run through the night. Weekend and after-hours scheduling
@@ -225,7 +226,7 @@ return (
             <div className="space-y-4 text-base leading-relaxed sm:text-lg">
               <p>
                 SHOO Movers and Packers is a licensed office moving company in
-                Dubai with 1,500+ completed moves and a 4.9-star rating from
+                Dubai with 1,11 completed moves and a 4.9-star rating from
                 over 500 reviews. We handle office relocations of every size —
                 from a 5-person startup in JLT to a 200-seat corporate floor
                 in DIFC — with packing, furniture disassembly, IT
@@ -256,7 +257,7 @@ return (
               src="/office-movers-in-dubai-shoo-movers-and-packers.webp"
               alt="SHOO Movers and Packers office movers moving labelled crates and desks out of a Dubai office building"
               width={600}
-              height={448}
+              height={450}
               loading="eager"
               fetchPriority="high"
               sizes="(min-width: 1024px) 580px, 100vw"
@@ -665,7 +666,7 @@ return (
           <p>
             Weekend and after-hours office shifting is available for
             businesses that cannot afford weekday interruption.
-            Friday-Saturday or Saturday-Sunday moves are our most common
+            Saturday-Sunday, the UAE weekend, is our most common
             weekend schedule.
           </p>
         </AccentBlock>
@@ -932,7 +933,7 @@ return (
             <li>
               <strong className="text-white">Email:</strong>{" "}
               <a
-                href="mailto:shoomoversandpackers@gmail.com"
+                href={BUSINESS.emailHref}
                 className="font-bold text-primary underline decoration-primary decoration-2 underline-offset-4"
               >
                 shoomoversandpackers@gmail.com

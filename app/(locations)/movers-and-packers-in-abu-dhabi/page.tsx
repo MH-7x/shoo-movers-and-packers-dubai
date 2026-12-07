@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BUSINESS } from "@/lib/constants";
 import { Building2, Building, Castle, Headset, House, Package, Sofa, Star, Truck, Warehouse } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { FaqAccordion } from "@/components/faq/faq-accordion";
@@ -24,7 +25,7 @@ import { faqsForSchema } from "@/lib/faq-schema";
 import { locationPageSchema } from "@/lib/schema";
 
 const page = {
-  title: "Movers in Abu Dhabi | Expert Movers & Packers – SHOO Movers and Packers",
+  title: "Movers in Abu Dhabi | Licensed & Insured Movers",
   description:
     "Professional movers and packers in Abu Dhabi for homes, villas, offices and furniture. Insured moves, fixed pricing and expert packing. Get a free quote.",
   path: "/movers-and-packers-in-abu-dhabi",
@@ -168,7 +169,7 @@ return (
             icon: <Truck />,
             text: (
               <>
-                1,500+ successful moves
+                1,11 successful moves
               </>
             ),
           },
@@ -199,8 +200,8 @@ return (
         ]}
       actions={
         <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-          <Button action="link" href="https://wa.me/971541889225" size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Get a Free Moving Quote</Button>
-          <Button action="link" href="tel:+971541889225" size="lg" variant="dark" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Call +971 54 188 9225</Button>
+          <Button action="link" href={BUSINESS.whatsappHref} size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Get a Free Moving Quote</Button>
+          <Button action="link" href={BUSINESS.phoneHref} size="lg" variant="dark" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Call +971 54 188 9225</Button>
         </div>
       }
       media={
@@ -390,7 +391,7 @@ return (
         ]}
       footer={
         <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap justify-center">
-          <Button action="link" href="https://wa.me/971541889225" size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Discuss Your Moving Requirements</Button>
+          <Button action="link" href={BUSINESS.whatsappHref} size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Discuss Your Moving Requirements</Button>
         </div>
       }
     />
@@ -509,7 +510,7 @@ return (
         </>
       }
       table={{
-          headers: ["Move type", "Estimated Dubai market price\\*"],
+          headers: ["Move type", "Estimated Dubai market price"],
           rows: [
             { id: "studio-apartment", label: "Studio apartment", price: "AED 600–1,100" },
             { id: "1-bedroom-apartment", label: "1-bedroom apartment", price: "AED 950–2,000" },
@@ -555,7 +556,7 @@ return (
       }
       cta={
         <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap justify-center">
-          <Button action="link" href="https://wa.me/971541889225" size="lg" variant="secondary" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Request Your Free Fixed-Price Quote</Button>
+          <Button action="link" href={BUSINESS.whatsappHref} size="lg" variant="secondary" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Request Your Free Fixed-Price Quote</Button>
         </div>
       }
     />
@@ -793,7 +794,7 @@ return (
         ]}
       footer={
         <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-          <Button action="link" href="https://wa.me/971541889225" size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Check Availability in Your Area</Button>
+          <Button action="link" href={BUSINESS.whatsappHref} size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Check Availability in Your Area</Button>
         </div>
       }
     />
@@ -818,7 +819,7 @@ return (
       showRating={false}
       description={
         <>
-          <strong className="font-bold text-secondary">4.9 out of 5 — based on 500+ customer reviews across our service areas.</strong>
+          <strong className="font-bold text-secondary">4.9 out of 5 — based on 500+ customer reviews.</strong>
           <br />
           <br />
           SHOO Movers and Packers has completed more than 1,500 moves since starting operations in 2020. If
@@ -842,11 +843,11 @@ return (
       <p className="leading-relaxed">We&apos;ll assess your requirements and provide a fixed quotation for the
         agreed work.</p>
       <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap pt-2">
-        <Button action="link" href="https://wa.me/971541889225" size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Get a Free Moving Quote on WhatsApp</Button>
+        <Button action="link" href={BUSINESS.whatsappHref} size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Get a Free Moving Quote on WhatsApp</Button>
       </div>
       <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap pt-2">
-        <Button action="link" href="tel:+971541889225" size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Call +971 54 188 9225</Button>
-        <Button action="link" href="mailto:shoomoversandpackers@gmail.com" size="lg" variant="neutral" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Email SHOO Movers and Packers</Button>
+        <Button action="link" href={BUSINESS.phoneHref} size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Call +971 54 188 9225</Button>
+        <Button action="link" href={BUSINESS.emailHref} size="lg" variant="neutral" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Email SHOO Movers and Packers</Button>
       </div>
     </FinalCta>
   </>

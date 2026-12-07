@@ -42,7 +42,7 @@ import { faqsForSchema } from "@/lib/faq-schema";
 import { servicePageSchema } from "@/lib/schema";
 
 const page = {
-  title: "Apartment Movers in Dubai | From AED 600 | SHOO Movers and Packers",
+  title: "Apartment Movers in Dubai | From AED 600",
   description:
     "Apartment movers and packers in Dubai. Studio to 3BR moves from AED 600. Packing, furniture handling, NOC coordination & insurance. 4.9★ rated. Free quote.",
   path: "/apartment-movers-in-dubai",
@@ -224,7 +224,7 @@ return (
             <div className="space-y-4 text-base leading-relaxed">
               <p>
                 SHOO Movers and Packers is a Dubai Municipality licensed
-                apartment moving company with 1,500+ completed moves and a
+                apartment moving company with 1,11 completed moves and a
                 4.9-star rating from over 500 reviews. We handle apartment
                 relocations across Dubai, from studios to 3-bedroom units,
                 with pricing starting from AED 600.
@@ -261,7 +261,7 @@ return (
               src="/apartment-movers-in-dubai-shoo-movers-and-packers.webp"
               alt="SHOO Movers and Packers apartment movers taking furniture through a Dubai tower lobby to the service lift"
               width={600}
-              height={448}
+              height={450}
               loading="eager"
               fetchPriority="high"
               sizes="(min-width: 1024px) 580px, 100vw"
@@ -726,42 +726,42 @@ return (
         {
           id: "book",
           icon: processIcons[0],
-          title: "1. Book your move",
+          title: "Book your move",
           description:
             "Call, WhatsApp, or fill out the form on our website. We note your move date, apartment size, distance, and any special requirements. If your building has known access restrictions, we flag those immediately.",
         },
         {
           id: "survey",
           icon: processIcons[1],
-          title: "2. Free survey and fixed quote",
+          title: "Free survey and fixed quote",
           description:
             "For 1-bedroom apartments and larger, we do a free on-site or virtual survey. We check the inventory, measure anything that might not fit in the service elevator, and confirm building access rules. The quote you receive is fixed and all-inclusive. No hidden fees, no staircase surcharges added on moving day.",
         },
         {
           id: "coordination",
           icon: processIcons[2],
-          title: "3. Building coordination",
+          title: "Building coordination",
           description:
             "Before moving day, we confirm your NOC status, book the service elevator, arrange parking or loading bay access, and obtain any community gate passes. This happens in the background — you don't need to chase building management yourself.",
         },
         {
           id: "packing",
           icon: processIcons[3],
-          title: "4. Packing and loading",
+          title: "Packing and loading",
           description:
             "On moving day, our crew arrives with all packing materials. Belongings are packed and labelled, furniture is dismantled and padded, and everything is loaded into covered trucks under supervision.",
         },
         {
           id: "transport",
           icon: processIcons[4],
-          title: "5. Transport, unloading, and reassembly",
+          title: "Transport, unloading, and reassembly",
           description:
             "Your belongings are transported to the new apartment. Everything is unloaded, furniture is reassembled, and items are placed where you want them.",
         },
         {
           id: "walkthrough",
           icon: processIcons[5],
-          title: "6. Final walkthrough and cleanup",
+          title: "Final walkthrough and cleanup",
           description:
             "You walk through the apartment with our team lead. Once you're satisfied, we remove all packing materials and leave the apartment clean.",
         },
@@ -936,7 +936,7 @@ return (
               </p>
             </div>
             <p className="mt-2 text-sm leading-relaxed">
-              Dubai Municipality licensed · 1,500+ completed moves · Full
+              Dubai Municipality licensed · 1,11 completed moves · Full
               cargo &amp; transit insurance · 24/7 support
             </p>
           </div>

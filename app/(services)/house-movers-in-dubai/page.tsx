@@ -41,7 +41,7 @@ import { faqsForSchema } from "@/lib/faq-schema";
 import { servicePageSchema } from "@/lib/schema";
 
 const page = {
-  title: "Best House Movers in Dubai | 4.9★ Rated | Free Quote",
+  title: "House Movers in Dubai | Insured | Free Quote",
   description:
     "House movers in Dubai rated 4.9★ from 500+ reviews. Get professional packing, insured transport, furniture setup and a free fixed-price quote.",
   path: "/house-movers-in-dubai",
@@ -201,7 +201,7 @@ return (
             </p>
           </div>
           <ul className="mt-8 grid gap-4 sm:grid-cols-2 [&_li]:text-white">
-            <CheckItem>1,500+ successful moves</CheckItem>
+            <CheckItem>1,11 successful moves</CheckItem>
             <CheckItem>4.9/5 rating from 500+ reviews</CheckItem>
             <CheckItem>Since 2020 — professional moving experience</CheckItem>
             <CheckItem>24/7 customer support</CheckItem>
@@ -265,8 +265,10 @@ return (
           <Image
             src="/house-movers-in-dubai-shoo-movers-and-packers.webp"
             alt="SHOO Movers and Packers house movers carrying furniture and labelled boxes out of a family home in Dubai"
-            width={800}
-            height={597}
+            width={600}
+            height={450}
+            loading="eager"
+            fetchPriority="high"
             sizes="(min-width: 1024px) 580px, 100vw"
             className="relative h-auto w-full rounded-2xl"
           />
@@ -546,7 +548,7 @@ return (
         <AccentBlock heading="Coordinating Move-Out and Move-In Dates" dark>
           <p>
             If your tenancy ends before your next home is ready, you do not
-            need to arrange an immediate delivery. We can incorporate
+            need to arrange an immediate delivery. We can incorporate{" "}
             <Link href="/furniture-storage-in-dubai" className="font-semibold text-primary underline decoration-2 underline-offset-4 hover:text-white">temporary household storage</Link> into your relocation plan until you
             can move in.
           </p>
@@ -744,42 +746,42 @@ return (
         {
           id: "book",
           icon: processIcons[0],
-          title: "1. Book Your House Move",
+          title: "Book Your House Move",
           description:
             "Share your moving date, current address, destination and household requirements by phone, WhatsApp or the quote form.",
         },
         {
           id: "survey",
           icon: processIcons[1],
-          title: "2. Free Home Survey and Fixed Quote",
+          title: "Free Home Survey and Fixed Quote",
           description:
             "We assess the inventory, access and requested services, then confirm the scope and price with you.",
         },
         {
           id: "packing",
           icon: processIcons[2],
-          title: "3. Packing and Loading",
+          title: "Packing and Loading",
           description:
             "The crew prepares your belongings, protects furniture and loads the covered trucks according to the moving plan.",
         },
         {
           id: "transport",
           icon: processIcons[3],
-          title: "4. Transportation to Your New Home",
+          title: "Transportation to Your New Home",
           description:
             "We transport your household to the agreed address with care so it arrives safely, and keep you updated on the move.",
         },
         {
           id: "unloading",
           icon: processIcons[4],
-          title: "5. Unloading and Furniture Reassembly",
+          title: "Unloading and Furniture Reassembly",
           description:
             "Direct the crew to the rooms where you want your furniture and boxes placed. We complete agreed reassembly and appliance services.",
         },
         {
           id: "setup",
           icon: processIcons[5],
-          title: "6. Unpacking and Final Setup",
+          title: "Unpacking and Final Setup",
           description:
             "If you have requested unpacking, we finish the agreed setup and remove used packing materials.",
         },

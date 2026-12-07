@@ -38,10 +38,17 @@ export function ProcessRoute({ heading, description, steps, cta, hideBadge }: Pr
                   </b>
                 )}
               </span>
-              <span
-                aria-hidden="true"
-                className="absolute top-9 left-24 -right-10 hidden border-t-2 border-dashed border-secondary/25 group-nth-[3n]:hidden lg:block"
-              />
+              {/* Dashed route line to the next step. Hidden on the last card of
+                  each 3-up row and on the final step. Decided here rather than
+                  with `group-nth-[3n]:hidden lg:block`, because cn() cannot
+                  resolve two competing `display` utilities and `lg:block` won
+                  on stylesheet order, leaving the line hanging past the grid. */}
+              {(i + 1) % 3 !== 0 && i !== steps.length - 1 && (
+                <span
+                  aria-hidden="true"
+                  className="absolute top-9 left-24 -right-10 hidden border-t-2 border-dashed border-secondary/25 lg:block"
+                />
+              )}
               <h3 className="mt-5 text-lg font-bold sm:text-xl">{title}</h3>
               <div className="mt-2 space-y-3 leading-relaxed">{description}</div>
             </li>

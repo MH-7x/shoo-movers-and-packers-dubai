@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BUSINESS } from "@/lib/constants";
 import { BadgeCheck, Building2, Building, Castle, Headset, House, Sofa, Star, Truck, Warehouse } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { FaqAccordion } from "@/components/faq/faq-accordion";
@@ -23,7 +24,7 @@ import { faqsForSchema } from "@/lib/faq-schema";
 import { locationPageSchema } from "@/lib/schema";
 
 const page = {
-  title: "Movers in Fujairah | 4.9★ Rated, Insured & Affordable",
+  title: "Movers in Fujairah | Insured Moving Services",
   description:
     "Hire movers and packers in Fujairah for home, villa, office and furniture moves. Get a free survey, fixed quote and insured transport. Call or WhatsApp today.",
   path: "/movers-in-fujairah",
@@ -151,7 +152,7 @@ return (
             icon: <Truck />,
             text: (
               <>
-                1,500+ successful moves
+                1,11 successful moves
               </>
             ),
           },
@@ -183,7 +184,7 @@ return (
       actions={
         <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
           <Button action="link" href="#quote" size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Get a Free Moving Quote</Button>
-          <Button action="link" href="tel:+971541889225" size="lg" variant="dark" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Call or WhatsApp +971 54 188 9225</Button>
+          <Button action="link" href={BUSINESS.phoneHref} size="lg" variant="dark" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Call or WhatsApp +971 54 188 9225</Button>
         </div>
       }
       media={
@@ -220,8 +221,9 @@ return (
     <ServicesSection
       heading="Our Professional Moving Services in Fujairah"
       description={
-        <>
-        </>
+        <p className="leading-relaxed">Pick the service that matches what you are moving. A beachfront villa and
+          a one-bedroom apartment need different crew sizes, packing arrangements
+          and vehicle space, so each is quoted on its own scope.</p>
       }
       services={[
           {
@@ -353,7 +355,7 @@ return (
         </>
       }
       table={{
-          headers: ["Move type", "Estimated Dubai price\\*"],
+          headers: ["Move type", "Estimated Dubai price"],
           rows: [
             { id: "studio-apartment", label: "Studio apartment", price: "AED 600–1,100" },
             { id: "1-bedroom-apartment", label: "1-bedroom apartment", price: "AED 950–2,000" },
@@ -594,8 +596,7 @@ return (
       heading="Our Step-by-Step Moving Process in Fujairah"
       hideBadge
       description={
-        <>
-        </>
+        <p>From the first call to the final walkthrough, in the order it happens.</p>
       }
       steps={[
           {
@@ -695,13 +696,13 @@ return (
       <dl className="grid gap-x-4 gap-y-2 sm:grid-cols-[auto_1fr]">
         <div className="contents">
           <dt className="font-bold text-white">Call or WhatsApp:</dt>
-          <dd><a href="tel:+971541889225" className="font-semibold text-primary underline decoration-2 underline-offset-4 hover:text-white">+971 54 188 9225</a></dd>
+          <dd><a href={BUSINESS.phoneHref} className="font-semibold text-primary underline decoration-2 underline-offset-4 hover:text-white">+971 54 188 9225</a></dd>
         </div>
       </dl>
       <dl className="grid gap-x-4 gap-y-2 sm:grid-cols-[auto_1fr]">
         <div className="contents">
           <dt className="font-bold text-white">Email:</dt>
-          <dd><a href="mailto:shoomoversandpackers@gmail.com" className="font-semibold text-primary underline decoration-2 underline-offset-4 hover:text-white">shoomoversandpackers@gmail.com</a></dd>
+          <dd><a href={BUSINESS.emailHref} className="font-semibold text-primary underline decoration-2 underline-offset-4 hover:text-white">shoomoversandpackers@gmail.com</a></dd>
         </div>
       </dl>
     </FinalCta>

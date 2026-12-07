@@ -227,7 +227,7 @@ const whyChooseUs: WhyChooseUsProps = {
       id: "moves",
       icon: <Truck />,
       featured: true,
-      title: "1,500+ Successful Moves",
+      title: "1,11 Successful Moves",
       description:
         "Operating since 2020, SHOO Movers and Packers has completed more than 1,500 moves across homes, apartments, villas, offices and furniture relocations. That experience helps the team plan for different property types, inventories and access conditions across Dubai.",
     },
@@ -382,8 +382,7 @@ const movingProcess: ProcessProps = {
         >
           {siteConfig.phone}
         </a>
-      </strong>
-      .
+      </strong>.
     </p>
   ),
 };
@@ -518,8 +517,7 @@ const pricing: PricingProps = {
         >
           {siteConfig.phone}
         </a>
-      </strong>
-      .
+      </strong>.
     </p>
   ),
 };
@@ -810,7 +808,8 @@ const homeFaqs: FaqProps = {
   ],
 };
 
-/* Home page blog section: static content as supplied. Other pages use getLatestPosts() from "@/lib/blog". */
+/* Home page blog section. The posts come from lib/blog-posts.tsx via lib/blog.ts,
+   so every card here links to a real /blog/<slug> route. */
 const homeBlog: BlogGridProps = {
   heading: "Dubai Moving Guides and Helpful Resources",
   description: (
@@ -827,7 +826,7 @@ const homeBlog: BlogGridProps = {
 const page = {
   title: "SHOO Movers and Packers in Dubai | Professional Movers",
   description:
-    "movers and packers in dubai for house, villa, apartment, office, furniture moves & storage. insured service, fixed quotes and 24/7 support. Call 0541889225.",
+    "Movers and packers in Dubai for house, villa, apartment, office and furniture moves, plus storage. Insured, fixed quotes, 24/7 support. Call +971 54 188 9225.",
   path: "/",
   image: "/shoo-movers-and-packers-in-dubai-truck.jpg",
   imageAlt: "SHOO Movers and Packers in Dubai",
@@ -865,7 +864,6 @@ export default function Home() {
         <Image
           src={heroimage}
           alt=""
-          priority
           fill
           className="object-cover -z-10 opacity-15"
         />
@@ -911,6 +909,8 @@ export default function Home() {
               alt="SHOO Movers and Packers in dubai truck"
               width={1200}
               height={675}
+              loading="eager"
+              fetchPriority="high"
               sizes="(min-width: 1024px) 560px, 100vw"
               className="relative h-auto w-full rounded-2xl object-cover shadow-lg"
             />
@@ -921,7 +921,7 @@ export default function Home() {
               id="trusted-movers-heading"
               className="text-2xl leading-tight font-bold text-secondary sm:text-3xl"
             >
-              Trusted Movers in Dubai - 1500+ Moves Completed Across All
+              Trusted Movers in Dubai - 111 Moves Completed Across All
               Emirates.
             </h2>
             <p className="mt-5 text-base">
@@ -932,12 +932,11 @@ export default function Home() {
             <p className="mt-4 text-base">
               With full cargo and transit insurance and fixed, all-inclusive
               quotes, you know what is covered before moving day. We have
-              completed 1,500+ successful moves and hold a 4.9★ rating based on
+              completed 1,11 successful moves and hold a 4.9★ rating based on
               500+ reviews.{" "}
               <Link className="link" href="/#reviews">
                 Read our reviews
-              </Link>
-              .
+              </Link>.
             </p>
           </div>
         </div>

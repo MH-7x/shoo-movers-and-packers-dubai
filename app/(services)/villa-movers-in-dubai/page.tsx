@@ -46,9 +46,9 @@ import { faqsForSchema } from "@/lib/faq-schema";
 import { servicePageSchema } from "@/lib/schema";
 
 const page = {
-  title: "Experienced Villa Movers in Dubai | License & Insured",
+  title: "Villa Movers in Dubai | Licensed & Insured",
   description:
-    "Experienced villa movers and packers in Dubai. 1,500+ moves, 4.9★ rated, fully insured. Fixed pricing from AED 2,350 for a 3-bedroom villa. Free quote today.",
+    "Experienced villa movers and packers in Dubai. 1,11 moves, 4.9★ rated, fully insured. Fixed pricing from AED 2,350 for a 3-bedroom villa. Free quote today.",
   path: "/villa-movers-in-dubai",
   image: "/villa-movers-in-dubai-shoo-movers-and-packers.webp",
   imageAlt: "SHOO Movers and Packers villa movers carrying wrapped furniture along a villa driveway in Dubai",
@@ -246,7 +246,7 @@ return (
               src="/villa-movers-in-dubai-shoo-movers-and-packers.webp"
               alt="SHOO Movers and Packers villa movers carrying wrapped furniture along a villa driveway in Dubai"
               width={600}
-              height={448}
+              height={450}
               loading="eager"
               fetchPriority="high"
               sizes="(min-width: 1024px) 580px, 100vw"
@@ -313,7 +313,7 @@ return (
         <div className="rounded-card border-l-4 border-primary bg-white p-6 leading-relaxed sm:p-8">
           <p>
             That is why villa relocation in Dubai requires a villa moving
-            company in Dubai that has done this before. SHOO Movers and Packers has completed 1,500+ moves across Dubai, including villas
+            company in Dubai that has done this before. SHOO Movers and Packers has completed 1,11 moves across Dubai, including villas
             in Arabian Ranches, Dubai Hills Estate, Palm Jumeirah, Emirates
             Hills, and DAMAC Hills. We know what each community requires
             because we have moved families in and out of them.
@@ -773,42 +773,42 @@ return (
         {
           id: "book",
           icon: processIcons[0],
-          title: "1. Book your move",
+          title: "Book your move",
           description:
             "Call, WhatsApp, or submit a request through the website. We note your move date, locations, and a rough inventory.",
         },
         {
           id: "survey",
           icon: processIcons[1],
-          title: "2. Free on-site survey and fixed quote",
+          title: "Free on-site survey and fixed quote",
           description:
             "A team member visits both villas to assess the actual volume, access, and any specialty items. You get a fixed, all-inclusive price. No estimates that change on moving day.",
         },
         {
           id: "packing",
           icon: processIcons[2],
-          title: "3. Packing and loading",
+          title: "Packing and loading",
           description:
             "Room-by-room packing with labelled cartons, furniture dismantled and padded, supervised loading into covered trucks.",
         },
         {
           id: "transport",
           icon: processIcons[3],
-          title: "4. Safe transportation",
+          title: "Safe transportation",
           description:
             "Experienced drivers, covered trucks, and summer heat protocols applied May through October. Your items are not sitting in a hot truck longer than necessary.",
         },
         {
           id: "unloading",
           icon: processIcons[4],
-          title: "5. Unloading and reassembly",
+          title: "Unloading and reassembly",
           description:
             "Everything is unloaded, furniture is reassembled, and items are placed where you want them in your new villa.",
         },
         {
           id: "setup",
           icon: processIcons[5],
-          title: "6. Unpacking and final setup",
+          title: "Unpacking and final setup",
           description:
             "If you want it, we unpack boxes, set up your space, and clear all packing materials. You can settle in the same day.",
         },
@@ -823,7 +823,7 @@ return (
     >
       <ul className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         <Card
-          heading="1,500+ moves completed"
+          heading="1,11 moves completed"
           icon={Award}
           className="bg-white sm:p-8"
         >
@@ -841,7 +841,7 @@ return (
           className="bg-white sm:p-8"
         >
           <p>
-            Our rating is based on 500+ verified customer reviews. We did not
+            Our rating is based on 500+ customer reviews. We did not
             build that number overnight, and we did not build it by cutting
             corners.
           </p>
@@ -1025,7 +1025,7 @@ return (
             </p>
             <p>
               SHOO Movers and Packers — experienced villa packers and movers
-              in Dubai. 1,500+ moves completed, 4.9-star rated, fully insured,
+              in Dubai. 1,11 moves completed, 4.9-star rated, fully insured,
               transparent pricing.
             </p>
           </div>

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BUSINESS } from "@/lib/constants";
 import { BadgeCheck, Building2, Building, Castle, Headset, House, Sofa, Star, Truck, Warehouse } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { FaqAccordion } from "@/components/faq/faq-accordion";
@@ -24,9 +25,9 @@ import { faqsForSchema } from "@/lib/faq-schema";
 import { locationPageSchema } from "@/lib/schema";
 
 const page = {
-  title: "Movers in Ras Al Khaimah | 4.9★ Rated & Free Quote",
+  title: "Movers in Ras Al Khaimah | Insured & Free Quote",
   description:
-    "Movers and packers in Ras Al Khaimah for homes, villas, apartments and offices. Insured moves, fixed quotes and free surveys. Call or WhatsApp SHOO Movers and Packers.",
+    "Movers and packers in Ras Al Khaimah for homes, villas, apartments and offices. Insured moves, fixed quotes and a free survey. Call or WhatsApp us.",
   path: "/movers-in-ras-al-khaimah",
   image: "/movers-in-ras-al-khaimah-shoo-movers-and-packers.webp",
   imageAlt: "Movers in Ras Al Khaimah: SHOO Movers and Packers crew and truck in a residential community",
@@ -150,7 +151,7 @@ return (
             icon: <Truck />,
             text: (
               <>
-                1,500+ successful moves across our service areas
+                1,11 successful moves across our service areas
               </>
             ),
           },
@@ -181,8 +182,8 @@ return (
         ]}
       actions={
         <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-          <Button action="link" href="https://wa.me/971541889225" size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Get a Free Quote on WhatsApp</Button>
-          <Button action="link" href="tel:+971541889225" size="lg" variant="dark" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Call +971 54 188 9225</Button>
+          <Button action="link" href={BUSINESS.whatsappHref} size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Get a Free Quote on WhatsApp</Button>
+          <Button action="link" href={BUSINESS.phoneHref} size="lg" variant="dark" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Call +971 54 188 9225</Button>
         </div>
       }
       media={
@@ -253,7 +254,7 @@ return (
             description: (
               <>
                 <p className="leading-relaxed">Large wardrobes, dining sets, antiques and furniture spread across several
-                  rooms can make a villa relocation more involved than an apartment move. Our
+                  rooms can make a villa relocation more involved than an apartment move. Our{" "}
                   <Link href="/villa-movers-in-dubai" className="link">villa moving</Link> team assesses the inventory and access before arranging the crew,
                   packing materials and covered vehicles. If your villa is in a gated community,
                   we also consider entry and loading arrangements before moving day.</p>
@@ -350,7 +351,7 @@ return (
         ]}
       footer={
         <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap justify-center">
-          <Button action="link" href="https://wa.me/971541889225" size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Get a Quote for Your Move</Button>
+          <Button action="link" href={BUSINESS.whatsappHref} size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Get a Quote for Your Move</Button>
         </div>
       }
     />
@@ -370,7 +371,7 @@ return (
         </>
       }
       table={{
-          headers: ["Move type", "Estimated Dubai price\\*"],
+          headers: ["Move type", "Estimated Dubai price"],
           rows: [
             { id: "studio-apartment", label: "Studio apartment", price: "AED 600–1,100" },
             { id: "1-bedroom-apartment", label: "1-bedroom apartment", price: "AED 950–2,000" },
@@ -410,7 +411,7 @@ return (
       }
       cta={
         <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap justify-center">
-          <Button action="link" href="https://wa.me/971541889225" size="lg" variant="secondary" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Request Your Fixed-Price Quote</Button>
+          <Button action="link" href={BUSINESS.whatsappHref} size="lg" variant="secondary" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Request Your Fixed-Price Quote</Button>
         </div>
       }
     />
@@ -562,8 +563,7 @@ return (
       heading="How Our Movers and Packers in RAK Handle Your Move"
       hideBadge
       description={
-        <>
-        </>
+        <p>From the first call to the final walkthrough, in the order it happens.</p>
       }
       steps={[
           {
@@ -635,7 +635,7 @@ return (
         ]}
       cta={
         <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap justify-center">
-          <Button action="link" href="https://wa.me/971541889225" size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Schedule a Free Moving Survey</Button>
+          <Button action="link" href={BUSINESS.whatsappHref} size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Schedule a Free Moving Survey</Button>
         </div>
       }
     />
@@ -674,18 +674,18 @@ return (
         need to take with you. SHOO Movers and Packers will help you arrange a <Link href="/contact-us" className="font-semibold text-primary underline decoration-2 underline-offset-4 hover:text-white">free
         survey and a fixed quote</Link> for your home, villa, apartment or office move.</p>
       <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap pt-2">
-        <Button action="link" href="https://wa.me/971541889225" size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Get a Free Moving Quote on WhatsApp</Button>
+        <Button action="link" href={BUSINESS.whatsappHref} size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Get a Free Moving Quote on WhatsApp</Button>
       </div>
       <dl className="grid gap-x-4 gap-y-2 sm:grid-cols-[auto_1fr]">
         <div className="contents">
           <dt className="font-bold text-white">Call:</dt>
-          <dd><a href="tel:+971541889225" className="font-semibold text-primary underline decoration-2 underline-offset-4 hover:text-white">+971 54 188 9225</a></dd>
+          <dd><a href={BUSINESS.phoneHref} className="font-semibold text-primary underline decoration-2 underline-offset-4 hover:text-white">+971 54 188 9225</a></dd>
         </div>
       </dl>
       <dl className="grid gap-x-4 gap-y-2 sm:grid-cols-[auto_1fr]">
         <div className="contents">
           <dt className="font-bold text-white">Email:</dt>
-          <dd><a href="mailto:shoomoversandpackers@gmail.com" className="font-semibold text-primary underline decoration-2 underline-offset-4 hover:text-white">shoomoversandpackers@gmail.com</a></dd>
+          <dd><a href={BUSINESS.emailHref} className="font-semibold text-primary underline decoration-2 underline-offset-4 hover:text-white">shoomoversandpackers@gmail.com</a></dd>
         </div>
       </dl>
     </FinalCta>

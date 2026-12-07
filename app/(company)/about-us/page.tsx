@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BUSINESS } from "@/lib/constants";
 import { Button } from "@/components/ui/button";
 import { FaqAccordion } from "@/components/faq/faq-accordion";
 import { ImagePlaceholder } from "@/components/ui/image-placeholder";
@@ -11,7 +12,7 @@ import { pageSchema, SCHEMA_IDS } from "@/lib/schema";
 const page = {
   title: "About SHOO Movers and Packers | Dubai, UAE",
   description:
-    "Meet SHOO Movers and Packers, a Dubai-based moving company operating since 2020. Learn about our team, 1,500+ completed moves and UAE-wide services.",
+    "Meet SHOO Movers and Packers, a Dubai-based moving company operating since 2020. Learn about our team, 1,11 completed moves and UAE-wide services.",
   path: "/about-us",
   image: "/about-shoo-movers-and-packers-team.webp",
   imageAlt: "The SHOO Movers and Packers team in front of a company moving truck in Dubai",
@@ -172,7 +173,7 @@ return (
             <p className="mt-4 text-base leading-snug text-body">serving customers in the UAE</p>
           </li>
           <li className="rounded-card bg-white p-6 sm:p-8">
-            <p className="text-4xl leading-none font-bold text-secondary sm:text-5xl">1,500+</p>
+            <p className="text-4xl leading-none font-bold text-secondary sm:text-5xl">1,11</p>
             <p className="mt-4 text-base leading-snug text-body">successful moves completed</p>
           </li>
           <li className="rounded-card bg-white p-6 sm:p-8">
@@ -388,7 +389,7 @@ return (
         </div>
         <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap mt-8 justify-center">
           <Button action="link" href="/contact-us#quote" size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Get a Free Moving Quote</Button>
-          <Button action="link" href="tel:+971541889225" size="lg" variant="neutral" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Call +971 54 188 9225</Button>
+          <Button action="link" href={BUSINESS.phoneHref} size="lg" variant="neutral" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Call +971 54 188 9225</Button>
         </div>
       </div>
     </section>

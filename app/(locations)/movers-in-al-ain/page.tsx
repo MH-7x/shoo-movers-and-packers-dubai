@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BUSINESS } from "@/lib/constants";
 import { BadgeCheck, Building2, Building, Castle, Headset, House, Sofa, Star, Truck, Warehouse } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { FaqAccordion } from "@/components/faq/faq-accordion";
@@ -24,7 +25,7 @@ import { faqsForSchema } from "@/lib/faq-schema";
 import { locationPageSchema } from "@/lib/schema";
 
 const page = {
-  title: "Movers in Al Ain | 4.9★ Rated & Insured | SHOO Movers and Packers",
+  title: "Movers in Al Ain | Licensed & Insured Movers",
   description:
     "Book movers and packers in Al Ain for homes, villas, offices and furniture. Insured transport, fixed quotes and professional packing. Get a free quote.",
   path: "/movers-in-al-ain",
@@ -182,7 +183,7 @@ return (
             icon: <Truck />,
             text: (
               <>
-                1,500+ successful moves
+                1,11 successful moves
               </>
             ),
           },
@@ -214,7 +215,7 @@ return (
       actions={
         <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
           <Button action="link" href="#quote" size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Get a Free Moving Quote</Button>
-          <Button action="link" href="tel:+971541889225" size="lg" variant="dark" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Call +971 54 188 9225</Button>
+          <Button action="link" href={BUSINESS.phoneHref} size="lg" variant="dark" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Call +971 54 188 9225</Button>
         </div>
       }
       media={
@@ -496,8 +497,7 @@ return (
       heading="Why Choose SHOO Movers and Packers in Al Ain?"
       tone="neutral"
       intro={
-        <>
-        </>
+        <p className="leading-relaxed">What you can expect when you book with SHOO Movers and Packers in Al Ain.</p>
       }
       items={[
           {
@@ -534,7 +534,7 @@ return (
             children: (
               <>
                 <p className="leading-relaxed">We dismantle suitable pieces, pad furniture surfaces and protect fragile
-                  components before loading. Reassembly at the destination is part of the agreed
+                  components before loading. Reassembly at the destination is part of the agreed{" "}
                   <Link href="/furniture-movers-in-dubai" className="link">furniture moving service</Link>.</p>
               </>
             ),
@@ -631,7 +631,7 @@ return (
             title: "Moving From Al Ain to Dubai and Other UAE Cities",
             children: (
               <>
-                <p className="leading-relaxed">Our UAE service network covers <Link href="/" className="link">Dubai</Link>, <Link href="/movers-in-sharjah" className="link">Sharjah</Link>, <Link href="/movers-in-ajman" className="link">Ajman</Link>, <Link href="/movers-in-ras-al-khaimah" className="link">Ras Al Khaimah</Link> and
+                <p className="leading-relaxed">Our UAE service network covers <Link href="/" className="link">Dubai</Link>, <Link href="/movers-in-sharjah" className="link">Sharjah</Link>, <Link href="/movers-in-ajman" className="link">Ajman</Link>, <Link href="/movers-in-ras-al-khaimah" className="link">Ras Al Khaimah</Link> and{" "}
                   <Link href="/movers-in-fujairah" className="link">Fujairah</Link> as well as Abu Dhabi. We coordinate pickup and delivery arrangements
                   for intercity relocations, including storage enquiries if your new property
                   won&apos;t be ready when you leave your current one.</p>
@@ -644,8 +644,7 @@ return (
       heading="How Our Moving Process Works in Al Ain"
       hideBadge
       description={
-        <>
-        </>
+        <p>From the first call to the final walkthrough, in the order it happens.</p>
       }
       steps={[
           {
@@ -772,13 +771,13 @@ return (
       <dl className="grid gap-x-4 gap-y-2 sm:grid-cols-[auto_1fr]">
         <div className="contents">
           <dt className="font-bold text-white">Call:</dt>
-          <dd><a href="tel:+971541889225" className="font-semibold text-primary underline decoration-2 underline-offset-4 hover:text-white">+971 54 188 9225</a></dd>
+          <dd><a href={BUSINESS.phoneHref} className="font-semibold text-primary underline decoration-2 underline-offset-4 hover:text-white">+971 54 188 9225</a></dd>
         </div>
       </dl>
       <dl className="grid gap-x-4 gap-y-2 sm:grid-cols-[auto_1fr]">
         <div className="contents">
           <dt className="font-bold text-white">WhatsApp:</dt>
-          <dd><a href="https://wa.me/971541889225" target="_blank" rel="noopener noreferrer" className="font-semibold text-primary underline decoration-2 underline-offset-4 hover:text-white">Get a Free Moving Quote<span className="sr-only"> (opens in a new tab)</span></a></dd>
+          <dd><a href={BUSINESS.whatsappHref} target="_blank" rel="noopener noreferrer" className="font-semibold text-primary underline decoration-2 underline-offset-4 hover:text-white">Get a Free Moving Quote<span className="sr-only"> (opens in a new tab)</span></a></dd>
         </div>
       </dl>
       <dl className="grid gap-x-4 gap-y-2 sm:grid-cols-[auto_1fr]">

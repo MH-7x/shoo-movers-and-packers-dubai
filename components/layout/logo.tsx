@@ -12,11 +12,17 @@ import { cn } from "@/lib/utils";
 export function Logo({
   variant = "default",
   className,
-  priority = false,
+  eager = false,
 }: {
   variant?: "default" | "white";
   className?: string;
-  priority?: boolean;
+  /**
+   * Above-the-fold usage (the header, on every page): load it first.
+   *
+   * Next.js 16 deprecated `priority` on next/image in favour of
+   * `loading="eager"` + `fetchPriority="high"`, which is what this toggles.
+   */
+  eager?: boolean;
 }) {
   // Intrinsic sizes of the two SVG files (2064x615 and 2168x642).
   const white = variant === "white";
@@ -31,8 +37,8 @@ export function Logo({
         alt={`${siteConfig.name} – home`}
         width={white ? 2168 : 2064}
         height={white ? 642 : 615}
-        priority={priority}
-        loading={priority ? undefined : "lazy"}
+        loading={eager ? "eager" : "lazy"}
+        fetchPriority={eager ? "high" : undefined}
         sizes="(min-width: 1024px) 186px, 144px"
         className="h-auto w-full"
       />

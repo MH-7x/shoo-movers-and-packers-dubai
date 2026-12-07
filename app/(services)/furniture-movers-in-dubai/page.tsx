@@ -56,7 +56,7 @@ import { faqsForSchema } from "@/lib/faq-schema";
 import { servicePageSchema } from "@/lib/schema";
 
 const page = {
-  title: "Best Furniture Movers in Dubai | Safe & Affordable Moving",
+  title: "Furniture Movers in Dubai | Safe & Insured",
   description:
     "Hire trusted furniture movers in Dubai for single-item moves, packing, dismantling and reassembly. Insured moves, fixed prices and same-day service.",
   path: "/furniture-movers-in-dubai",
@@ -268,7 +268,7 @@ return (
             src="/furniture-movers-in-dubai-shoo-movers-and-packers.webp"
             alt="SHOO Movers and Packers furniture movers dismantling and wrapping a bed frame for a move in Dubai"
             width={800}
-            height={597}
+            height={600}
             loading="eager"
             fetchPriority="high"
             sizes="(min-width: 1024px) 580px, 100vw"
@@ -278,7 +278,7 @@ return (
       </div>
 
       <ul className="mx-auto mt-10 flex max-w-7xl flex-col gap-x-3 gap-y-2 border-t border-secondary/15 pt-6 font-semibold text-secondary sm:flex-row sm:flex-wrap sm:justify-center">
-        <li>1,500+ successful moves</li>
+        <li>1,11 successful moves</li>
         <li className="sm:before:mr-3 sm:before:content-['·']">
           4.9 stars from 500+ reviews
         </li>
@@ -850,41 +850,41 @@ return (
         {
           id: "quote-request",
           icon: processIcons[0],
-          title: "1. Request a Free Moving Quote",
+          title: "Request a Free Moving Quote",
           description:
             "Share your furniture list, addresses and preferred moving date.",
         },
         {
           id: "assessment",
           icon: processIcons[1],
-          title: "2. Furniture Assessment and Move Planning",
+          title: "Furniture Assessment and Move Planning",
           description:
             "We review access, protection and assembly needs, arrange an on-site survey where required and agree your fixed price.",
         },
         {
           id: "packing",
           icon: processIcons[2],
-          title: "3. Furniture Dismantling and Protective Packing",
+          title: "Furniture Dismantling and Protective Packing",
           description: "Our crew prepares the items for the agreed move.",
         },
         {
           id: "transport",
           icon: processIcons[3],
-          title: "4. Secure Loading and Transportation",
+          title: "Secure Loading and Transportation",
           description:
             "We collect your furniture and transport it to the destination in covered trucks.",
         },
         {
           id: "delivery",
           icon: processIcons[4],
-          title: "5. Furniture Delivery and Reassembly",
+          title: "Furniture Delivery and Reassembly",
           description:
             "We unload and reassemble applicable furniture at your new address.",
         },
         {
           id: "setup",
           icon: processIcons[5],
-          title: "6. Final Placement and Setup",
+          title: "Final Placement and Setup",
           description:
             "Tell our crew where each piece belongs so we can complete the agreed setup.",
         },
@@ -1014,7 +1014,7 @@ return (
           </h2>
           <p className="mt-5 leading-relaxed">
             Tell us what you need to move, where it is going and when you need
-            it delivered. We&apos;ll assess the requirements and provide a
+            it delivered. We&apos;ll assess the requirements and provide a{" "}
             <Link href="/contact-us" className="font-semibold text-primary underline decoration-2 underline-offset-4 hover:text-white">fixed quote</Link> for the agreed furniture moving service.
           </p>
           <p className="mt-8 text-lg font-bold text-white">

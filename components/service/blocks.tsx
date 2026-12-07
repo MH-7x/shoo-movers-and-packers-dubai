@@ -1,6 +1,7 @@
 /* Layout pieces for service pages. They hold no copy: every page writes its own
    text and passes it in. */
 import { Check, type LucideIcon } from "lucide-react";
+import { BUSINESS } from "@/lib/constants";
 import type { ReactNode } from "react";
 
 import { cn } from "@/lib/utils";
@@ -217,13 +218,13 @@ export function CtaBar({
 export function PhoneLink({ className }: { className?: string }) {
   return (
     <a
-      href="tel:+971541889225"
+      href={BUSINESS.phoneHref}
       className={cn(
         "font-bold whitespace-nowrap underline decoration-2 underline-offset-4",
         className,
       )}
     >
-      +971 54 188 9225
+      {BUSINESS.phoneDisplay}
     </a>
   );
 }

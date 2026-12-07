@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BUSINESS } from "@/lib/constants";
 import { BadgeCheck, Building2, Building, Castle, Headset, House, Sofa, Star, Truck, Warehouse } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { FaqAccordion } from "@/components/faq/faq-accordion";
@@ -26,7 +27,7 @@ import { locationPageSchema } from "@/lib/schema";
 const page = {
   title: "Movers in Sharjah | Licensed Movers and Packers",
   description:
-    "Need movers in Sharjah? SHOO Movers and Packers offers insured house, apartment, villa, furniture and office moves with free and fixed quotes. Call or WhatsApp today.",
+    "Movers in Sharjah for insured house, apartment, villa, furniture and office moves, with a free survey and a fixed quote. Call or WhatsApp today.",
   path: "/movers-in-sharjah",
   image: "/movers-in-sharjah-shoo-movers-and-packers.webp",
   imageAlt: "Movers in Sharjah: SHOO Movers and Packers crew and truck outside an apartment tower",
@@ -143,7 +144,7 @@ return (
             icon: <Truck />,
             text: (
               <>
-                1,500+ completed moves
+                1,11 completed moves
               </>
             ),
           },
@@ -175,7 +176,7 @@ return (
       actions={
         <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
           <Button action="link" href="#get-quote" size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Get a Free Moving Quote</Button>
-          <Button action="link" href="https://wa.me/971541889225" size="lg" variant="whatsapp" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">WhatsApp Us</Button>
+          <Button action="link" href={BUSINESS.whatsappHref} size="lg" variant="whatsapp" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">WhatsApp Us</Button>
         </div>
       }
       media={
@@ -232,7 +233,7 @@ return (
                   identification, and dismantled furniture is reassembled at your new home. Tell
                   us about any items that need extra care during your house shifting survey.</p>
                 <p className="flex flex-wrap gap-x-5 gap-y-2 leading-relaxed">
-                  Explore house moving
+                  <Link href="/house-movers-in-dubai" className="link font-semibold">Explore house moving</Link>
                 </p>
               </>
             ),
@@ -252,7 +253,7 @@ return (
                   the crew arrives. This is particularly useful when your building allows only a
                   limited moving window.</p>
                 <p className="flex flex-wrap gap-x-5 gap-y-2 leading-relaxed">
-                  Explore apartment moving
+                  <Link href="/apartment-movers-in-dubai" className="link font-semibold">Explore apartment moving</Link>
                 </p>
               </>
             ),
@@ -272,7 +273,7 @@ return (
                   belongings for delivery to their designated rooms rather than leaving
                   everything in one area.</p>
                 <p className="flex flex-wrap gap-x-5 gap-y-2 leading-relaxed">
-                  Explore villa moving
+                  <Link href="/villa-movers-in-dubai" className="link font-semibold">Explore villa moving</Link>
                 </p>
               </>
             ),
@@ -291,7 +292,7 @@ return (
                   in covered vehicles and reassembled at your destination. For furniture-only
                   moves, share the items and dimensions with us so we can assess the job.</p>
                 <p className="flex flex-wrap gap-x-5 gap-y-2 leading-relaxed">
-                  Explore furniture moving
+                  <Link href="/furniture-movers-in-dubai" className="link font-semibold">Explore furniture moving</Link>
                 </p>
               </>
             ),
@@ -310,7 +311,7 @@ return (
                   and label items for identification at the new premises. The aim is to reduce
                   downtime and make it easier for employees to return to work.</p>
                 <p className="flex flex-wrap gap-x-5 gap-y-2 leading-relaxed">
-                  Explore office moving
+                  <Link href="/office-movers-in-dubai" className="link font-semibold">Explore office moving</Link>
                 </p>
               </>
             ),
@@ -329,7 +330,7 @@ return (
                   of belongings and access at either property still determine the packing and
                   crew requirements. Contact us to discuss your move, including smaller loads.</p>
                 <p className="flex flex-wrap gap-x-5 gap-y-2 leading-relaxed">
-                  Explore local moving
+                  <Link href="/local-movers-in-dubai" className="link font-semibold">Explore local moving</Link>
                 </p>
               </>
             ),
@@ -349,7 +350,7 @@ return (
                   Tell us how long you need storage and whether delivery needs to be arranged
                   separately.</p>
                 <p className="flex flex-wrap gap-x-5 gap-y-2 leading-relaxed">
-                  Explore storage solutions
+                  <Link href="/furniture-storage-in-dubai" className="link font-semibold">Explore storage solutions</Link>
                 </p>
               </>
             ),
@@ -360,18 +361,19 @@ return (
       heading="How Much Do Movers and Packers in Sharjah Cost?"
       description={
         <>
-          <p className="leading-relaxed">As a budgeting guide, published Sharjah moving estimates range from around AED
-            700–1,300 for a studio apartment to AED 3,000–7,000 for a villa. The figures
-            below are indicative estimates from a published <a href="https://umove.ae/guides/cost-to-move-in-sharjah/" target="_blank" rel="noopener noreferrer" className="font-semibold text-primary underline decoration-2 underline-offset-4 hover:text-white">Sharjah moving cost guide<span className="sr-only"> (opens in a new tab)</span></a>, not SHOO Movers and Packers&apos; fixed tariffs or a verified market average.</p>
+          <p className="leading-relaxed">As a budgeting guide, our published market estimates range from around AED
+            600–1,100 for a studio apartment to AED 3,150–4,350 for a large villa. The figures
+            below are indicative estimates, not SHOO Movers and Packers&apos; fixed tariffs or a verified market average.</p>
         </>
       }
       table={{
           headers: ["Move type", "Indicative moving cost"],
           rows: [
-            { id: "studio-apartment", label: "Studio apartment", price: "AED 700–1,300" },
-            { id: "1-bedroom-apartment", label: "1-bedroom apartment", price: "AED 1,000–2,200" },
-            { id: "2-bedroom-apartment", label: "2-bedroom apartment", price: "AED 1,800–3,500" },
-            { id: "villa", label: "Villa", price: "AED 3,000–7,000" },
+            { id: "studio-apartment", label: "Studio apartment", price: "AED 600–1,100" },
+            { id: "1-bedroom-apartment", label: "1-bedroom apartment", price: "AED 950–2,000" },
+            { id: "2-bedroom-apartment", label: "2-bedroom apartment", price: "AED 1,350–2,700" },
+            { id: "3-bedroom-villa", label: "3-bedroom villa", price: "AED 2,350–3,250" },
+            { id: "5-bedroom-villa", label: "5-bedroom villa", price: "AED 3,150–4,350" },
           ],
         }}
       note={
@@ -604,8 +606,7 @@ return (
       heading="How Our Sharjah Moving Process Works"
       hideBadge
       description={
-        <>
-        </>
+        <p>From the first call to the final walkthrough, in the order it happens.</p>
       }
       steps={[
           {
@@ -766,8 +767,8 @@ return (
         move. We&apos;ll discuss your belongings, packing requirements and property
         access, arrange a free survey and provide a fixed quote for the agreed work.</p>
       <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap pt-2">
-        <Button action="link" href="tel:+971541889225" size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Call +971 54 188 9225</Button>
-        <Button action="link" href="https://wa.me/971541889225" size="lg" variant="whatsapp" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Get a Quote on WhatsApp</Button>
+        <Button action="link" href={BUSINESS.phoneHref} size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Call +971 54 188 9225</Button>
+        <Button action="link" href={BUSINESS.whatsappHref} size="lg" variant="whatsapp" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Get a Quote on WhatsApp</Button>
       </div>
       <p className="leading-relaxed">24/7 customer support · Licensed and insured · Fixed quotations</p>
     </FinalCta>

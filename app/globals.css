@@ -221,7 +221,10 @@ html {
 
 /* Reviews slider: pure-CSS autoplay carousel (see components/ReviewsSection.tsx).
    --review-step is one card width as a % of the track (1 / 2 / 3 cards visible).
-   Each of the 11 reviews holds ~2.5s, then slides one card. */
+   Each of the 11 reviews holds ~2.8s, then slides one card.
+   INVARIANT: the step count below must equal reviewCount in lib/reviews.ts,
+   and the final keyframe must land on -N (the first duplicate) so the loop
+   is seamless. */
 .reviews-track {
   --review-step: 100%;
   animation: reviews-slide 30.8s infinite;
@@ -286,7 +289,7 @@ html {
     transform: translateX(calc(var(--review-step) * -9));
   }
   90.909%,
-  98.7% {
+  98.700% {
     transform: translateX(calc(var(--review-step) * -10));
   }
   100% {

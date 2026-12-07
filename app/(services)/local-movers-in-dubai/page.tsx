@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BUSINESS } from "@/lib/constants";
 import {
   BadgeCheck,
   Building,
@@ -42,7 +43,7 @@ import { servicePageSchema } from "@/lib/schema";
 const page = {
   title: "Local Movers in Dubai | SHOO Movers and Packers",
   description:
-    "Local movers in Dubai for small, partial and same-day moves. SHOO Movers and Packers offers pickup trucks with labour, insured transport and free surveys. Get a fixed quote.",
+    "Local movers in Dubai for small, partial and same-day moves. Pickup trucks with labour, insured transport, free surveys and a fixed quote.",
   path: "/local-movers-in-dubai",
   image: "/local-movers-in-dubai-shoo-movers-and-packers.webp",
   imageAlt: "Local movers from SHOO Movers and Packers unloading a small move from a covered truck in Dubai",
@@ -444,7 +445,7 @@ return (
 function PhoneLink() {
 return (
   <a
-    href="tel:+971541889225"
+    href={BUSINESS.phoneHref}
     className="font-bold whitespace-nowrap underline decoration-2 underline-offset-4"
   >
     +971 54 188 9225
@@ -511,7 +512,7 @@ return (
             src="/local-movers-in-dubai-shoo-movers-and-packers.webp"
             alt="Local movers from SHOO Movers and Packers unloading a small move from a covered truck in Dubai"
             width={600}
-            height={448}
+            height={450}
             loading="eager"
             fetchPriority="high"
             sizes="(min-width: 1024px) 580px, 100vw"
@@ -540,7 +541,7 @@ return (
     <QuoteV2
       heading="Get a Free Local Moving Quote"
       description="
-            We've completed 1,500+ moves and hold a 4.9★ rating based on
+            We've completed 1,11 moves and hold a 4.9★ rating based on
             500+ reviews. Get a free moving survey with a fixed, all-inclusive
             quote for your local moving in dubai.
           "
@@ -821,42 +822,42 @@ return (
         {
           id: "step-1",
           icon: processIcons[0],
-          title: "Step 1 — Share Your Moving Details",
+          title: "Share Your Moving Details",
           description:
             "Tell us your collection and delivery addresses, preferred date, approximate inventory and any items needing special handling. Photos can be helpful for smaller or partial moves.",
         },
         {
           id: "step-2",
           icon: processIcons[1],
-          title: "Step 2 — Get a Free Survey and Fixed Quote",
+          title: "Get a Free Survey and Fixed Quote",
           description:
             "SHOO Movers and Packers offers a free moving survey for every type of Dubai move, including small jobs. We assess your inventory, packing needs, vehicle requirements and access conditions, then provide a fixed, all-inclusive quotation for the agreed scope.",
         },
         {
           id: "step-3",
           icon: processIcons[2],
-          title: "Step 3 — Pack and Prepare",
+          title: "Pack and Prepare",
           description:
             "On moving day, the team carries out the agreed packing and furniture preparation. Suitable items are wrapped or dismantled as needed.",
         },
         {
           id: "step-4",
           icon: processIcons[3],
-          title: "Step 4 — Load and Move",
+          title: "Load and Move",
           description:
             "Our movers load the vehicle and transport your belongings to the new address, working around confirmed access arrangements.",
         },
         {
           id: "step-5",
           icon: processIcons[4],
-          title: "Step 5 — Unload and Reassemble",
+          title: "Unload and Reassemble",
           description:
             "Belongings are unloaded and placed in the agreed areas. Furniture dismantled as part of the move is reassembled.",
         },
         {
           id: "step-6",
           icon: processIcons[5],
-          title: "Step 6 — Complete Any Requested Unpacking",
+          title: "Complete Any Requested Unpacking",
           description:
             "If unpacking is part of your booking, the crew helps open boxes, arrange items and remove packing materials as agreed.",
         },
@@ -1048,12 +1049,12 @@ return (
           </p>
         </Card>
         <Card
-          heading="1,500+ Moves and a 4.9★ Customer Rating"
+          heading="1,11 Moves and a 4.9★ Customer Rating"
           icon={Star}
           className="bg-white"
         >
           <p>
-            Since 2020, SHOO Movers and Packers has completed <Link href="/about-us" className="link">1,500+ successful moves</Link> and earned
+            Since 2020, SHOO Movers and Packers has completed <Link href="/about-us" className="link">1,11 successful moves</Link> and earned
             a reported 4.9★ rating based on 500+ customer reviews. That track
             record covers moving requirements of different sizes across Dubai.
           </p>
@@ -1224,7 +1225,7 @@ return (
 
     <ReviewSection
       heading="Customer Reviews and Track Record"
-      description="Since 2020, SHOO Movers and Packers has completed 1,500+ successful moves and earned a reported 4.9★ rating based on 500+ customer reviews."
+      description="Since 2020, SHOO Movers and Packers has completed 1,11 successful moves and earned a reported 4.9★ rating based on 500+ customer reviews."
     />
 
     <FaqAccordion

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BUSINESS } from "@/lib/constants";
 import { BadgeCheck, Building2, Building, Castle, House, Star, Truck, Warehouse } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { FaqAccordion } from "@/components/faq/faq-accordion";
@@ -144,7 +145,7 @@ return (
             icon: <Truck />,
             text: (
               <>
-                1,500+ successful moves across our service areas
+                1,11 successful moves across our service areas
               </>
             ),
           },
@@ -176,7 +177,7 @@ return (
       actions={
         <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
           <Button action="link" href="#quote" size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Get a Free Moving Quote</Button>
-          <Button action="link" href="tel:+971541889225" size="lg" variant="dark" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Call or WhatsApp: +971 54 188 9225</Button>
+          <Button action="link" href={BUSINESS.phoneHref} size="lg" variant="dark" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Call or WhatsApp: +971 54 188 9225</Button>
         </div>
       }
       media={
@@ -237,7 +238,7 @@ return (
                   moving companies in Ajman, ask whether furniture reassembly and packing are
                   included in the price, not just transport.</p>
                 <p className="flex flex-wrap gap-x-5 gap-y-2 leading-relaxed">
-                  Explore our house moving services
+                  <Link href="/house-movers-in-dubai" className="link font-semibold">Explore our house moving services</Link>
                 </p>
               </>
             ),
@@ -256,7 +257,7 @@ return (
                   space may affect the arrangements. We consider furniture dimensions, access
                   and applicable lift bookings when planning your apartment move.</p>
                 <p className="flex flex-wrap gap-x-5 gap-y-2 leading-relaxed">
-                  Explore our apartment moving services
+                  <Link href="/apartment-movers-in-dubai" className="link font-semibold">Explore our apartment moving services</Link>
                 </p>
               </>
             ),
@@ -276,7 +277,7 @@ return (
                   handle upscale furniture and antiques, taking their individual protection
                   requirements into account.</p>
                 <p className="flex flex-wrap gap-x-5 gap-y-2 leading-relaxed">
-                  Explore our villa moving services
+                  <Link href="/villa-movers-in-dubai" className="link font-semibold">Explore our villa moving services</Link>
                 </p>
               </>
             ),
@@ -296,7 +297,7 @@ return (
                   in Ajman, including Ajman Free Zone, share the building&apos;s access rules
                   when requesting your quote.</p>
                 <p className="flex flex-wrap gap-x-5 gap-y-2 leading-relaxed">
-                  Explore our office moving services
+                  <Link href="/office-movers-in-dubai" className="link font-semibold">Explore our office moving services</Link>
                 </p>
               </>
             ),
@@ -315,7 +316,7 @@ return (
                   smaller or partial move, tell us which belongings you need transported so we
                   can discuss suitable arrangements.</p>
                 <p className="flex flex-wrap gap-x-5 gap-y-2 leading-relaxed">
-                  Explore our local moving services
+                  <Link href="/local-movers-in-dubai" className="link font-semibold">Explore our local moving services</Link>
                 </p>
               </>
             ),
@@ -329,12 +330,12 @@ return (
             ),
             description: (
               <>
-                <p className="leading-relaxed">If your tenancy ends before the next property is ready, you can arrange
+                <p className="leading-relaxed">If your tenancy ends before the next property is ready, you can arrange{" "}
                   <Link href="/furniture-storage-in-dubai" className="link">short-term storage</Link> rather than move everything twice yourself. We also offer
                   long-term storage and climate-controlled options for suitable heat-sensitive
                   belongings. Discuss the dates and items you need stored during your survey.</p>
                 <p className="flex flex-wrap gap-x-5 gap-y-2 leading-relaxed">
-                  Explore our storage solutions
+                  <Link href="/furniture-storage-in-dubai" className="link font-semibold">Explore our storage solutions</Link>
                 </p>
               </>
             ),
@@ -347,7 +348,7 @@ return (
       tone="neutral"
       intro={
         <>
-          <p className="leading-relaxed">Moving furniture is a separate job from packing an entire household. Our
+          <p className="leading-relaxed">Moving furniture is a separate job from packing an entire household. Our{" "}
             <Link href="/furniture-movers-in-dubai" className="link">furniture movers</Link> in Ajman handle beds, wardrobes, sofas, dining tables, office
             furniture and antiques. We consider each item&apos;s construction, dimensions
             and the available space at both properties before deciding how it should be
@@ -514,7 +515,7 @@ return (
         </>
       }
       table={{
-          headers: ["Move type", "Estimated Dubai price\\*"],
+          headers: ["Move type", "Estimated Dubai price"],
           rows: [
             { id: "studio-apartment", label: "Studio apartment", price: "AED 600–1,100" },
             { id: "1-bedroom-apartment", label: "1-bedroom apartment", price: "AED 950–2,000" },
@@ -570,44 +571,54 @@ return (
       heading="Why Choose SHOO Movers and Packers in Ajman?"
       tone="neutral"
       intro={
-        <>
-          <p className="leading-relaxed">The best movers in Ajman for your particular relocation should be able to
-            explain their price, insurance and handling arrangements before you commit.
-            Here is what you can expect when you book with SHOO Movers and Packers.</p>
-          <p className="leading-relaxed">
-            <span className="block"><strong className="font-bold text-secondary">Licensed moving company</strong></span>
-            <span className="block">We are a licensed company based in Dubai, serving Ajman and other UAE
-              destinations.</span>
-          </p>
-          <p className="leading-relaxed">
-            <span className="block"><strong className="font-bold text-secondary">Cargo and transit insurance</strong></span>
-            <span className="block">All moves include cargo and transit insurance. Ask our team about applicable
-              coverage, limits and exclusions if you have valuable or delicate belongings.</span>
-          </p>
-          <p className="leading-relaxed">
-            <span className="block"><strong className="font-bold text-secondary">Experience since 2020</strong></span>
-            <span className="block">Our team has completed more than 1,500 moves across the company&apos;s service
-              areas, including residential, furniture and commercial relocations.</span>
-          </p>
-          <p className="leading-relaxed">
-            <span className="block"><strong className="font-bold text-secondary">Fixed pricing</strong></span>
-            <span className="block">Your quotation is based on the agreed inventory, access and services, rather
-              than an unspecified starting price.</span>
-          </p>
-          <p className="leading-relaxed">
-            <span className="block"><strong className="font-bold text-secondary">Proactive access coordination</strong></span>
-            <span className="block">We help arrange applicable building permissions, lift bookings and loading
-              access in advance, reducing avoidable delays.</span>
-          </p>
-          <p className="leading-relaxed">
-            <span className="block"><strong className="font-bold text-secondary">24/7 customer support</strong></span>
-            <span className="block">You can contact our support team around the clock for enquiries and moving
-              updates. Our moving schedules depend on confirmed arrangements.</span>
-          </p>
-        </>
+        <p className="leading-relaxed">The best movers in Ajman for your particular relocation should be able to
+          explain their price, insurance and handling arrangements before you commit.
+          Here is what you can expect when you book with SHOO Movers and Packers.</p>
       }
       items={[
-        ]}
+        {
+          title: "Licensed moving company",
+          children: (
+            <p>We are a licensed company based in Dubai, serving Ajman and other UAE
+              destinations.</p>
+          ),
+        },
+        {
+          title: "Cargo and transit insurance",
+          children: (
+            <p>All moves include cargo and transit insurance. Ask our team about applicable
+              coverage, limits and exclusions if you have valuable or delicate belongings.</p>
+          ),
+        },
+        {
+          title: "Experience since 2020",
+          children: (
+            <p>Our team has completed more than 1,500 moves across the company&apos;s service
+              areas, including residential, furniture and commercial relocations.</p>
+          ),
+        },
+        {
+          title: "Fixed pricing",
+          children: (
+            <p>Your quotation is based on the agreed inventory, access and services, rather
+              than an unspecified starting price.</p>
+          ),
+        },
+        {
+          title: "Proactive access coordination",
+          children: (
+            <p>We help arrange applicable building permissions, lift bookings and loading
+              access in advance, reducing avoidable delays.</p>
+          ),
+        },
+        {
+          title: "24/7 customer support",
+          children: (
+            <p>You can contact our support team around the clock for enquiries and moving
+              updates. Our moving schedules depend on confirmed arrangements.</p>
+          ),
+        },
+      ]}
     />
     <ProcessRoute
       heading="How Our Moving Process in Ajman Works"
@@ -774,7 +785,7 @@ return (
         relocate. We&apos;ll assess your requirements and provide a fixed quotation
         for the agreed move.</p>
       <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap pt-2">
-        <Button action="link" href="tel:+971541889225" size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Call or WhatsApp: +971 54 188 9225</Button>
+        <Button action="link" href={BUSINESS.phoneHref} size="lg" className="max-sm:h-auto max-sm:min-h-12 max-sm:py-2 max-sm:whitespace-normal">Call or WhatsApp: +971 54 188 9225</Button>
       </div>
     </FinalCta>
   </>
