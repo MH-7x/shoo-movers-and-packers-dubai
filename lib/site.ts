@@ -10,6 +10,7 @@ export const siteConfig = {
   email: "shoomoversandpackers@gmail.com",
   serviceArea: "Serve Dubai and Overall UAE",
   copyrightYear: 2026,
+  gtmId: "GTM-5CWSDQG2",
   /**
    * Public site URL, e.g. https://www.example.com (no trailing slash).
    * Set SITE_URL in .env / your host. Used for metadataBase,
