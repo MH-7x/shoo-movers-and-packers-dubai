@@ -7,7 +7,14 @@
  * function instead of the object and `state.values` arrives undefined.
  */
 
-export type QuoteField = "name" | "phone" | "movingType" | "date" | "details";
+export type QuoteField =
+  | "name"
+  | "phone"
+  | "moveFrom"
+  | "moveTo"
+  | "movingType"
+  | "date"
+  | "details";
 
 export type QuoteState = {
   status: "idle" | "success" | "error";

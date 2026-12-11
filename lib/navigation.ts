@@ -20,6 +20,7 @@ export const footerServices: NavItem[] = [
   { label: "Furniture Movers", href: "/furniture-movers-in-dubai" },
   { label: "Furniture Storage", href: "/furniture-storage-in-dubai" },
   { label: "Office Movers", href: "/office-movers-in-dubai" },
+  { label: "Affordable Movers", href: "/affordable-movers-in-dubai" },
 ];
 
 export const footerLocations: NavItem[] = [

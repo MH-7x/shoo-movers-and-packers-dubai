@@ -72,12 +72,15 @@ export function QuoteForm({
   buttonVariant = "dark",
   underline = false,
   buttonLabel = "Get A Quote",
+  detailed = false,
 }: {
   className?: string;
   buttonVariant?: ButtonVariant;
   buttonLabel?: string;
   /** Minimal underlined fields instead of boxed ones. */
   underline?: boolean;
+  /** Adds "Moving from" and "Moving to", and asks for home size instead of moving type. */
+  detailed?: boolean;
 }) {
   const fieldClasses = `${base} ${underline ? underlined : boxed}`;
   const id = useId();
@@ -139,7 +142,7 @@ export function QuoteForm({
           htmlFor={`${id}-phone`}
           className="mb-1.5 block text-sm font-semibold text-secondary"
         >
-          Phone No
+          {detailed ? "Phone or WhatsApp" : "Phone No"}
           <RequiredMark />
         </label>
         <input
@@ -157,12 +160,39 @@ export function QuoteForm({
         <FieldError id={`${id}-phone-error`} message={errors.phone} />
       </div>
 
+      {detailed &&
+        (
+          [
+            ["moveFrom", "Moving from"],
+            ["moveTo", "Moving to"],
+          ] as const
+        ).map(([name, label]) => (
+          <div key={name}>
+            <label
+              htmlFor={`${id}-${name}`}
+              className="mb-1.5 block text-sm font-semibold text-secondary"
+            >
+              {label}
+            </label>
+            <input
+              id={`${id}-${name}`}
+              name={name}
+              type="text"
+              placeholder="Area or building"
+              defaultValue={values[name] ?? ""}
+              className={fieldClasses}
+              {...field(name)}
+            />
+            <FieldError id={`${id}-${name}-error`} message={errors[name]} />
+          </div>
+        ))}
+
       <div>
         <label
           htmlFor={`${id}-type`}
           className="mb-1.5 block text-sm font-semibold text-secondary"
         >
-          Moving Type
+          {detailed ? "Home size" : "Moving Type"}
           <RequiredMark />
         </label>
         <select
@@ -174,15 +204,29 @@ export function QuoteForm({
           {...field("movingType")}
         >
           <option value="" disabled>
-            Select moving type
+            {detailed ? "Select home size" : "Select moving type"}
           </option>
-          <option value="home">House Moving</option>
-          <option value="villa">Villa Moving</option>
-          <option value="apartment">Apartment Moving</option>
-          <option value="office">Office Moving</option>
-          <option value="furniture">Furniture Only</option>
-          <option value="moving_storage">Moving &amp; Storage</option>
-          <option value="other">Other</option>
+          {detailed ? (
+            <>
+              <option value="studio">Studio</option>
+              <option value="1br">1BR</option>
+              <option value="2br">2BR</option>
+              <option value="3br">3BR</option>
+              <option value="villa">Villa</option>
+              <option value="few_items">Few items</option>
+              <option value="office">Office</option>
+            </>
+          ) : (
+            <>
+              <option value="home">House Moving</option>
+              <option value="villa">Villa Moving</option>
+              <option value="apartment">Apartment Moving</option>
+              <option value="office">Office Moving</option>
+              <option value="furniture">Furniture Only</option>
+              <option value="moving_storage">Moving &amp; Storage</option>
+              <option value="other">Other</option>
+            </>
+          )}
         </select>
         <FieldError id={`${id}-movingType-error`} message={errors.movingType} />
       </div>
@@ -211,13 +255,17 @@ export function QuoteForm({
           htmlFor={`${id}-details`}
           className="mb-1.5 block text-sm font-semibold text-secondary"
         >
-          Moving Details
+          {detailed ? "Notes" : "Moving Details"}
         </label>
         <textarea
           id={`${id}-details`}
           name="details"
           rows={3}
-          placeholder="Moving from, moving to and what needs to be moved"
+          placeholder={
+            detailed
+              ? "Anything else we should know"
+              : "Moving from, moving to and what needs to be moved"
+          }
           defaultValue={values.details ?? ""}
           className={`${fieldClasses} resize-y`}
           {...field("details")}

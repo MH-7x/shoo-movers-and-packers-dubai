@@ -15,6 +15,12 @@ const MOVING_TYPES: Record<string, string> = {
   furniture: "Furniture Only",
   moving_storage: "Moving & Storage",
   other: "Other",
+  // "Home size" options of the detailed form.
+  studio: "Studio",
+  "1br": "1BR",
+  "2br": "2BR",
+  "3br": "3BR",
+  few_items: "Few items",
 };
 
 /** UAE number, tolerant of spaces, dashes, a +971 prefix or a leading 0. */
@@ -93,6 +99,9 @@ type QuoteValues = {
   movingType: string;
   date: string;
   details: string;
+  /** Only sent by the detailed form. */
+  moveFrom: string;
+  moveTo: string;
 };
 
 /**
@@ -165,6 +174,8 @@ function buildQuoteEmailHtml(values: QuoteValues, phone: string): string {
                     "WhatsApp",
                     `<a href="https://wa.me/${phone.replace("+", "")}" style="color:#075e54;font-weight:bold;text-decoration:underline;">Message on WhatsApp</a>`,
                   )}
+                  ${values.moveFrom ? detailRow("Moving from", escapeHtml(values.moveFrom)) : ""}
+                  ${values.moveTo ? detailRow("Moving to", escapeHtml(values.moveTo)) : ""}
                   ${detailRow("Moving type", movingType)}
                   ${detailRow("Moving date", movingDate, true)}
                 </table>
@@ -219,6 +230,8 @@ function buildQuoteEmailText(values: QuoteValues, phone: string): string {
     "",
     `Name:        ${values.name}`,
     `Phone:       ${phone}`,
+    ...(values.moveFrom ? [`Moving from: ${values.moveFrom}`] : []),
+    ...(values.moveTo ? [`Moving to:   ${values.moveTo}`] : []),
     `Moving type: ${MOVING_TYPES[values.movingType] ?? values.movingType}`,
     `Moving date: ${formatMovingDate(values.date)}`,
     "",
@@ -243,6 +256,8 @@ export async function submitQuote(
     movingType: get("movingType"),
     date: get("date"),
     details: get("details"),
+    moveFrom: get("moveFrom"),
+    moveTo: get("moveTo"),
   };
 
   // Honeypot. A real user never sees this field, so anything in it is a bot.
@@ -270,7 +285,15 @@ export async function submitQuote(
   }
 
   if (!MOVING_TYPES[values.movingType]) {
-    errors.movingType = "Please choose the type of move.";
+    errors.movingType = formData.has("moveFrom")
+      ? "Please choose your home size."
+      : "Please choose the type of move.";
+  }
+
+  for (const key of ["moveFrom", "moveTo"] as const) {
+    if (values[key].length > 200) {
+      errors[key] = "Please shorten this to 200 characters or fewer.";
+    }
   }
 
   if (values.date && values.date < todayInDubai()) {

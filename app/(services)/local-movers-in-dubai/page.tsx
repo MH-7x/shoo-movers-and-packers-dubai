@@ -1026,7 +1026,7 @@ return (
       heading="Why Choose SHOO Movers and Packers for Local Moving?"
       intro={
         <p>
-          When comparing local moving companies in Dubai, price matters, but
+          When comparing local moving companies in Dubai, <Link href="/affordable-movers-in-dubai" className="link">price matters</Link>, but
           so do the people handling your belongings, the clarity of the quote
           and the arrangements made before moving day. As expert and best
           local movers in Dubai, SHOO Movers and Packers combine local moving

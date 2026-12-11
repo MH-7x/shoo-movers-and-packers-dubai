@@ -706,7 +706,7 @@ return (
           <p>
             Transparent pricing means you can compare the full scope, not just
             the initial figure. Our free survey and fixed quotation help you
-            budget for the agreed services before booking.
+            <Link href="/affordable-movers-in-dubai" className="link">budget for the agreed services</Link> before booking.
           </p>
         </IconRow>
         <IconRow

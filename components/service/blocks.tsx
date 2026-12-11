@@ -270,3 +270,52 @@ export function PriceRow({ label, price }: { label: string; price: string }) {
     </tr>
   );
 }
+
+/** Multi-column data table. The first cell of each row is its row header. */
+export function DataTable({
+  labelledBy,
+  headers,
+  rows,
+}: {
+  /** Id of the heading that names the table. */
+  labelledBy: string;
+  headers: readonly string[];
+  rows: readonly (readonly string[])[];
+}) {
+  return (
+    <div className="overflow-x-auto rounded-card bg-white px-4 py-3 text-body ring-1 ring-secondary/10 sm:px-8 sm:py-5">
+      <table
+        aria-labelledby={labelledBy}
+        className="w-full text-left text-sm sm:text-base"
+      >
+        <thead>
+          <tr>
+            {headers.map((header) => (
+              <th
+                key={header}
+                scope="col"
+                className="py-3 pr-3 align-bottom font-bold text-secondary last:pr-0"
+              >
+                {header}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map(([label, ...cells]) => (
+            <tr key={label} className="border-t border-secondary/15 align-top">
+              <th scope="row" className="py-4 pr-3 font-semibold text-secondary">
+                {label}
+              </th>
+              {cells.map((cell, i) => (
+                <td key={i} className="py-4 pr-3 leading-relaxed last:pr-0">
+                  {cell}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}

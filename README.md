@@ -39,164 +39,16 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 website
 ├─ AGENTS.md
 ├─ app
-│  ├─ (services)
-│  │  ├─ apartment-movers-in-dubai
-│  │  │  └─ page.tsx
-│  │  ├─ furniture-movers-in-dubai
-│  │  │  └─ page.tsx
-│  │  ├─ furniture-storage-in-dubai
-│  │  │  └─ page.tsx
-│  │  ├─ house-movers-in-dubai
-│  │  │  └─ page.tsx
-│  │  ├─ local-movers-in-dubai
-│  │  │  └─ page.tsx
-│  │  ├─ office-movers-in-dubai
-│  │  │  └─ page.tsx
-│  │  └─ villa-movers-in-dubai
-│  │     └─ page.tsx
-│  ├─ favicon.ico
-│  ├─ globals.css
-│  ├─ layout.tsx
-│  ├─ page.tsx
-│  └─ template.tsx
-├─ components
-│  ├─ blog
-│  │  ├─ blog-cards.tsx
-│  │  ├─ blog-parts.tsx
-│  │  └─ types.ts
-│  ├─ contact
-│  │  ├─ contact-illustration.tsx
-│  │  ├─ contact-section.tsx
-│  │  └─ types.ts
-│  ├─ content-section
-│  │  ├─ content-grid.tsx
-│  │  └─ types.ts
-│  ├─ faq
-│  │  ├─ faq-accordion.tsx
-│  │  └─ types.ts
-│  ├─ GoogleReviewCard.tsx
-│  ├─ icons
-│  │  └─ social.tsx
-│  ├─ image-text
-│  │  ├─ image-text-overlap.tsx
-│  │  └─ types.ts
-│  ├─ included
-│  │  ├─ included-content.tsx
-│  │  ├─ included-icons.tsx
-│  │  └─ included-illustrated.tsx
-│  ├─ layout
-│  │  ├─ desktop-nav.tsx
-│  │  ├─ footer.tsx
-│  │  ├─ header.tsx
-│  │  ├─ logo.tsx
-│  │  ├─ mobile-menu.tsx
-│  │  ├─ nav-link.tsx
-│  │  └─ social-links.tsx
-│  ├─ pricing
-│  │  ├─ pricing-list.tsx
-│  │  └─ types.ts
-│  ├─ process
-│  │  ├─ process-icons.tsx
-│  │  ├─ process-route.tsx
-│  │  └─ types.ts
-│  ├─ quote
-│  │  ├─ quote-form.tsx
-│  │  └─ quote-v2.tsx
-│  ├─ ReviewsSection.tsx
-│  ├─ service
-│  │  └─ blocks.tsx
-│  ├─ services
-│  │  ├─ service-card.tsx
-│  │  └─ services-section.tsx
-│  ├─ trust
-│  │  ├─ trust-bar-marquee.tsx
-│  │  └─ trust-items.tsx
-│  ├─ ui
-│  │  ├─ button.tsx
-│  │  └─ media-box.tsx
-│  └─ why-choose-us
-│     ├─ types.ts
-│     └─ why-split.tsx
-├─ content
-│  ├─ about-us.md
-│  ├─ al-ain-final-page.md
-│  ├─ contact-us.md
-│  ├─ Fujairah-final-content.md
-│  ├─ movers-in-ajman-final-content.md
-│  ├─ privacy-policy.md
-│  ├─ SHOO-Abu-Dhabi-Final-Page-Content.md
-│  ├─ SHOO-Ras-Al-Khaimah-Final-Content.md
-│  └─ SHOO-Sharjah-Page-Annotated.md
-├─ eslint.config.mjs
-├─ lib
-│  ├─ blog.ts
-│  ├─ furniture-movers-in-dubai-final.md
-│  ├─ furniture_storage_in_dubai_final_content.md
-│  ├─ local-movers-in-dubai-final.md
-│  ├─ navigation.ts
-│  ├─ shoo-apartment-movers-dubai-final-content.md
-│  ├─ SHOO-House-Movers-Dubai-Final.md
-│  ├─ SHOO-Office-Movers-Dubai-FINAL copy.md
-│  ├─ SHOO-Office-Movers-Dubai-FINAL.md
-│  ├─ site.ts
-│  ├─ utils.ts
-│  └─ villa-movers-in-dubai-FINAL.md
-├─ next.config.ts
-├─ package.json
-├─ pnpm-lock.yaml
-├─ pnpm-workspace.yaml
-├─ public
-│  ├─ ava
-│  │  ├─ 11.jpg
-│  │  ├─ 19.jpg
-│  │  ├─ 22.jpg
-│  │  ├─ 29.jpg
-│  │  ├─ 32.jpg
-│  │  ├─ 44.jpg
-│  │  ├─ 54.jpg
-│  │  ├─ 68.jpg
-│  │  ├─ 86.jpg
-│  │  └─ 90.jpg
-│  ├─ design
-│  │  ├─ colors.png
-│  │  ├─ header & footer.png
-│  │  └─ typography.png
-│  ├─ file.svg
-│  ├─ fonts
-│  │  ├─ GoogleSansFlex-Black.woff2
-│  │  ├─ GoogleSansFlex-Bold.woff2
-│  │  ├─ GoogleSansFlex-Regular.woff2
-│  │  └─ GoogleSansFlex-SemiBold.woff2
-│  ├─ globe.svg
-│  ├─ google-icon.svg
-│  ├─ hero
-│  │  ├─ hero-1.jpg
-│  │  ├─ hero-2.jpg
-│  │  ├─ hero-3.jpg
-│  │  └─ hero-4.jpg
-│  ├─ movers-and-packers-background.svg
-│  ├─ movers-in-dubai-shoo-movers-and-packers.jpg
-│  ├─ next.svg
-│  ├─ shoo-movers-and-packers-in-dubai-truck.jpg
-│  ├─ shoo-movers-and-packers-logo-white.svg
-│  ├─ shoo-movers-and-packers-logo.svg
-│  ├─ shoo-movers-truck.webp
-│  ├─ vercel.svg
-│  └─ window.svg
-├─ README.md
-└─ tsconfig.json
-
-```
-```
-website
-├─ AGENTS.md
-├─ app
 │  ├─ (company)
 │  │  ├─ about-us
 │  │  │  └─ page.tsx
 │  │  ├─ contact-us
 │  │  │  └─ page.tsx
-│  │  └─ privacy-policy
+│  │  ├─ faqs
+│  │  │  └─ page.tsx
+│  │  ├─ privacy-policy
+│  │  │  └─ page.tsx
+│  │  └─ terms-and-conditions
 │  │     └─ page.tsx
 │  ├─ (locations)
 │  │  ├─ movers-and-packers-in-abu-dhabi
@@ -209,7 +61,9 @@ website
 │  │  │  └─ page.tsx
 │  │  ├─ movers-in-ras-al-khaimah
 │  │  │  └─ page.tsx
-│  │  └─ movers-in-sharjah
+│  │  ├─ movers-in-sharjah
+│  │  │  └─ page.tsx
+│  │  └─ movers-in-umm-al-quwain
 │  │     └─ page.tsx
 │  ├─ (services)
 │  │  ├─ apartment-movers-in-dubai
@@ -226,10 +80,18 @@ website
 │  │  │  └─ page.tsx
 │  │  └─ villa-movers-in-dubai
 │  │     └─ page.tsx
+│  ├─ blog
+│  │  ├─ page.tsx
+│  │  └─ [slug]
+│  │     └─ page.tsx
+│  ├─ error.tsx
 │  ├─ favicon.ico
 │  ├─ globals.css
 │  ├─ layout.tsx
+│  ├─ not-found.tsx
 │  ├─ page.tsx
+│  ├─ robots.ts
+│  ├─ sitemap.ts
 │  └─ template.tsx
 ├─ components
 │  ├─ blog
@@ -288,38 +150,28 @@ website
 │  ├─ ui
 │  │  ├─ button.tsx
 │  │  ├─ image-placeholder.tsx
+│  │  ├─ json-ld.tsx
 │  │  └─ media-box.tsx
 │  └─ why-choose-us
 │     ├─ types.ts
 │     └─ why-split.tsx
-├─ content
-│  ├─ about-us.md
-│  ├─ al-ain-final-page.md
-│  ├─ contact-us.md
-│  ├─ Fujairah-final-content.md
-│  ├─ movers-in-ajman-final-content.md
-│  ├─ privacy-policy.md
-│  ├─ SHOO-Abu-Dhabi-Final-Page-Content.md
-│  ├─ SHOO-Ras-Al-Khaimah-Final-Content.md
-│  └─ SHOO-Sharjah-Page-Annotated.md
 ├─ eslint.config.mjs
 ├─ image-manifest.csv
 ├─ image-manifest.md
 ├─ internal-linking-plan.md
 ├─ lib
+│  ├─ blog-posts.tsx
 │  ├─ blog.ts
-│  ├─ furniture-movers-in-dubai-final.md
-│  ├─ furniture_storage_in_dubai_final_content.md
-│  ├─ local-movers-in-dubai-final.md
+│  ├─ constants.ts
+│  ├─ faq-schema.ts
 │  ├─ metadata.ts
 │  ├─ navigation.ts
-│  ├─ shoo-apartment-movers-dubai-final-content.md
-│  ├─ SHOO-House-Movers-Dubai-Final.md
-│  ├─ SHOO-Office-Movers-Dubai-FINAL copy.md
-│  ├─ SHOO-Office-Movers-Dubai-FINAL.md
+│  ├─ quote-action.ts
+│  ├─ quote-types.ts
+│  ├─ reviews.ts
+│  ├─ schema.ts
 │  ├─ site.ts
-│  ├─ utils.ts
-│  └─ villa-movers-in-dubai-FINAL.md
+│  └─ utils.ts
 ├─ next.config.ts
 ├─ package.json
 ├─ pnpm-lock.yaml
@@ -327,25 +179,10 @@ website
 ├─ public
 │  ├─ about-shoo-movers-and-packers-team.webp
 │  ├─ apartment-movers-in-dubai-shoo-movers-and-packers.webp
-│  ├─ ava
-│  │  ├─ 11.jpg
-│  │  ├─ 19.jpg
-│  │  ├─ 22.jpg
-│  │  ├─ 29.jpg
-│  │  ├─ 32.jpg
-│  │  ├─ 44.jpg
-│  │  ├─ 54.jpg
-│  │  ├─ 68.jpg
-│  │  ├─ 86.jpg
-│  │  └─ 90.jpg
 │  ├─ breathable-covers-and-labelled-hardware-bags-shoo-movers-and-packers.webp
 │  ├─ climate-controlled-furniture-storage-shoo-movers-and-packers.webp
 │  ├─ crew-carrying-wrapped-furniture-shoo-movers-and-packers.webp
 │  ├─ custom-crating-for-chandelier-and-marble-table-shoo-movers-and-packers.webp
-│  ├─ design
-│  │  ├─ colors.png
-│  │  ├─ header & footer.png
-│  │  └─ typography.png
 │  ├─ dismantling-wardrobe-and-bagging-hardware-shoo-movers-and-packers.webp
 │  ├─ dubai-skyline-with-moving-truck-shoo-movers-and-packers.webp
 │  ├─ early-morning-apartment-loading-shoo-movers-and-packers.webp
@@ -362,14 +199,12 @@ website
 │  ├─ furniture-storage-in-dubai-shoo-movers-and-packers.webp
 │  ├─ globe.svg
 │  ├─ google-icon.svg
-│  ├─ hero
-│  │  ├─ hero-1.jpg
-│  │  ├─ hero-2.jpg
-│  │  ├─ hero-3.jpg
-│  │  └─ hero-4.jpg
 │  ├─ high-rise-and-gated-community-access-shoo-movers-and-packers.webp
 │  ├─ house-movers-in-dubai-shoo-movers-and-packers.webp
 │  ├─ household-furniture-wrapped-in-breathable-covers-shoo-movers-and-packers.webp
+│  ├─ icons
+│  │  ├─ apple-touch-icon.png
+│  │  └─ favicon-32x32.png
 │  ├─ inventoried-storeroom-boxes-shoo-movers-and-packers.webp
 │  ├─ local-movers-in-dubai-shoo-movers-and-packers.webp
 │  ├─ logo-sqaure.png

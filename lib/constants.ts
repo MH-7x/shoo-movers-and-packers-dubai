@@ -113,6 +113,11 @@ export const SERVICE_OFFERS = [
     "Furniture Storage in Dubai",
     "Furniture Storage",
   ],
+  [
+    "/affordable-movers-in-dubai",
+    "Affordable Movers in Dubai",
+    "Moving and packing",
+  ],
 ] as const;
 
 export const SERVICE_LOCATIONS = [

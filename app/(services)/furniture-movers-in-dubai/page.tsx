@@ -721,7 +721,7 @@ return (
             Affordable Furniture Moving with Fixed, All-Inclusive Quotes
           </h3>
           <p className="mt-2 max-w-3xl leading-relaxed">
-            We assess your furniture and provide a fixed price for the agreed
+            We assess your furniture and provide a <Link href="/affordable-movers-in-dubai" className="link">fixed price</Link> for the agreed
             service, including applicable dismantling and reassembly, with no
             hidden fees or surprise access surcharges. Send us photographs,
             both addresses, access details and your preferred date to request

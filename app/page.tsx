@@ -382,7 +382,8 @@ const movingProcess: ProcessProps = {
         >
           {siteConfig.phone}
         </a>
-      </strong>.
+      </strong>
+      .
     </p>
   ),
 };
@@ -500,7 +501,9 @@ const pricing: PricingProps = {
         hidden fees or surprise access surcharges.
       </p>
       <p>
-        If you are comparing <strong>affordable movers in Dubai</strong> or very
+        If you are comparing <Link href="/affordable-movers-in-dubai" className="link">
+          affordable movers in Dubai
+        </Link> or very
         low-priced quotes, check what is actually included. Packing,
         dismantling, access coordination and setup can make two similar-looking
         quotes cover very different amounts of work.
@@ -517,7 +520,8 @@ const pricing: PricingProps = {
         >
           {siteConfig.phone}
         </a>
-      </strong>.
+      </strong>
+      .
     </p>
   ),
 };
@@ -921,7 +925,7 @@ export default function Home() {
               id="trusted-movers-heading"
               className="text-2xl leading-tight font-bold text-secondary sm:text-3xl"
             >
-              Trusted Movers in Dubai - 111 Moves Completed Across All
+              Trusted Movers in Dubai - 1,500 Moves Completed Across All
               Emirates.
             </h2>
             <p className="mt-5 text-base">
@@ -936,7 +940,8 @@ export default function Home() {
               500+ reviews.{" "}
               <Link className="link" href="/#reviews">
                 Read our reviews
-              </Link>.
+              </Link>
+              .
             </p>
           </div>
         </div>

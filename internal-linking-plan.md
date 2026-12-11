@@ -203,6 +203,19 @@ Link ownership: Home owns "Dubai" / brand terms; each service page owns its serv
 | Al Ain | /movers-in-al-ain | "We also serve Sharjah, Ajman, Abu Dhabi, Ras Al Khaimah, Al Ain and Fujairah…" | Places the copy lists as service coverage; each name goes to its own page. |
 | Fujairah | /movers-in-fujairah | "We also serve Sharjah, Ajman, Abu Dhabi, Ras Al Khaimah, Al Ain and Fujairah…" | Places the copy lists as service coverage; each name goes to its own page. |
 
+## Links added for /affordable-movers-in-dubai
+
+Existing wording only was wrapped on the source pages. The page also sits in the header and footer service lists.
+
+| Source page | Phrase | Sentence it sits in |
+|---|---|---|
+| / | affordable movers in Dubai | "If you are comparing affordable movers in Dubai or very low-priced quotes…" |
+| /local-movers-in-dubai | price matters | "When comparing local moving companies in Dubai, price matters, but…" |
+| /house-movers-in-dubai | budget for the agreed services | "…help you budget for the agreed services before booking." |
+| /furniture-movers-in-dubai | fixed price | "We assess your furniture and provide a fixed price for the agreed service…" |
+
+The page's own copy links out to the furniture, local, apartment, house, villa, office and storage pages and all seven location pages.
+
 ## Existing-link fixes on the Home page (href only, text unchanged)
 
 - /services/local-movers, /services/house-movers, /services/apartment-movers, /services/villa-movers, /services/office-movers, /services/furniture-movers, /services/storage pointed at routes that do not exist. They now point to the matching service pages.
