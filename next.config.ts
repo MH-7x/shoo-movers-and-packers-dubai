@@ -1,11 +1,16 @@
 import type { NextConfig } from "next";
 
 /**
- * Security headers. The site is fully static with no third-party scripts, so
- * the CSP can stay tight. 'unsafe-inline' is required for style-src because
+ * Security headers. The only third party is Google Tag Manager (with Google
+ * Analytics 4), so the CSP stays tight. A tag added in GTM that talks to any
+ * other host (Google Ads, Meta Pixel, ...) needs that host added here, or the
+ * browser blocks it. 'unsafe-inline' is required for style-src because
  * next/image emits inline styles, and for script-src because Next inlines its
  * bootstrap script; both are unavoidable without nonce-based middleware.
  */
+const gtm = "https://*.googletagmanager.com";
+const ga = "https://*.google-analytics.com https://*.analytics.google.com";
+
 const securityHeaders = [
   { key: "X-Content-Type-Options", value: "nosniff" },
   { key: "X-Frame-Options", value: "SAMEORIGIN" },
@@ -22,11 +27,13 @@ const securityHeaders = [
     key: "Content-Security-Policy",
     value: [
       "default-src 'self'",
-      "script-src 'self' 'unsafe-inline'",
+      `script-src 'self' 'unsafe-inline' ${gtm}`,
       "style-src 'self' 'unsafe-inline'",
-      "img-src 'self' data: blob:",
+      `img-src 'self' data: blob: ${gtm} ${ga}`,
       "font-src 'self'",
-      "connect-src 'self'",
+      `connect-src 'self' ${gtm} ${ga}`,
+      // The <noscript> fallback in app/layout.tsx is a GTM iframe.
+      `frame-src ${gtm}`,
       "form-action 'self'",
       "frame-ancestors 'self'",
       "base-uri 'self'",
